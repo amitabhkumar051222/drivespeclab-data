@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T13:31:24+00:00",
+  "generated": "2026-11-29T13:43:39+00:00",
   "count": 199,
   "changes": [
     {
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "a38a62f23bcd6a72217806d5bbc6a2b2a59a0adab214f40d33a2390a6b1b2369",
+      "new_fingerprint": "40401439ac11b9cfbeb6b9dd201c7e2da7551283b057ad5421a7524403081284",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-29T13:43:39+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "ea7c32096de2bc3b40234697ccc88c6219490e60c1089f9a5a9792ce8324abd7",
+      "new_fingerprint": "1d82e5d3b328494a6081984379a0ffe982a23e57bc2b0f7b2038b2b89652bc0b",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-11-25T14:52:29+00:00"
+      "last_changed_at": "2026-11-29T13:43:39+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "5d307ea4ac634583f693fb54d1c280906ec9819fa6dc3d8197c316161504335d",
+      "new_fingerprint": "c948205a460562b6ff8ecdf38a0b0fb0a838d0ead188bda7ebf0f3742443175b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-29T13:43:39+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T13:43:39+00:00",
-  "count": 199,
+  "generated": "2026-11-30T16:05:03+00:00",
+  "count": 200,
   "changes": [
     {
       "url": "https://en.byd.com/",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "02c9d6d58db86b323f35333fbf2fbdac9526baecf8db689d4fab5b4268581a75",
+      "new_fingerprint": "99c9846fed6759033117f4d73b5e0f3e27fecf8b74184b272db75fd81cc2858a",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "40401439ac11b9cfbeb6b9dd201c7e2da7551283b057ad5421a7524403081284",
+      "new_fingerprint": "4d15e47911f8a94f1ff6f96101a3bf45ee5daedc7a2d5dc5539e5ebe42201d54",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-29T13:43:39+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
+      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "1d82e5d3b328494a6081984379a0ffe982a23e57bc2b0f7b2038b2b89652bc0b",
+      "new_fingerprint": "ea7c32096de2bc3b40234697ccc88c6219490e60c1089f9a5a9792ce8324abd7",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-11-29T13:43:39+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -783,9 +783,9 @@
       "model": "AMG GT Coupe",
       "kind": "model",
       "previous_fingerprint": "cb84e603088855abe108a9b1eb3019b751540c5c7fd867d9c129cf2888e34263",
-      "new_fingerprint": "0fda682a438df63edab71e7e204789857f8889d7a8fa0f3cba17ab3680777e04",
+      "new_fingerprint": "70175988a01737c35f590fb596dc3828e49c6101bc6a1eb95885a1c82e1900a4",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/sl/roadster",
@@ -803,9 +803,9 @@
       "model": "Mercedes-Maybach EQS SUV",
       "kind": "model",
       "previous_fingerprint": "358f52c58bc5a1e268d2781f2335c2418bbe30452c1e856ce3e8cfc8783d50d2",
-      "new_fingerprint": "cfa31df3d5b9d030897d5142bb2217ddf1ee81eac2e04ab5736687a4bcd2fb05",
+      "new_fingerprint": "f9122a158e97c5a386bbee7f5c0a8a004d355f14924f66d4827df4cadd23bc01",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/outback/2026.html",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "b5285776b3ae3618030353cee50427785a7f8953aa5aab62a7153b87c215189d",
+      "new_fingerprint": "e8483587b59ba9e547c7e2e2a35c295e21f2ea4d0f9615bdd15581621f1ac328",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "c948205a460562b6ff8ecdf38a0b0fb0a838d0ead188bda7ebf0f3742443175b",
+      "new_fingerprint": "5d307ea4ac634583f693fb54d1c280906ec9819fa6dc3d8197c316161504335d",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-11-29T13:43:39+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -1800,9 +1800,9 @@
       "model": "G-Class",
       "kind": "model",
       "previous_fingerprint": "f7f15619becf8ef78e63f7e1fbd04bd93e6e352672ca86089d2fb3d0d7bb490b",
-      "new_fingerprint": "17f4685d2beac5c95e39cf95352ef8e0805f7222c12fe5895dc17f4949169b4a",
+      "new_fingerprint": "f94ec2d95141754ab338066fe89f5eb2ceed08251e664e349b10c5102799ad14",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-11-28T13:31:24+00:00"
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/build-and-price/2026/g90",
@@ -2004,6 +2004,17 @@
       "new_fingerprint": "603b506452e64bef76f137bd4a44d7c8028eb234bf8f2522ee4c119885ea9dd9",
       "detected_at": "2026-11-21T12:57:50+00:00",
       "last_changed_at": "2026-11-21T12:57:50+00:00"
+    },
+    {
+      "url": "https://ev.tatamotors.com/product-compare.html",
+      "brand": "Tata Motors",
+      "model": "Tiago.ev",
+      "kind": "global-model",
+      "market": "India",
+      "previous_fingerprint": "99df98d0c0630fe32acb678ba2f8b4584a4f9ffde6173a7c0d533543345775a6",
+      "new_fingerprint": "a7a5f5868d48c8d6939619d398b07920c6540b14e4608e3189b934128b1951b1",
+      "detected_at": "2026-11-30T16:05:03+00:00",
+      "last_changed_at": "2026-11-30T16:05:03+00:00"
     }
   ]
 }

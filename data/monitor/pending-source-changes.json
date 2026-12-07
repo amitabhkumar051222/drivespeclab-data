@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:53:34+00:00",
+  "generated": "2026-12-07T16:08:38+00:00",
   "count": 202,
   "changes": [
     {
@@ -18,9 +18,9 @@
       "model": "Range Rover Evoque",
       "kind": "model",
       "previous_fingerprint": "38958f6ca19c882904133d75ec73c60daa80cab36f16a1f4f5571868ddc4536f",
-      "new_fingerprint": "1711236f40046d9628a5218cab68f1b4be7bfa42337944c4e7d826677789fdef",
+      "new_fingerprint": "b27e74d2a064af4a8a78dd8b7786888abeaf191b229045b3e7963b357bcee8b3",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-26T14:21:41+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/armada.html",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "4721d7645590d130622b63e255476b886f0dd87464e8e26b8396fba26076f51d",
+      "new_fingerprint": "a13606604b7b3570fa580b0668a6fe455c504950f192a5717b5f9288387abc33",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "2e074a671fc48a8db32a0e6842d85d842318a3fe3b6571115727d6a13eb366da",
+      "new_fingerprint": "73a3424c127e4e22ab421b6da7186669ac85ac3fd38594e561c7492b76c94639",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -673,9 +673,9 @@
       "model": "Range Rover",
       "kind": "model",
       "previous_fingerprint": "49d64bc44cdc60c7239c31cbeea2c706a00386b9c2c2bc8a5ee67be9e8204e89",
-      "new_fingerprint": "ce6de322753a62ae0f462fce4f334bdb85411187883dc45c2e4f09e70e44639a",
+      "new_fingerprint": "7006e095e6beb4f6d2698f495bd84a1f5276816469e4b16c0e0648135a3dd0ce",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-03T04:13:41+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-sport/models-and-specifications.html",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "40464364c75225143315682e255d95bc9465f6a3261524ca7a8e40369259e1fe",
+      "new_fingerprint": "ff4432ef418a87ce86de678a86ca667eed574c39b6dd3c405fdbb59d71b557ff",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -763,9 +763,9 @@
       "model": "EQE Sedan",
       "kind": "model",
       "previous_fingerprint": "56aa6f1d36edb89973283560aece4c8ea4c398fe811004406dbabbdb0aa03cfe",
-      "new_fingerprint": "829ca729068fe66f26f804de75e4d470bbfdb0d9cdaf0728e6a3996b7ed9d15e",
+      "new_fingerprint": "ed1501fff27d14eb0557d64af9c5a8a071c0eadbae107924fa17023bf6758c18",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-11-24T15:12:38+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/c-class/sedan",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "0643d6a6c1579359caa4c07b1251322b147d7647d0676473c75fa3fee95a13e3",
+      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-05T13:41:51+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -783,9 +783,9 @@
       "model": "AMG GT Coupe",
       "kind": "model",
       "previous_fingerprint": "cb84e603088855abe108a9b1eb3019b751540c5c7fd867d9c129cf2888e34263",
-      "new_fingerprint": "70175988a01737c35f590fb596dc3828e49c6101bc6a1eb95885a1c82e1900a4",
+      "new_fingerprint": "0fda682a438df63edab71e7e204789857f8889d7a8fa0f3cba17ab3680777e04",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/sl/roadster",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "187e15e5c3901adb5d332c0f1f798662476888e94e9d21f58f7e5a0575c72672",
+      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-03T04:13:41+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -1393,9 +1393,9 @@
       "model": "Mercedes-Maybach S-Class",
       "kind": "model",
       "previous_fingerprint": "5efdeded6adec0f5d1317fa53c34b5001d3cb16de123b9861bc4dd203a8c031c",
-      "new_fingerprint": "11f3fb088eb18c67e9f0fd4ed229efaf38efe2dd605c28bc3e02de182a711002",
+      "new_fingerprint": "93f67c4b5299b06fb988fae8e1411e3ca6ac2abb823301f5e06da6f49b10d539",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.hyundaiusa.com/us/en/vehicles",
@@ -1638,9 +1638,9 @@
       "model": "GLC Coupe",
       "kind": "model",
       "previous_fingerprint": "bb4e880294148075fd2f4ab387869675d1fe30772d2c32166169b46662dda31a",
-      "new_fingerprint": "88996f40013d94a2d5ef5da49edeecee011c3946fd08ac9246aea16f12f49ba9",
+      "new_fingerprint": "232ffcb7eb5dd80b979130880363a1953733d98139f68f2083901184a4d906ff",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-11-23T15:16:00+00:00"
+      "last_changed_at": "2026-12-07T16:08:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/suv",

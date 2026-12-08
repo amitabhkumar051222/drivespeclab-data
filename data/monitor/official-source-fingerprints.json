@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:08:38+00:00",
+  "generated": "2026-12-08T15:51:30+00:00",
   "count": 290,
   "sources": {
     "https://www.porsche.com/usa/models/718/configure/": {
@@ -8,7 +8,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/911/configure/": {
       "brand": "Porsche",
@@ -16,7 +16,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/taycan/configure/": {
       "brand": "Porsche",
@@ -24,7 +24,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/panamera/": {
       "brand": "Porsche",
@@ -32,7 +32,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/macan/configure/": {
       "brand": "Porsche",
@@ -40,7 +40,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/cayenne/": {
       "brand": "Porsche",
@@ -48,7 +48,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mahindrausa.com/": {
       "brand": "Mahindra",
@@ -56,8 +56,8 @@
       "kind": "brand",
       "status": 200,
       "fingerprint": "b371f39d959ed2390d230340144a0fe1ad62016b1856caf90dfce892e57534db",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/crosstrek/2026.html": {
       "brand": "Subaru",
@@ -65,8 +65,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "5152e524354e56c5398bf90b7af774c1b3ded088ccf06ad3e13819b2e4dc6357",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/forester/2026.html": {
       "brand": "Subaru",
@@ -74,8 +74,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e7dc793ba961153c8836e9a9e55a912dd75a77da94ce74dbd78cac73db281f28",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/outback/2026.html": {
       "brand": "Subaru",
@@ -83,8 +83,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7e2a96a45e2302546393b1918a5c9b5391723a02352bee00df0e31e922cf246c",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/ascent/2027.html": {
       "brand": "Subaru",
@@ -92,8 +92,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "9ff1454e6da5ff715d0423fea6fe3323ab91665ce25924468149782a1e3419c9",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/impreza/2026.html": {
       "brand": "Subaru",
@@ -101,8 +101,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "707109df1f78bb01d45bd31a9e7207e936df911cbb0f16efce135093b301e30f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/wrx/2026.html": {
       "brand": "Subaru",
@@ -110,8 +110,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "fd450b2a5c79a5725bbd727ee6bec480d2380fbfa8b646ad83f98f65ae4b9ca4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/brz/2027.html": {
       "brand": "Subaru",
@@ -119,8 +119,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ed5892cd3d117b8c3722e366ef19a79748660397c5364a5f10d034dcc84a6230",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/solterra/2026.html": {
       "brand": "Subaru",
@@ -128,8 +128,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "20ab4c3a94195b28df1751034de9e67d25248d1b8ee62e266514a190b1054ae2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/trailseeker/2026.html": {
       "brand": "Subaru",
@@ -137,17 +137,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a92146a3fbe61e58eff66e96a80136b88b36f8a6c969c153ab19e9ec4ccf91bf",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles/index.html": {
       "brand": "Subaru",
       "model": "Legacy",
       "kind": "model",
       "status": 200,
-      "fingerprint": "73a3424c127e4e22ab421b6da7186669ac85ac3fd38594e561c7492b76c94639",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "373f7680ed296c7f8f1a1e1ab979437c1a444a98f3df64238fc313eff24b379d",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://en.byd.com/": {
       "brand": "BYD",
@@ -155,8 +155,8 @@
       "kind": "brand",
       "status": 200,
       "fingerprint": "c4640445294a2a66400bf94a5c56f7b3967e2d197b6d052e773d15e077ed4a57",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/atlas.app": {
       "brand": "Volkswagen",
@@ -164,8 +164,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ea9381beeb8550a78dddca7704040589933891a4dbf52141fddf7a0fb5f1669b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/atlas-cross-sport.app": {
       "brand": "Volkswagen",
@@ -173,8 +173,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a92e75be9d909b9135b7c4266a882d90a3730cfde24d1ba10e4f13e323fa6055",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/tiguan.app": {
       "brand": "Volkswagen",
@@ -182,8 +182,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3e685ab87f76296f11a4e8e769086877045a4a924419109f5112d42fbd75fdba",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/taos.app": {
       "brand": "Volkswagen",
@@ -191,8 +191,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3138fb7bb2381615e4dff0d05b932119e1a52c38f12b3727418afddeeb8dae5e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/id-4.app": {
       "brand": "Volkswagen",
@@ -200,8 +200,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "2bcfd85c0bbdab9350213431ed6cc6f4350f8161362c9cae4b90d761e175996e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/jetta.app": {
       "brand": "Volkswagen",
@@ -209,8 +209,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b16bac0d83bbe48eab273ad3aca33f3c869d71f40c482ed67a2679ecb46940af",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/jetta-gli.app": {
       "brand": "Volkswagen",
@@ -218,8 +218,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "0e156bf34f214a13b8159909e3448bb7ef76c23854138b520ea6772e0a620731",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/golf-r.app": {
       "brand": "Volkswagen",
@@ -227,8 +227,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "08f3eeac8e42c1dce990ed85d556b49254eaa2f99b30af5210c60f3bc41ae5eb",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/golf-gti.app": {
       "brand": "Volkswagen",
@@ -236,8 +236,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "13966c67931cec050ab3c20af0d9943c11796f5259879025b7bebe46c9e5c61d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/builder.html/__app/id-buzz.app": {
       "brand": "Volkswagen",
@@ -245,8 +245,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "70d319a8ddafe3ddfe4c3d8e95a991c0eaa4a40fb643c8b14dcbdd675cb2948d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/hr-v/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -254,7 +254,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/cr-v/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -262,7 +262,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/prologue": {
       "brand": "Honda",
@@ -270,7 +270,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/tools/build-and-price-trimwalk?modelseries=pilot&modelyear=2026": {
       "brand": "Honda",
@@ -278,7 +278,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/passport": {
       "brand": "Honda",
@@ -286,7 +286,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/cr-v-fcev/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -294,7 +294,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/civic-sedan/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -302,7 +302,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/civic-hatchback/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -310,7 +310,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/civic-si-sedan/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -318,7 +318,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/tools/build-and-price": {
       "brand": "Honda",
@@ -326,7 +326,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/accord-sedan/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -334,7 +334,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/prelude/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -342,7 +342,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/ridgeline/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -350,7 +350,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/odyssey/specs-features-trim-comparison": {
       "brand": "Honda",
@@ -358,7 +358,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.rangerover.com/en-us/range-rover/models-and-specifications.html": {
       "brand": "Land Rover",
@@ -366,26 +366,26 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7006e095e6beb4f6d2698f495bd84a1f5276816469e4b16c0e0648135a3dd0ce",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.rangerover.com/en-us/range-rover-sport/models-and-specifications.html": {
       "brand": "Land Rover",
       "model": "Range Rover Sport",
       "kind": "model",
       "status": 200,
-      "fingerprint": "5db83f28a5958236f6594ba882b5011b1d2399a552f0425503e9c96ba3b600cf",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "14bc093fa086e723a92839280376f1f0dbaabd1954273a3d9c9800e1b4bc52f4",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.rangerover.com/en-us/range-rover-velar/models-and-specifications.html": {
       "brand": "Land Rover",
       "model": "Range Rover Velar",
       "kind": "model",
       "status": 200,
-      "fingerprint": "397e14967078595eb4fb7db24b614fb8806d80a4d2bcea801cd495803d2cf50b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "0ffc978d30ac96dc1962af93f1b1e1cdc3ed90aa25f61b6652e45c6995e6e13d",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.rangerover.com/en-us/range-rover-evoque/models-and-specifications.html": {
       "brand": "Land Rover",
@@ -393,8 +393,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b27e74d2a064af4a8a78dd8b7786888abeaf191b229045b3e7963b357bcee8b3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.landroverusa.com/build-your-own/defender.html": {
       "brand": "Land Rover",
@@ -402,26 +402,26 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "891a929ae897d0b2f2f1262687d5963fcf523dc7fa6c903cc976352c9899aaa2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.landroverusa.com/discovery/discovery/models-and-specifications.html": {
       "brand": "Land Rover",
       "model": "Discovery",
       "kind": "model",
       "status": 200,
-      "fingerprint": "11fac194cfa1276784b39cfdf43d4e158d9e9511dab88732b0c343fc1371984a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "43f4165156af482371bd90433010d36cf0f541dd84622c17d780025d61ae2797",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.landroverusa.com/discovery/discovery-sport/models-and-specifications.html": {
       "brand": "Land Rover",
       "model": "Discovery Sport",
       "kind": "model",
       "status": 200,
-      "fingerprint": "08191897e06d3f4d94d7341ce497bb9628b702ea347b34a5fb1548008bc70d0b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "61c19c5f083e9b057232eb9f71aad0ce981080aba25155f3a1ac0a690e84c3fc",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/venue/compare-specs": {
       "brand": "Hyundai",
@@ -429,8 +429,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ed174b4402a24f5d4c99016b52727e42f2dbfb90424c86f83215bf20b5d078f8",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/kona/compare-specs": {
       "brand": "Hyundai",
@@ -438,8 +438,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "1bd0f146eabc8626bfe2347460ae993df75c378aaba65986d85d8111b885ef2c",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/kona-electric/compare-specs": {
       "brand": "Hyundai",
@@ -447,8 +447,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "4b45f87b627c67b77efe4147c10d43c065b3afe52ce36ae00caf0174994ef466",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/tucson/compare-specs": {
       "brand": "Hyundai",
@@ -456,8 +456,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a82519693ae56f4c09664766bc1237d753c4a4d4340f2b9467454ab921b9538f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/santa-fe/compare-specs": {
       "brand": "Hyundai",
@@ -465,8 +465,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "41376291c72b25f021a85c9de5f9092ad2752bd46fe69af7899d3b1f2bc43874",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/palisade/compare-specs": {
       "brand": "Hyundai",
@@ -474,8 +474,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e3abb06f09ac92185828ddc7616615a6c3933c68eed605052c6fbe86378765d3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/santa-cruz/compare-specs": {
       "brand": "Hyundai",
@@ -483,8 +483,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6ffa627d1f7f5f5c3ed56fdd4c03f7fdaad8b4a71a4485ac5c0cc5b7348305f5",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/elantra/compare-specs": {
       "brand": "Hyundai",
@@ -492,8 +492,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "36fabfbc61bad80f189c533a2609b4a8e62f23b25e23baf78d551ca40a93ae91",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/sonata/compare-specs": {
       "brand": "Hyundai",
@@ -501,8 +501,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7013c95e55ad98269961fb6a3f073202324463c1d1dbf76848efe7e31040574e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5/compare-specs": {
       "brand": "Hyundai",
@@ -510,8 +510,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3299e6668ee51f4f94b6586e7bdeee6a563a61b3e8a74153c49838deece8ab0d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5-n": {
       "brand": "Hyundai",
@@ -519,8 +519,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "f58fddb35b8f5984c3946282cbc2f778e32b830a3033e988fabd0fcabf18ceb2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/ioniq-6/compare-specs": {
       "brand": "Hyundai",
@@ -528,8 +528,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ea5b0c851e1ab8cdd999e231dca8797f120fe3be3b41e152409d137a371664e7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles/ioniq-9/compare-specs": {
       "brand": "Hyundai",
@@ -537,8 +537,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "11a409240ed2956d53cbe0429880abaad1c15589cf2a811bf3dd3ba7acc2f3e5",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q9/q9/2027/overview/": {
       "brand": "Audi",
@@ -546,7 +546,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q7/q7/2027/overview/": {
       "brand": "Audi",
@@ -554,7 +554,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/nuvolari/intro/": {
       "brand": "Audi",
@@ -562,7 +562,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q3/q3/2027/overview/": {
       "brand": "Audi",
@@ -570,7 +570,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q5/q5/2026/overview/": {
       "brand": "Audi",
@@ -578,7 +578,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q8/q8/2027/overview/": {
       "brand": "Audi",
@@ -586,7 +586,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a3/a3/2026/overview/": {
       "brand": "Audi",
@@ -594,7 +594,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a5/a5/2026/overview/": {
       "brand": "Audi",
@@ -602,7 +602,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a6/a6-sedan/2026/overview/": {
       "brand": "Audi",
@@ -610,7 +610,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a7/rs7/2026/overview/": {
       "brand": "Audi",
@@ -618,7 +618,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a8/a8-sedan/2027/overview/": {
       "brand": "Audi",
@@ -626,7 +626,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q4/q4-e-tron/2026/overview/": {
       "brand": "Audi",
@@ -634,7 +634,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/q6-e-tron/q6-e-tron/2027/overview/": {
       "brand": "Audi",
@@ -642,7 +642,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/a6-e-tron/a6-sportback-e-tron/2027/overview/": {
       "brand": "Audi",
@@ -650,7 +650,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.audiusa.com/en/models/e-tron-gt/rs-e-tron-gt/2027/overview/": {
       "brand": "Audi",
@@ -658,25 +658,25 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/4runner/": {
       "brand": "Toyota",
       "model": "4Runner",
       "kind": "model",
       "status": 200,
-      "fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "187e15e5c3901adb5d332c0f1f798662476888e94e9d21f58f7e5a0575c72672",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/bz/2027": {
       "brand": "Toyota",
       "model": "bZ",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "0c6dae541e162e95a3035b842a30ef2b8a34afa04f1b7607618d78bdbdac714e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/bzwoodland/2027": {
       "brand": "Toyota",
@@ -684,17 +684,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "50c33f0f01428c809c5e3cafae8ddedf90cf82d4d92131c4f5200012c0b42c6e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/chr/2027": {
       "brand": "Toyota",
       "model": "C-HR",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "d2f32d6193a1ba92a221bae81b981493a71fff184004d4327cf45959aac1063d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/camry/": {
       "brand": "Toyota",
@@ -702,8 +702,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ee0c99d323c045b103c4cf2f97781d00987f8614c9f767683c70d225a695bfa1",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/corolla/2027": {
       "brand": "Toyota",
@@ -711,26 +711,26 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ff2b963a4396e1bb420001ba7a3e702893c67dc00ed2f214090e68f971c4b5a5",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/corollacross/": {
       "brand": "Toyota",
       "model": "Corolla Cross",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "ef7197152f9ea5a3e5c8230f74bd3cc6d1f88ad7b18f8f1ecbe20c81236b7777",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/corollahatchback/2027": {
       "brand": "Toyota",
       "model": "Corolla Hatchback",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "357eb3e15b4bc548a675761910e84906f2929812f3b848b32bde6c875893bef4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/grcorolla/": {
       "brand": "Toyota",
@@ -738,8 +738,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "afa0031bbd8c60cd40ac815b91c8683e71bd52cf490910f0726b1152a6834f64",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/grsupra/": {
       "brand": "Toyota",
@@ -747,17 +747,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "700741cfb6725255d5e4593fff5e0ae635e1475f62b35d64467703e9e3a96504",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/gr86/2027": {
       "brand": "Toyota",
       "model": "GR86",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "d09d40512be4414b129d8c0950519ed3fae63bb4c88411aaeaf27f78f25d2338",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/grandhighlander/": {
       "brand": "Toyota",
@@ -765,8 +765,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "87df66d0fd9265a0dd8b8787d3b410de46ba2981aef500c9366c2c7720876892",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/highlander/": {
       "brand": "Toyota",
@@ -774,8 +774,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b06b3affde1ebb425561b14da20aadce79e92abcfdd3749427d1f547e96d173a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/landcruiser/": {
       "brand": "Toyota",
@@ -783,8 +783,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "fd8f11a1c5604e314e0667d58d43522cc398c04dd05946cd0197e14982425820",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/mirai/": {
       "brand": "Toyota",
@@ -792,8 +792,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "c708b2c16ed1c88d04402cc20537c4ddebdaf3f067929897d0ecaf2bf6079755",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/prius/": {
       "brand": "Toyota",
@@ -801,17 +801,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "0ae97b61cb5bc64792a47b220ee1446d5579c18fc5aae3faff5a3988a63908fd",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/priuspluginhybrid/": {
       "brand": "Toyota",
       "model": "Prius Plug-in Hybrid",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "cd7d9785ee4c55f4ccbd18040a769b7b8890629db2aae6e7174fdd1378087c79",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/rav4/": {
       "brand": "Toyota",
@@ -819,8 +819,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "16e99eea6a924c3a239398973076e9c19e2347d1e6fe204eab2b28cc4565b6ab",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/rav4pluginhybrid/": {
       "brand": "Toyota",
@@ -828,8 +828,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "73d293102f7fe16d143b200fc1f7db2fdad5d77ea0c16fbff786f5d06e7c15c8",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/sequoia/": {
       "brand": "Toyota",
@@ -837,8 +837,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "5bc64bce4319db77c5a5067d0bc6d4d01d84fd6027968f112f222425bc192569",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/sienna/": {
       "brand": "Toyota",
@@ -846,8 +846,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b23acc90cceacc9a214f57f3964e0fda34a5605bc9d88e97b9afff91dec7692f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/tacoma/": {
       "brand": "Toyota",
@@ -855,17 +855,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "355bb1b388cf939e7d018a86dbb9d43e4c4d1edd07d0f791f3a30f0131f3ccce",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/vehicles/toyotacrown/2027": {
       "brand": "Toyota",
       "model": "Toyota Crown",
       "kind": "model",
-      "status": 0,
+      "status": 200,
       "fingerprint": "da46db0302043d481acf3dbacb8b12045975af1531cffd0ec1c4a5bcf16eebf7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-06T13:53:34+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/crownsignia/": {
       "brand": "Toyota",
@@ -873,8 +873,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "2f7176f1e95348815a909580062f8a13612e061152f4704415ef9a7cac31bb65",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/tundra/": {
       "brand": "Toyota",
@@ -882,8 +882,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "22e15af383dff94945133b2ebd2875efdfd2fc9acfe826f56b14841d637bb5ec",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/wrangler.html": {
       "brand": "Jeep",
@@ -891,8 +891,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a827f7a2c57bb0a24bf49be824c9fe4b6fce110cd1b487bf061435e9bf50c15a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/wrangler-4xe.html": {
       "brand": "Jeep",
@@ -900,17 +900,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a827f7a2c57bb0a24bf49be824c9fe4b6fce110cd1b487bf061435e9bf50c15a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/gladiator.html": {
       "brand": "Jeep",
       "model": "Gladiator",
       "kind": "model",
       "status": 200,
-      "fingerprint": "a13606604b7b3570fa580b0668a6fe455c504950f192a5717b5f9288387abc33",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "3a162a39d7056e57d97b746c07cb39525ae35e66e9438ee022385d09a97eed67",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/grand-cherokee.html": {
       "brand": "Jeep",
@@ -918,8 +918,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "40e8f7af2ba7ec90c4063369b77ab14299d16435ab3ddbdf6c347e4903bbbcee",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/grand-cherokee-4xe.html": {
       "brand": "Jeep",
@@ -927,7 +927,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/compass.html": {
       "brand": "Jeep",
@@ -935,8 +935,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "1608cbd77583853e593075cc466311f2d7416067c181e39b1568738f15f49579",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/cherokee.html": {
       "brand": "Jeep",
@@ -944,8 +944,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "83f73c997afe3e1da5e997e6def09c1ef2bae480684b0dcd684e06f29a8dc5f4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/wagoneer.html": {
       "brand": "Jeep",
@@ -953,8 +953,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "da335c3959f76f369dd51e5adceccf160e57f3ceebc9d8b8c31e3b57e03ce1b9",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/grand-wagoneer.html": {
       "brand": "Jeep",
@@ -962,8 +962,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "011932b6a85dd66e3f8049649db23facc75d858e21fdb17254762b7fd85361d0",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/wagoneer-s.html": {
       "brand": "Jeep",
@@ -971,8 +971,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "c0a674d4035e6fbf9a92b686b48ceffe558cacfa51411191c19bcc20bef07f5e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/recon.html": {
       "brand": "Jeep",
@@ -980,8 +980,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "035cffa7f6c5f3a2feacd9062ce390e44e64fbdfbb2596708239cbc9e9c6b23b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/kicks/specs-trims.html": {
       "brand": "Nissan",
@@ -989,8 +989,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "5322c8f70a22377e71ea49c1a639d0cc279a2353d1b72c7fea4de9185ee499d9",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/rogue/specs-trims.html": {
       "brand": "Nissan",
@@ -998,8 +998,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d68597aa3d55557266d63a46f096353a040555febf0da6cb027bf7c90b5cd5fd",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/electric-cars/leaf/specs-trims.html": {
       "brand": "Nissan",
@@ -1007,8 +1007,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "adae1d3638e40527efd834a6b9bd50ffc3161e827a1c45bb3a4cb46eae50f893",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html": {
       "brand": "Nissan",
@@ -1016,8 +1016,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "425b1fdfd328a932f0d6728b75ce800431b7de48433ef89af0cd2314cecc9cb2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/murano/specs-trims.html": {
       "brand": "Nissan",
@@ -1025,8 +1025,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "dfdb20f495bf5e5f86876b6dc8d4d240e9cf38800cec4e8ba457afa66ac60eda",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/rogue-plug-in-hybrid/specs-trims.html": {
       "brand": "Nissan",
@@ -1034,8 +1034,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "35e362335c71f14062115f510c7e72f00aa81baeb1c393c559c1e0b2f55016bb",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/crossovers-suvs/armada.html": {
       "brand": "Nissan",
@@ -1043,8 +1043,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d19e4aafea65eb085420b5468f1bc946fa2c4f47a31440d4858bf44ada81608d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/cars/versa-sedan/specs-trims.html": {
       "brand": "Nissan",
@@ -1052,8 +1052,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "93cf5adab1a8fe59797f40e798924a8fe2d10b24b0c5571db0c6365d9d956923",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/cars/sentra/specs-trims.html": {
       "brand": "Nissan",
@@ -1061,8 +1061,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "48173e4f7185100c0d37c84194ee6ebaa5c937792ea9658ce52a43fa5cefc153",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/cars/altima/specs-trims.html": {
       "brand": "Nissan",
@@ -1070,8 +1070,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e894eecf51962e69deb2396f6da38c9a771146b0803c666b9044962490af5c5f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/trucks/frontier/specs-trims.html": {
       "brand": "Nissan",
@@ -1079,8 +1079,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "14dce566dd26a43d2f9460b1d3ced75d85a1344873ecc29a18443c0a7e1bc231",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles/sports-cars/nissan-z/specs-trims.html": {
       "brand": "Nissan",
@@ -1088,116 +1088,116 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "f61ef3a9203f83a4272b7de206160c3d5d7d477196665aeb39a746cbf2fba91f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/suvs/terrain": {
       "brand": "GMC",
       "model": "Terrain",
       "kind": "model",
       "status": 200,
-      "fingerprint": "2b36178d588c44fc8034835f3ac38a50d1f639f00d530ab2d674e9a9a6ef785c",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "c92015ee64095f7d189562f72a699eaed40fcb4aa21e287a50ac24fa40bfe756",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/suvs/previous-year/acadia": {
       "brand": "GMC",
       "model": "Acadia",
       "kind": "model",
       "status": 200,
-      "fingerprint": "a791efa603ddfeccb92f17a1e2b8328361ca2dfcf894dbf1772b0b4913e197fc",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "be62e510e176f1c4ce5ef84120f209ae815c93e7ab19b620aa21fc49b12a13d8",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/suvs/yukon": {
       "brand": "GMC",
       "model": "Yukon",
       "kind": "model",
       "status": 200,
-      "fingerprint": "4254e063578c4a6b1c6fb9f08299de705b37247823243eab4c4d797e3c36eab3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "88947be66636d956e63fc3cd9638e9c1dba8a0a1a2359ae40e7e83cecbe2619e",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/trucks/canyon": {
       "brand": "GMC",
       "model": "Canyon",
       "kind": "model",
       "status": 200,
-      "fingerprint": "cdc4ebee6b95dd252c316f81e4d50c3020ccb4eabb5fbc8a399ca01977063a3a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "12141ae0c002fe23ad92250bbbb7a829f3885054c18fe2c23c65b232e3669b65",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/trucks/sierra/1500": {
       "brand": "GMC",
       "model": "Sierra 1500",
       "kind": "model",
       "status": 200,
-      "fingerprint": "ad713d50f776a1dee82ca36e981ba3848cb688b399609af5d9a5ea8da32d8b45",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "9cd20e2cc9e715fad2470cedb3332650f49542948c3c53839cd9d31234265306",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/trucks/sierra/2500hd-3500hd": {
       "brand": "GMC",
       "model": "Sierra 2500HD",
       "kind": "model",
       "status": 200,
-      "fingerprint": "1e20956c4cff4800b8262184f5e912b25d77a20a4c51eba6c185617c5a96fcf7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "52e827b74c57e234ebced43c0bf2bed65a92f1ded37ed5e51bb0688600476197",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/trucks/sierra-3500hd-chassis-cab": {
       "brand": "GMC",
       "model": "Sierra 3500HD Chassis Cab",
       "kind": "model",
       "status": 200,
-      "fingerprint": "d4c7404128ade19653e170b850c33696dda8aff97f7951b56f4bdb69520e35ee",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "3e00721d81806aedf20ceab93d1a55fa47acd59542d980b988a7d4ae7eb2c3d6",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/electric/sierra-ev": {
       "brand": "GMC",
       "model": "Sierra EV",
       "kind": "model",
       "status": 200,
-      "fingerprint": "d7dfedaa32b0cc7e9be773ed54801719311e19e0bb4348e7fa8ca9fbc55b2b16",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "ee9e58cf3b42bde73d60de48f84aca375405905e7052a09ade2fec3bd10efa71",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/electric/hummer-ev/suv": {
       "brand": "GMC",
       "model": "HUMMER EV SUV",
       "kind": "model",
       "status": 200,
-      "fingerprint": "278a6cebdb2ad40c7546530176eb03ff83b4dc9c822443a8dbf08b51304581f9",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "149e2c31dab9feecfebee6eb79619e828809161c7299e990cfbf31b8e6e6450a",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/electric/hummer-ev/pickup-truck": {
       "brand": "GMC",
       "model": "HUMMER EV Pickup",
       "kind": "model",
       "status": 200,
-      "fingerprint": "33b1c87c55b7f57b2672710e19e890a2f9ab0b925a8dce94b2818d1333530797",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "b2fe375c7118c610d8ff369e5c9e2a13d30b4d2913303807acf36dfffb90b01f",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/vans/previous-year/savana/cargo": {
       "brand": "GMC",
       "model": "Savana Cargo 2500",
       "kind": "model",
       "status": 200,
-      "fingerprint": "f0f3a01c0958cd7940cd35ebe8bd38e2b9e350565250d323790b9d262d1e48c0",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "bfc76dba164c06db3b7091777bc9d231824fb86c0c7b318e5aec1ed8332bb06a",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/vans/previous-year/savana/passenger": {
       "brand": "GMC",
       "model": "Savana Passenger 2500",
       "kind": "model",
       "status": 200,
-      "fingerprint": "ff602631a68154454831db635a4ea45ce09d5d6dafc104d21b63ce18732211f4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "43189b5ad89148dfc1f47e6977ed139db0f6f67d5f535d54246f5a0bc851470b",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/mazda3-sedan": {
       "brand": "Mazda",
@@ -1205,8 +1205,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "93e74df718911dd1794f8686160e986b64e2e5135e4827d5f68dd42bac790c1e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/mazda3-hatchback": {
       "brand": "Mazda",
@@ -1214,8 +1214,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a78c61b40539a389023b58ae90e2eeb118e50d4f2b15ad3fac11be5104d4e2f7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/mx-5-miata": {
       "brand": "Mazda",
@@ -1223,8 +1223,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "2e600d22375fc31914af20619d8e7ccd91d3022bd85901b0f1f60c0003b12f55",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/mx-5-miata-rf": {
       "brand": "Mazda",
@@ -1232,8 +1232,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3a94617e91ec3906c45e8fc203c6dd42cdd34313c4b05a42c9b42b3325c29751",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-30": {
       "brand": "Mazda",
@@ -1241,8 +1241,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7b1e7d2fd02819af21cba89144e170f3e2939b66ba4fb83f3547fddfd8734bd3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-5": {
       "brand": "Mazda",
@@ -1250,8 +1250,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "72537c1227c990ca6ef768d5c0165b3afb807fa08920aeb98db960af42d648d1",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-50": {
       "brand": "Mazda",
@@ -1259,8 +1259,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a31fd439ebaec5ab64179888693a9f4b60abc2f9ef8b8bb085a58f927129331a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-50-hybrid": {
       "brand": "Mazda",
@@ -1268,8 +1268,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d5d4c2f8fe943195c3ae77468af38c81c433e4070be4a84b829900448d00a32e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-70": {
       "brand": "Mazda",
@@ -1277,8 +1277,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "9c0db251ccb768247df45242808958778478ae454614822571d823d3b3cf0ef0",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-70-phev": {
       "brand": "Mazda",
@@ -1286,8 +1286,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "236cc967e26d1756bf54e6a81cfe9f2198280b997d414087d3b6f6c0d714cb6b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-90": {
       "brand": "Mazda",
@@ -1295,8 +1295,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e9c45f42e65eccd5c069e7bfbf86f1cd532d7f5a02626344130d8f7a24942a58",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles/cx-90-phev": {
       "brand": "Mazda",
@@ -1304,8 +1304,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6139cbd49bdba11d69c28148716ba202e0a6c30093e6bbcaae94f8ee46cb5ca6",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.lexus.com/models/ES": {
       "brand": "Lexus",
@@ -1313,8 +1313,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "0047ec9c212f1e42f46f8cdd955e149a07d4b365a95f5590ef6200064606fbd2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-is-perfecting-the-sport-sedan/": {
       "brand": "Lexus",
@@ -1322,8 +1322,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "cca0439c8033da757477f675227a49856292ebd9af37f5e80874664d5871ef8f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/tangible-elegance-the-2026-lexus-lc-500/": {
       "brand": "Lexus",
@@ -1331,8 +1331,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "95cc29027fc54336546d4fb7e55ebd6baa08a4868409a0e0043cd1af05680fca",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-ls-a-homage-to-the-original/": {
       "brand": "Lexus",
@@ -1340,8 +1340,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "92dc1f7f6b4b22f9e655a7c45f4ecf685ff89847a3c62452df22ec5274a79c2f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-ux-300h-a-powerful-hybrid-hatchback/": {
       "brand": "Lexus",
@@ -1349,8 +1349,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "8000c2d6b66f9570e8150f94d7c35d3f17a508a4233572ad9e30d6ee0a02f130",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-nx-adds-grades-and-drivetrain/": {
       "brand": "Lexus",
@@ -1358,8 +1358,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e5dd5520ca85371d8ef096486ece5e20843380ae71199b5050b36259f74b95df",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-rx-extending-the-range/": {
       "brand": "Lexus",
@@ -1367,8 +1367,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7a5ebb77f36bc57ab46ca02cba4fb2b1a090e350644d816ef5af656efc646c69",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-rz-adds-more-power-and-performance-2/": {
       "brand": "Lexus",
@@ -1376,8 +1376,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "0738f3da54b60554b5fb4bd639b6eb13f43d789077de18e2cd66957f3de604bd",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/style-utility-and-comfort-the-2026-lexus-tx/": {
       "brand": "Lexus",
@@ -1385,8 +1385,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "096ff519fa926748c7cfe7a4c68610915be6df06888391827907839f55363e17",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/2026-lexus-gx/": {
       "brand": "Lexus",
@@ -1394,8 +1394,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "a7a88fa697993f4eb38b87484a32358d57c7b750ae29f3fdab7a7f4aaa17a4c3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/lexus-flagship-suv-returns-for-2026-with-an-f-sport-appearance-package/": {
       "brand": "Lexus",
@@ -1403,8 +1403,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "575deaf7a1346dffe6edc331cc58a39e869857035fda213457cb7734ba683962",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://pressroom.lexus.com/whats-new-for-2026/": {
       "brand": "Lexus",
@@ -1412,8 +1412,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7483471e7ba66d5331114213a0e5d5c5e9e53c6fec2557ff9adb8316c485572f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/cla/sedan": {
       "brand": "Mercedes-Benz",
@@ -1421,8 +1421,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/c-class/sedan": {
       "brand": "Mercedes-Benz",
@@ -1430,8 +1430,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/e-class/sedan": {
       "brand": "Mercedes-Benz",
@@ -1439,17 +1439,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "9479aa73794a9115a73617c6412de4f938858bad9af9719ecd522b4715971706",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/s-class/sedan": {
       "brand": "Mercedes-Benz",
       "model": "S-Class",
       "kind": "model",
       "status": 200,
-      "fingerprint": "dc73f94ae09df6e047b0040c03b8a4fa06aab1d0c64a150b4dde866ecb159af2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "aca1ca524cdb28397ef9d32faf41d7332f994ff2098699d8237c8afe8a063530",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/e-class/wagon": {
       "brand": "Mercedes-Benz",
@@ -1457,8 +1457,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "45fb8e38b8f91044e779e378bd6087aec1b4c6f91202390688827c16991006d4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/cle/coupe": {
       "brand": "Mercedes-Benz",
@@ -1466,17 +1466,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "061ab0d9defe5934e400da0de39dc858d771bfc1e7951cccb0e68fb1256470cf",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/cle/cabriolet": {
       "brand": "Mercedes-Benz",
       "model": "CLE Cabriolet",
       "kind": "model",
       "status": 200,
-      "fingerprint": "220456e0859ffddcf0c6d8643e243a6821ba70d8f5557adf67a866a928581762",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "9c7c3cc97737e8bb04bd679d558d64bd58a9c6193c23106c80c19d9654644da8",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe": {
       "brand": "Mercedes-Benz",
@@ -1484,8 +1484,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "0fda682a438df63edab71e7e204789857f8889d7a8fa0f3cba17ab3680777e04",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/sl/roadster": {
       "brand": "Mercedes-Benz",
@@ -1493,8 +1493,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/gla/suv": {
       "brand": "Mercedes-Benz",
@@ -1502,8 +1502,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "cea53116f50ace41cd2fd14dddd4f6ac432ce08c6ecef4daa50815d9928b0332",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/glb/suv": {
       "brand": "Mercedes-Benz",
@@ -1511,8 +1511,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "86cf644471b0c2b9f85b4d7bf5b873ee672722dc651f21c23b65cc57413d57d0",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/glc/suv": {
       "brand": "Mercedes-Benz",
@@ -1520,17 +1520,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "59b259ce3ad7914af4d12006e804ac9dc52156d111122628d78107223a7f5cb9",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/glc/coupe": {
       "brand": "Mercedes-Benz",
       "model": "GLC Coupe",
       "kind": "model",
       "status": 200,
-      "fingerprint": "232ffcb7eb5dd80b979130880363a1953733d98139f68f2083901184a4d906ff",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "88996f40013d94a2d5ef5da49edeecee011c3946fd08ac9246aea16f12f49ba9",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/gle/suv": {
       "brand": "Mercedes-Benz",
@@ -1538,8 +1538,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/gle/coupe": {
       "brand": "Mercedes-Benz",
@@ -1547,8 +1547,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "7c949647aa741b02150b58038722fa6f09771a3c8c2305451ebd4b7b5c5ad075",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/gls/suv": {
       "brand": "Mercedes-Benz",
@@ -1556,8 +1556,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/g-class/suv": {
       "brand": "Mercedes-Benz",
@@ -1565,8 +1565,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "17f4685d2beac5c95e39cf95352ef8e0805f7222c12fe5895dc17f4949169b4a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/eqb/suv": {
       "brand": "Mercedes-Benz",
@@ -1574,17 +1574,17 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e7a50e5a251e014a92fb2d2e8d64b5efe75330439fd123d96a2c0f479ed99399",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/eqe/sedan": {
       "brand": "Mercedes-Benz",
       "model": "EQE Sedan",
       "kind": "model",
       "status": 200,
-      "fingerprint": "ed1501fff27d14eb0557d64af9c5a8a071c0eadbae107924fa17023bf6758c18",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "829ca729068fe66f26f804de75e4d470bbfdb0d9cdaf0728e6a3996b7ed9d15e",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/eqe/suv": {
       "brand": "Mercedes-Benz",
@@ -1592,8 +1592,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "c4a51c5a04b7a9bf02567202c175955a8b8cff8d7f0b012777cd5ef776f1d810",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/eqs/sedan": {
       "brand": "Mercedes-Benz",
@@ -1601,8 +1601,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3ef68c569e983f18c8a7329fceb9ce0237afe39c927e55cddf6ba4cf09ea8b99",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/eqs/suv": {
       "brand": "Mercedes-Benz",
@@ -1610,8 +1610,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "85fe3b39858adeb03a16a20760cc30cff15d3b87b3492aad7f6ab8abc6643a0f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/glc/electric": {
       "brand": "Mercedes-Benz",
@@ -1619,7 +1619,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/maybach-s-class/sedan": {
       "brand": "Mercedes-Benz",
@@ -1627,26 +1627,26 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "93f67c4b5299b06fb988fae8e1411e3ca6ac2abb823301f5e06da6f49b10d539",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/maybach-gls/suv": {
       "brand": "Mercedes-Benz",
       "model": "Mercedes-Maybach GLS",
       "kind": "model",
       "status": 200,
-      "fingerprint": "5d1839eae93c3c9f5a4a66f7ba65a1c54a9156668948bfe213290a7e72624598",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "67effd515ca951efe9f00b1696da18068b7a1eceee03099317a1ae9a9452997d",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv": {
       "brand": "Mercedes-Benz",
       "model": "Mercedes-Maybach EQS SUV",
       "kind": "model",
       "status": 200,
-      "fingerprint": "f9122a158e97c5a386bbee7f5c0a8a004d355f14924f66d4827df4cadd23bc01",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "fingerprint": "cfa31df3d5b9d030897d5142bb2217ddf1ee81eac2e04ab5736687a4bcd2fb05",
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.bmwusa.com/all-bmws.html": {
       "brand": "BMW",
@@ -1654,7 +1654,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.bmwusa.com/vehicles/7-series/sedan/bmw-7-series-sedan.html": {
       "brand": "BMW",
@@ -1662,7 +1662,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.bmwusa.com/vehicles/m-series/m3-series/bmw-m3-sedan.html": {
       "brand": "BMW",
@@ -1670,7 +1670,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/g70": {
       "brand": "Genesis",
@@ -1678,8 +1678,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "24e134aba1c05025391303183dc66544a21e9f2dd32213b05c332986e8825885",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/g80": {
       "brand": "Genesis",
@@ -1687,8 +1687,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "8a2aaae2d643564f94058da4124daee7083353b91c1511fb1c31c3b4e88b3d2c",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/build-and-price/2026/g90": {
       "brand": "Genesis",
@@ -1696,8 +1696,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "755048df03a7ae8561e09342c0f844e444101c590baa84cace325904caaeb893",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/gv60": {
       "brand": "Genesis",
@@ -1705,8 +1705,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "818d896f7edba27dcae9a3dd3d8635911eae9a23c1d61bb5f03ceef5909ccd6a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/gv60-magma": {
       "brand": "Genesis",
@@ -1714,8 +1714,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/gv70": {
       "brand": "Genesis",
@@ -1723,8 +1723,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "72b9559bacf5e1491ca2e7aa0b41470a9037342036112f9a8d3becadba460b8a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/electrified-gv70": {
       "brand": "Genesis",
@@ -1732,8 +1732,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "2a64dc11f6f3b56037e965ddbccf4475b198331644e86433f4136b9165cad86b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/gv80": {
       "brand": "Genesis",
@@ -1741,8 +1741,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "dcffced8c3871843e2156baad17bc66747a1efbf3f68e4613e612f0f3a61e912",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/gv80-coupe": {
       "brand": "Genesis",
@@ -1750,8 +1750,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "f6244ebc1b4baaa4ee98241f40461806c0828b748cd83b1165bbab9f6de3cd7b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.tesla.com/model3": {
       "brand": "Tesla",
@@ -1759,7 +1759,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.tesla.com/modely": {
       "brand": "Tesla",
@@ -1767,7 +1767,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.tesla.com/cybertruck/design": {
       "brand": "Tesla",
@@ -1775,7 +1775,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/telluride/specs-compare": {
       "brand": "Kia",
@@ -1783,8 +1783,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "86585262b65221d12e7698061a0d0e80fca624e7325654b2b5e0350f317297ba",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/ev6": {
       "brand": "Kia",
@@ -1792,8 +1792,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "2cec44732b05d57de67b271618bf07ef64a90b23e2fcea1d85cae291b10899b5",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/carnival-mpv": {
       "brand": "Kia",
@@ -1801,8 +1801,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "438c81559ec285f146d8a774af5d28a34d2b5061e4d770531f8e65647d33b17f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/sorento/specs-compare": {
       "brand": "Kia",
@@ -1810,8 +1810,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "3c33e65bca07a876d53674e567ec86dcf6f5be9d832e437b26ed010d94512dbc",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/ev9/specs-compare": {
       "brand": "Kia",
@@ -1819,8 +1819,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "43f874a26a428a8cdf27a7f12c4345587a1736a15ae34bc807f46ba8ebfd3e49",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/niro": {
       "brand": "Kia",
@@ -1828,8 +1828,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "ff4432ef418a87ce86de678a86ca667eed574c39b6dd3c405fdbb59d71b557ff",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/niro-ev": {
       "brand": "Kia",
@@ -1837,8 +1837,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "38f319885429c77206f228fac0625c11c2d7a26c9cadfd7ac4a12a4ddbb25be7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kiamedia.com/us/en/media/pressreleases/25004/kia-announces-pricing-for-2027-ev3": {
       "brand": "Kia",
@@ -1846,7 +1846,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/sportage-hybrid": {
       "brand": "Kia",
@@ -1854,8 +1854,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6f623c84a0483c01b417350e4cecd70709e16dc95cef4210d97bc6b631720314",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/k5": {
       "brand": "Kia",
@@ -1863,8 +1863,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "90bc1835a7f304351dc1c8322faae468a5f0a34d4c5c6cde9c1aa643c312a338",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kiamedia.com/us/en/models/k4/2026/pricing": {
       "brand": "Kia",
@@ -1872,7 +1872,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kiamedia.com/us/en/models/k4-hatchback/2026/pricing": {
       "brand": "Kia",
@@ -1880,7 +1880,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kiamedia.com/us/en/models/seltos/2027/pricing": {
       "brand": "Kia",
@@ -1888,7 +1888,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/trax": {
       "brand": "Chevrolet",
@@ -1896,8 +1896,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "1948145bb01969d386d7f4e37001806c259e3bb1fb9ccf5a682755464333fbf3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/trailblazer": {
       "brand": "Chevrolet",
@@ -1905,8 +1905,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "93e2bbf976bc12b10877b0fb2f614bdaf9c13700cbc59419c286d4dbb2bc0977",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/equinox": {
       "brand": "Chevrolet",
@@ -1914,8 +1914,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "1758991304bea948e661dac681ece749a44e874dc30108399011d9f4c9e97aa5",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/blazer": {
       "brand": "Chevrolet",
@@ -1923,8 +1923,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "1ceea79c9e5a2833a0f1c291d22394cb69e5c8ba75998899a45ba2088084e56e",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/traverse": {
       "brand": "Chevrolet",
@@ -1932,8 +1932,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d57d3a80cb8bb72e84697b778dbad5e604fac1e75f7d40eb64c63e1fbc1b3676",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/tahoe": {
       "brand": "Chevrolet",
@@ -1941,8 +1941,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "bb64061c72d4550f33be31cf389dcf69cf1f120959a6b8e4c5ff2aed9bd4b8d2",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/suvs/suburban": {
       "brand": "Chevrolet",
@@ -1950,8 +1950,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "4654a0bd06d4fe30cf3797e74616753161adc75c088d1b7de03100e16bbb19ca",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/trucks/colorado": {
       "brand": "Chevrolet",
@@ -1959,8 +1959,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6eb6856133a7972ee8728f54f90b836a689cf039782bf0ddddf5b94d5846c329",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/trucks/silverado/1500": {
       "brand": "Chevrolet",
@@ -1968,8 +1968,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "17202fb11898bf3a42e8abc23538549739ea9d5a9fdab2c0e0e7a218c2a3b28f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/trucks/silverado/2500hd-3500hd": {
       "brand": "Chevrolet",
@@ -1977,8 +1977,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "b7e790f4c12ab6e8bf474d84f1e3e30ceb64e0ddd11588b6fb8579b9b5e154dc",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/electric/silverado-ev": {
       "brand": "Chevrolet",
@@ -1986,8 +1986,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "4172ff5047c0c7e3c5b5dace6352cb55770c75e291d6b78589f3678fcd3fe2fc",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/electric/equinox-ev": {
       "brand": "Chevrolet",
@@ -1995,8 +1995,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "224c1e5b205875ea9ea1df2839fb9f6cf37e90733463ec9300872d91f75ac0ce",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/electric/blazer-ev": {
       "brand": "Chevrolet",
@@ -2004,8 +2004,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "916aaf12d3f7a480b2e62a8036bfdc6f4c93de3bc0a86b682493bebf389ab063",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/electric/bolt-ev": {
       "brand": "Chevrolet",
@@ -2013,8 +2013,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "18a926ac2804bac93d4767ab031562e107e4a5e4b80efb312b3e9c4e0ac2ef33",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/performance/corvette": {
       "brand": "Chevrolet",
@@ -2022,8 +2022,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "21678df1ddb40d1b66d2b16eb07241c4fdb0223c6b1ae217fd31fbf4945b2b54",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/bmo.ram_1500_dt.html": {
       "brand": "Ram",
@@ -2031,8 +2031,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "9bb7cf84c9efb9b5243f228474ad1d994eccff5745fd6b5f178f38140fb1afe3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/bmo.ram_2500.html": {
       "brand": "Ram",
@@ -2040,8 +2040,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d0bdb817bd937fc63a4fe58bc92f3f91b442cd9c6334e29dd7a15a32a28da478",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/bmo.ram_3500.html": {
       "brand": "Ram",
@@ -2049,8 +2049,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d27ef7b4af102880db87c2f1d23650e88babfa8ec4b9a2a429f65676406e9500",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/bmo.ram_promaster.html": {
       "brand": "Ram",
@@ -2058,8 +2058,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "cb54197068770fa51f6b9876a6198fb889dc8f22e7cd62c2cf79482c5f4a7e9d",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/electric/ram-promaster-ev.html": {
       "brand": "Ram",
@@ -2067,8 +2067,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "6492803808eb582dc084198a0b734d41b51c8fd28f36b9e7d060dffc1ff075bb",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/ram-chassis-cab.html": {
       "brand": "Ram",
@@ -2076,8 +2076,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "39070b258a35686f6de7c2dd16018ee2300b0a25bf9a5085c02fd2766181d082",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/electric/1500-rev.html": {
       "brand": "Ram",
@@ -2085,8 +2085,8 @@
       "kind": "model",
       "status": 200,
       "fingerprint": "d697d34faab98693df31baf9d4b25d2fda407fc8162d22a0b1d2b375a1fedcce",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/ex30-electric/": {
       "brand": "Volvo",
@@ -2094,7 +2094,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/ex40-electric/": {
       "brand": "Volvo",
@@ -2102,7 +2102,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/ex90-electric/": {
       "brand": "Volvo",
@@ -2110,7 +2110,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/xc40/": {
       "brand": "Volvo",
@@ -2118,7 +2118,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/xc60/": {
       "brand": "Volvo",
@@ -2126,7 +2126,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/xc60-hybrid/": {
       "brand": "Volvo",
@@ -2134,7 +2134,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/xc90/": {
       "brand": "Volvo",
@@ -2142,7 +2142,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/xc90-hybrid/": {
       "brand": "Volvo",
@@ -2150,7 +2150,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/v60-cross-country/": {
       "brand": "Volvo",
@@ -2158,7 +2158,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/suvs-crossovers/escape/": {
       "brand": "Ford",
@@ -2166,7 +2166,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/bronco-sport/choose-model/": {
       "brand": "Ford",
@@ -2174,7 +2174,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/mach-e/choose-model/": {
       "brand": "Ford",
@@ -2182,7 +2182,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/explorer/choose-model/": {
       "brand": "Ford",
@@ -2190,7 +2190,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/bronco/choose-model/": {
       "brand": "Ford",
@@ -2198,7 +2198,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/expedition/choose-model/": {
       "brand": "Ford",
@@ -2206,7 +2206,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/maverick/choose-model/": {
       "brand": "Ford",
@@ -2214,7 +2214,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/ranger/choose-model/": {
       "brand": "Ford",
@@ -2222,7 +2222,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/f150/choose-model/": {
       "brand": "Ford",
@@ -2230,7 +2230,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/superduty/choose-model/": {
       "brand": "Ford",
@@ -2238,7 +2238,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/commercial-trucks/transit-cargo-van/": {
       "brand": "Ford",
@@ -2246,7 +2246,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/build-price/mustang/choose-model/": {
       "brand": "Ford",
@@ -2254,7 +2254,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.acura.com/cars/integra/pricing-and-specs": {
       "brand": "Acura",
@@ -2262,7 +2262,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.acura.com/-/media/Files/Vehicles/ADX/2026/Acura-2026-ADX-Fact-Sheet.pdf": {
       "brand": "Acura",
@@ -2270,7 +2270,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.acura.com/suvs/rdx": {
       "brand": "Acura",
@@ -2278,7 +2278,7 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.acura.com/suvs/mdx/pricing-and-specs": {
       "brand": "Acura",
@@ -2286,15 +2286,15 @@
       "kind": "model",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.tatamotors.com/passenger-vehicles/": {
       "brand": "Tata Motors",
       "model": "",
       "kind": "brand",
-      "status": 200,
+      "status": 0,
       "fingerprint": "50b5a0f90e73b0c1e2329c0cbecd1c61d95214e9f01bb54455e519469a989e96",
-      "checked_at": "2026-12-07T16:08:38+00:00",
+      "checked_at": "2026-12-08T15:51:30+00:00",
       "last_success_at": "2026-12-07T16:08:38+00:00"
     },
     "https://www.audiusa.com/en/models/": {
@@ -2304,7 +2304,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.chevrolet.com/vehicles": {
       "brand": "Chevrolet",
@@ -2313,8 +2313,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "cac3a6039065ccdcdf6aa8657cf99f2395b8115dee983c36593baa122545afa4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ford.com/showroom/": {
       "brand": "Ford",
@@ -2323,7 +2323,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.gmc.com/vehicles": {
       "brand": "GMC",
@@ -2332,8 +2332,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "64073c2008e5ad6132beddf8ad1602e11ddf94f2d01efdb064048d4a5979382c",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.genesis.com/us/en/models": {
       "brand": "Genesis",
@@ -2342,8 +2342,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "7cd49c3e093ecc1ff921144100e4eee8deb602cbfca158b4cf0dec471eb6ae54",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://automobiles.honda.com/vehicles": {
       "brand": "Honda",
@@ -2352,7 +2352,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.hyundaiusa.com/us/en/vehicles": {
       "brand": "Hyundai",
@@ -2361,8 +2361,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "e974c6dc0f85907745eaf82a59316318dfc6af0850488bdf5125a867adf1af91",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.jeep.com/vehicle-selector.html": {
       "brand": "Jeep",
@@ -2371,8 +2371,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "dc19d942b78871b58771a9afcabf756ddea68e448653fd7e36c7c6a7d3a2b90a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.kia.com/us/en/vehicles": {
       "brand": "Kia",
@@ -2381,8 +2381,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "7b643254bd7beb98f1c4a144fe1fb19d9bfe05b54768a00212bfb0dd5c6752be",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.landroverusa.com/vehicles/index.html": {
       "brand": "Land Rover",
@@ -2391,8 +2391,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "bf7d2bf5928e90f1da11addd3b73993e53ad15b40bb62df92ca6b5904b8efc8b",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.lexus.com/models": {
       "brand": "Lexus",
@@ -2401,8 +2401,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "aabd0f29097f46baa41bb77c5560410af686ae89545f1a15491b62c3ab7666ac",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mazdausa.com/vehicles": {
       "brand": "Mazda",
@@ -2411,8 +2411,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "618ba9ede1517d13b3499fed9ada3311d527021cdefa42c56a4cc9408d6418c8",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.mbusa.com/en/all-vehicles": {
       "brand": "Mercedes-Benz",
@@ -2421,8 +2421,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "756a1f60de0d6fe5cee6ab70a21ebb28a7ce1968c10dd393b9eabdf18a2f18f3",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.nissanusa.com/vehicles.html": {
       "brand": "Nissan",
@@ -2431,8 +2431,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "c5afe9cee93acd4dfda989930138399edda7c3bf76c463719ac6d223f7f47b54",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.porsche.com/usa/models/": {
       "brand": "Porsche",
@@ -2441,7 +2441,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.ramtrucks.com/vehicle-selector.html": {
       "brand": "Ram",
@@ -2450,8 +2450,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "032ac14e67c7978932800efcdc066088395570b70f91d56d1a1ce0e14bda32c7",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.subaru.com/vehicles.html": {
       "brand": "Subaru",
@@ -2460,7 +2460,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.tesla.com/": {
       "brand": "Tesla",
@@ -2469,7 +2469,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.toyota.com/all-vehicles/": {
       "brand": "Toyota",
@@ -2478,8 +2478,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "a2cd7ed75e909652e508319199dffeb3bb4e2e8d19719dfad8c4195eb52aa5e4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.vw.com/en/models.html": {
       "brand": "Volkswagen",
@@ -2488,8 +2488,8 @@
       "market": "U.S. retail",
       "status": 200,
       "fingerprint": "347893458b79a848b39937931b3902b1b42c44c07203bab05e1daf667143ac23",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.volvocars.com/us/cars/": {
       "brand": "Volvo",
@@ -2498,7 +2498,7 @@
       "market": "U.S. retail",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://www.bydglobal.com/en/car.html": {
       "brand": "BYD",
@@ -2507,7 +2507,7 @@
       "market": "Global / selected markets",
       "status": 0,
       "fingerprint": "3d0c22886e37ef156c127cef1f8ba046a908b341cdbf8543931b9aa54e984ce4",
-      "checked_at": "2026-12-07T16:08:38+00:00",
+      "checked_at": "2026-12-08T15:51:30+00:00",
       "last_success_at": "2026-11-25T14:52:29+00:00"
     },
     "https://cars.tatamotors.com/": {
@@ -2517,7 +2517,7 @@
       "market": "India",
       "status": 0,
       "fingerprint": "",
-      "checked_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00"
     },
     "https://auto.mahindra.com/suv": {
       "brand": "Mahindra",
@@ -2526,8 +2526,8 @@
       "market": "India",
       "status": 200,
       "fingerprint": "68266043c39ee7851081bb05fea61c7f82b7a149ab608cdb3e36d879f67c24be",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://ev.tatamotors.com/product-compare.html": {
       "brand": "Tata Motors",
@@ -2536,8 +2536,8 @@
       "market": "India",
       "status": 200,
       "fingerprint": "7a5c13d203b4aaeb7fc03482a2498c53a99660a9ea4f508391df3158725c420a",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://auto.mahindra.com/": {
       "brand": "Mahindra",
@@ -2546,8 +2546,8 @@
       "market": "India",
       "status": 200,
       "fingerprint": "4fe47a84d2b8d379f9833aefa2338668dc00a07fdbad6e56a1a4510d11c591c1",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     },
     "https://auto.mahindra.com/press-release/mahindra-leadership-team.html": {
       "brand": "Mahindra",
@@ -2556,8 +2556,8 @@
       "market": "India",
       "status": 200,
       "fingerprint": "2a5b99c5a9b0636605d0f9e884bbf8f9c89d98b6ac0fbf7e09acd48b9ea1b79f",
-      "checked_at": "2026-12-07T16:08:38+00:00",
-      "last_success_at": "2026-12-07T16:08:38+00:00"
+      "checked_at": "2026-12-08T15:51:30+00:00",
+      "last_success_at": "2026-12-08T15:51:30+00:00"
     }
   }
 }

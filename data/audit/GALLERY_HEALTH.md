@@ -1,6 +1,6 @@
 # DriveSpecLab Gallery Health & Production Readiness
 
-Generated: 2026-12-09T17:16:48.016426+00:00
+Generated: 2026-12-10T18:50:27.618637+00:00
 
 - Models scanned: **282**
 - Models with galleries: **30**

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:06:22+00:00",
+  "generated": "2026-12-11T21:20:26+00:00",
   "count": 203,
   "changes": [
     {
@@ -8,9 +8,9 @@
       "model": "",
       "kind": "brand",
       "previous_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "new_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "new_fingerprint": "c4640445294a2a66400bf94a5c56f7b3967e2d197b6d052e773d15e077ed4a57",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-evoque/models-and-specifications.html",
@@ -28,9 +28,9 @@
       "model": "Armada",
       "kind": "model",
       "previous_fingerprint": "ae796f8b2f65e00a668c1ced82334da8d13ca5fc74982174c64560a535eddeb7",
-      "new_fingerprint": "0ed37a25048067004e98ea2d8d33037c8dee9e39cb6225c2ef71d2dbae5f710c",
+      "new_fingerprint": "5b9cda81148c4673a0c46bb726ce0ae4b2c217ce2f8e6c23038f64a3bd278815",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.chevrolet.com/suvs/trax",
@@ -128,9 +128,9 @@
       "model": "Silverado HD",
       "kind": "model",
       "previous_fingerprint": "835b6626b93f1f4f272ad51dc2a040b38f536eca0d60ff23d2b88cd9c963de9a",
-      "new_fingerprint": "b7e790f4c12ab6e8bf474d84f1e3e30ceb64e0ddd11588b6fb8579b9b5e154dc",
+      "new_fingerprint": "d38d8fd0ae3e6e750f0e85a3481732784f09b7295bb982b343cfeb7405b56ef4",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-20T13:31:27+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.chevrolet.com/electric/silverado-ev",
@@ -148,9 +148,9 @@
       "model": "Equinox EV",
       "kind": "model",
       "previous_fingerprint": "c6f20689fed6a2eec14ffb020ef34d3dbca98c77215fffbe1869c3c3c60c278a",
-      "new_fingerprint": "224c1e5b205875ea9ea1df2839fb9f6cf37e90733463ec9300872d91f75ac0ce",
+      "new_fingerprint": "3695fc6115c5b3b52fb39bfd30621cb65564d0fda7c39fc32d6dd05d0098223a",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-11-19T13:49:40+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.chevrolet.com/electric/blazer-ev",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "4f649ea894a798966c223e380ddd80fa38ecd6b5c70aa497b869fbf38a861a8d",
+      "new_fingerprint": "7afceafdc952a7b91c797d85b698af557f050cddc58b6a650b66afc864f7414d",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "22151d3a7e354846aefa875dc5e2e00d164c1a14d808c41fc86313479ae34a36",
+      "new_fingerprint": "73a3424c127e4e22ab421b6da7186669ac85ac3fd38594e561c7492b76c94639",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -490,9 +490,9 @@
       "model": "Terrain",
       "kind": "model",
       "previous_fingerprint": "3f89890f7156859c1779509913680905a575f2bcd926aa9efd571438f95ca3d3",
-      "new_fingerprint": "9cfab0c3b0c2f5cfb21868b3234fe9a462e12165cc2847ceb9a0adf73e781782",
+      "new_fingerprint": "e5353caeb3b0301249a3cf5cad19a8293432f4a2316d3f7effcb70db1eb811d0",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/suvs/previous-year/acadia",
@@ -500,9 +500,9 @@
       "model": "Acadia",
       "kind": "model",
       "previous_fingerprint": "c73a44391ef1e0737248d3f0f3da35ce3a352c54f167aa3adbec486d3ef67e41",
-      "new_fingerprint": "7c83f79840319353b03ab2fd978955b3ce891984a32838e64b88baad9e626ac2",
+      "new_fingerprint": "d220dd012671cf6ed4fd7c068a5d2bd23043fb13f8034e2cbcda3b78565ea943",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/suvs/yukon",
@@ -510,9 +510,9 @@
       "model": "Yukon",
       "kind": "model",
       "previous_fingerprint": "02c4f8c9fe46ff674f23aa8f2e4af8c05532bf5f2fc0d6a58da94d1168ef9012",
-      "new_fingerprint": "b0de9612fa90a6f35f0b9b4d463666cf3238e0b521ba2d02f2eb9727c9daf212",
+      "new_fingerprint": "05e2bbcdab3be8e9a5e0819b22221b730bf60f9c8a960848f2b1f9e9d5bfd2fe",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/sierra-3500hd-chassis-cab",
@@ -520,9 +520,9 @@
       "model": "Sierra 3500HD Chassis Cab",
       "kind": "model",
       "previous_fingerprint": "b89341c6d545390ebd73f2f81e73e038e8a8026d4c52333e5712f29804e2960d",
-      "new_fingerprint": "6b9be3b270552a80b1527df2632aab48943d8b68942685d76e46d26f49b5d299",
+      "new_fingerprint": "b184b529df72447be64df6ed8cbf487e1b964ef5f90b1fe80f63ff3e7aad22da",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/electric/sierra-ev",
@@ -530,9 +530,9 @@
       "model": "Sierra EV",
       "kind": "model",
       "previous_fingerprint": "0eb3f26a8de38c311ff898b05752b26aa1203077ba6db104b117ba857b24f8d1",
-      "new_fingerprint": "b026089535b6be59ce6aa278a246b392f27e38fff7f0fd362d4a8beebc72de46",
+      "new_fingerprint": "17a700cc395dffe801d0773ebc06d0c4fedae2007ef0bc8490a91bc2b6199c25",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/electric/hummer-ev/suv",
@@ -540,9 +540,9 @@
       "model": "HUMMER EV SUV",
       "kind": "model",
       "previous_fingerprint": "08b5d7e521341eaecda0d6c07fad7000e1602b0640de7a0cdc6b5e149f969177",
-      "new_fingerprint": "f73ef509baa8fb3f4dbf56a692494b5d9289243f3d7fb8fe6fea18da48e60f93",
+      "new_fingerprint": "3d74db4d9662f7b26b03e79eb02160d35b6e59c8bd442d674a55e406e36ac0bc",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/electric/hummer-ev/pickup-truck",
@@ -550,9 +550,9 @@
       "model": "HUMMER EV Pickup",
       "kind": "model",
       "previous_fingerprint": "063085d141105e177c6e85ac129a0dba189f260eed6be94eda71f3dfe54ce54c",
-      "new_fingerprint": "9a36d6e9a1760d8aaa37af71fb388ae3b5e2cb012ac643de9064755507154a9f",
+      "new_fingerprint": "a38cd87c1e0c2d54f1997fe9ba2b2e2cfa8bc57ea29de226202d4bdbf1083b20",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/vans/previous-year/savana/cargo",
@@ -560,9 +560,9 @@
       "model": "Savana Cargo 2500",
       "kind": "model",
       "previous_fingerprint": "16df64c888189dbb875b765671c62cd3b4333be736254a2a8836f2a0fb4d795b",
-      "new_fingerprint": "e55baf78338abca6bdc2320df838277b3deaa9e2a419ab2d312f7f426f840b68",
+      "new_fingerprint": "8b143c8d6692b4b6f96af76b0906cb1e299aad580c029fc33ff973770165906f",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/e-class/wagon",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
+      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -600,9 +600,9 @@
       "model": "GLS",
       "kind": "model",
       "previous_fingerprint": "4e981f1220efb6f18b355a880ec6c42e34587e95ba16994f5fcf7422a284590a",
-      "new_fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
+      "new_fingerprint": "96274fae22b6991fcf602273b15efcb1c442fe342bf4b859020d900883012ceb",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-11-27T14:15:18+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
@@ -610,9 +610,9 @@
       "model": "EQB",
       "kind": "model",
       "previous_fingerprint": "e93135ad15847ed1410e37a89cad24dffd88cda5ffb94a0a7b6b96d6c9343789",
-      "new_fingerprint": "47344ef323fcafcaf0d3270f8f95b50158889347676c0a8ef1c9e60ddf1ccc33",
+      "new_fingerprint": "e7a50e5a251e014a92fb2d2e8d64b5efe75330439fd123d96a2c0f479ed99399",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
+      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -713,9 +713,9 @@
       "model": "Canyon",
       "kind": "model",
       "previous_fingerprint": "73a49c1dcfa2b4d669267c42a5fee0d1b65ba2f5a0bbbfccb9d2c2b3c8f6be59",
-      "new_fingerprint": "b2de41f2f93ad961f4443cbd77f2bfea37d09fcc581d0212a2cf5ddbc9ec11d3",
+      "new_fingerprint": "c2dbc6c18b8ecc4ab701c43aed9ee30ce5e39a3a7769e1f2d65626d15d9b1d2f",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/sierra/1500",
@@ -723,9 +723,9 @@
       "model": "Sierra 1500",
       "kind": "model",
       "previous_fingerprint": "7df18bd1cdb7617f35e4015463ca0c654b770f26f920f380aac6cce0595d08e1",
-      "new_fingerprint": "c6525147df40a1ff496addf02d0af63498b963382b4db11822fa28cf7283c43f",
+      "new_fingerprint": "2b091343de4b82629dcde4169c5e0d5b6a13b328612dfb938614c5ddda038270",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/sierra/2500hd-3500hd",
@@ -733,9 +733,9 @@
       "model": "Sierra 2500HD",
       "kind": "model",
       "previous_fingerprint": "41818721498e10349822c2eb271e45d8fd643b789c7c160717ab12e8b5d43eed",
-      "new_fingerprint": "f452ddb3250964b43278a4bf585c7c6dd44926e5c9e714a63c33b8656139b515",
+      "new_fingerprint": "f353d8b7f0b4faedbae34af0c9ec4942055d64f60affc7439a934daf6eaa32da",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.gmc.com/vans/previous-year/savana/passenger",
@@ -743,9 +743,9 @@
       "model": "Savana Passenger 2500",
       "kind": "model",
       "previous_fingerprint": "06b99d67ed610c414e0913a9952544f540ce12410afb0d4bb425d9ec0a1841da",
-      "new_fingerprint": "84401d70443fa0ee559827951db15e08e465bd49fa609617c49b50a9d73ab355",
+      "new_fingerprint": "6511ce0b7070e2bfc408fe51c2de625fa013f4775b9f5b4e8e1eb2a03a5e546a",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/s-class/sedan",
@@ -763,9 +763,9 @@
       "model": "EQE Sedan",
       "kind": "model",
       "previous_fingerprint": "56aa6f1d36edb89973283560aece4c8ea4c398fe811004406dbabbdb0aa03cfe",
-      "new_fingerprint": "ed1501fff27d14eb0557d64af9c5a8a071c0eadbae107924fa17023bf6758c18",
+      "new_fingerprint": "829ca729068fe66f26f804de75e4d470bbfdb0d9cdaf0728e6a3996b7ed9d15e",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/c-class/sedan",
@@ -793,9 +793,9 @@
       "model": "SL Roadster",
       "kind": "model",
       "previous_fingerprint": "0a72ab0841afe04d302a22f4016e6c1c4bcdba6383a2e660c0bf5fddb9c8ba76",
-      "new_fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
+      "new_fingerprint": "eaad72085ab595ad06f46975e38781c3981807e93e5c2692042ea746ba3e98e9",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-06T13:53:34+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
+      "new_fingerprint": "d55045d6aed7d39d34efc2b1e135a54a5156614ab3eb8939eac75be22d3c7249",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "7a242ad5296ea7eac0dda8ae11af601504e59e75779dfcd48802a7349fa2f5d6",
+      "new_fingerprint": "355bb1b388cf939e7d018a86dbb9d43e4c4d1edd07d0f791f3a30f0131f3ccce",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -1436,9 +1436,9 @@
       "model": "Versa",
       "kind": "model",
       "previous_fingerprint": "aa757bc77af429ba8dce7a9c42fa868c29e665513a3b89171cee770983e3576a",
-      "new_fingerprint": "762ec566670c29a8c3aaf9f7720e2bc81c97213345721a8d92dc67c99e9c76df",
+      "new_fingerprint": "27e18d94ac9872a1c73eb22496941992d279a0953bcc100b3e8415c33073fa17",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/cle/cabriolet",
@@ -1517,9 +1517,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "8014fb9b4700db4987e97b9e912e9ff4b3d503998ce4767b198fdc37a77e39f8",
-      "new_fingerprint": "5748fbcbd12697588e5b6a44d63f9c3c0e20b2afb911b5dd7d2668b29d430377",
+      "new_fingerprint": "b7b4558443671233eb3054d3c5b2b954e93849cebb69a1f93b5b4dfd04f25742",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.ramtrucks.com/bmo.ram_1500_dt.html",
@@ -1628,9 +1628,9 @@
       "model": "GLB",
       "kind": "model",
       "previous_fingerprint": "6b7220c7b10c3e9b996bf6b9dcba244238aff5cb35e0e602851e8b8ce4bda54b",
-      "new_fingerprint": "d905f781ac8105e18853b061cec3b92ce75504e28d8e89e1e16403cb2050cbb5",
+      "new_fingerprint": "86cf644471b0c2b9f85b4d7bf5b873ee672722dc651f21c23b65cc57413d57d0",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/coupe",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
+      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-11-19T13:49:40+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",
@@ -1800,9 +1800,9 @@
       "model": "G-Class",
       "kind": "model",
       "previous_fingerprint": "f7f15619becf8ef78e63f7e1fbd04bd93e6e352672ca86089d2fb3d0d7bb490b",
-      "new_fingerprint": "fb75462035cb42859c4b30d50d869deab1e34f30ed0379d3774d3804ea8b66c5",
+      "new_fingerprint": "0615435413e69cedcb81599fdc10cc2825ef0643ff16544005fc1b20bc91c81c",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-11T21:20:26+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/build-and-price/2026/g90",

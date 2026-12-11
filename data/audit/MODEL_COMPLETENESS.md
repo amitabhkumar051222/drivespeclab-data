@@ -1,6 +1,6 @@
 # DriveSpecLab Model Data Completeness
 
-Generated: 2026-12-10T18:49:04.059177+00:00
+Generated: 2026-12-11T20:00:14.986540+00:00
 
 - Current models audited: **278**
 - 6-image gallery complete: **30 (10.8%)**

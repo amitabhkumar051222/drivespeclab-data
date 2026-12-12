@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:20:26+00:00",
+  "generated": "2026-12-12T20:01:19+00:00",
   "count": 203,
   "changes": [
     {
@@ -28,9 +28,9 @@
       "model": "Armada",
       "kind": "model",
       "previous_fingerprint": "ae796f8b2f65e00a668c1ced82334da8d13ca5fc74982174c64560a535eddeb7",
-      "new_fingerprint": "5b9cda81148c4673a0c46bb726ce0ae4b2c217ce2f8e6c23038f64a3bd278815",
+      "new_fingerprint": "978602bb518d0c6a6bf5b4ec0e380e039105ea0e72984237f57df50d6e6a68f3",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.chevrolet.com/suvs/trax",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "7afceafdc952a7b91c797d85b698af557f050cddc58b6a650b66afc864f7414d",
+      "new_fingerprint": "e12cbcefe0a698c11b6193ac2d66d6b3c820df96e8ebc821d01ffa8652076be2",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "73a3424c127e4e22ab421b6da7186669ac85ac3fd38594e561c7492b76c94639",
+      "new_fingerprint": "c1fb0086721bc122e3c554817bb87d5a06e71900e3964007e56215330cd6b39f",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -600,9 +600,9 @@
       "model": "GLS",
       "kind": "model",
       "previous_fingerprint": "4e981f1220efb6f18b355a880ec6c42e34587e95ba16994f5fcf7422a284590a",
-      "new_fingerprint": "96274fae22b6991fcf602273b15efcb1c442fe342bf4b859020d900883012ceb",
+      "new_fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
+      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -753,9 +753,9 @@
       "model": "S-Class",
       "kind": "model",
       "previous_fingerprint": "153501aae648c32dca325b05743b14fd35b87e88fa39abff8b9518ab0f088056",
-      "new_fingerprint": "dc73f94ae09df6e047b0040c03b8a4fa06aab1d0c64a150b4dde866ecb159af2",
+      "new_fingerprint": "aca1ca524cdb28397ef9d32faf41d7332f994ff2098699d8237c8afe8a063530",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/sedan",
@@ -763,9 +763,9 @@
       "model": "EQE Sedan",
       "kind": "model",
       "previous_fingerprint": "56aa6f1d36edb89973283560aece4c8ea4c398fe811004406dbabbdb0aa03cfe",
-      "new_fingerprint": "829ca729068fe66f26f804de75e4d470bbfdb0d9cdaf0728e6a3996b7ed9d15e",
+      "new_fingerprint": "ed1501fff27d14eb0557d64af9c5a8a071c0eadbae107924fa17023bf6758c18",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/c-class/sedan",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
+      "new_fingerprint": "9b9e493e442eae3cb20c5c2786eb9d88ba862084616107fd33e3c5953cdc7879",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-07T16:08:38+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -783,9 +783,9 @@
       "model": "AMG GT Coupe",
       "kind": "model",
       "previous_fingerprint": "cb84e603088855abe108a9b1eb3019b751540c5c7fd867d9c129cf2888e34263",
-      "new_fingerprint": "70175988a01737c35f590fb596dc3828e49c6101bc6a1eb95885a1c82e1900a4",
+      "new_fingerprint": "0fda682a438df63edab71e7e204789857f8889d7a8fa0f3cba17ab3680777e04",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/sl/roadster",
@@ -793,9 +793,9 @@
       "model": "SL Roadster",
       "kind": "model",
       "previous_fingerprint": "0a72ab0841afe04d302a22f4016e6c1c4bcdba6383a2e660c0bf5fddb9c8ba76",
-      "new_fingerprint": "eaad72085ab595ad06f46975e38781c3981807e93e5c2692042ea746ba3e98e9",
+      "new_fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
@@ -833,9 +833,9 @@
       "model": "EQS Sedan",
       "kind": "model",
       "previous_fingerprint": "8a34d98e8bc8f55086d4e70d35ebe55f1f15918b6b83fe3782d3b514da5fe2a0",
-      "new_fingerprint": "3ef68c569e983f18c8a7329fceb9ce0237afe39c927e55cddf6ba4cf09ea8b99",
+      "new_fingerprint": "670f891c780a65c2716b739d29b25972b4545ce0c775263387764855cff28c1f",
       "detected_at": "2026-10-26T10:27:42+00:00",
-      "last_changed_at": "2026-12-03T04:13:41+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/wrx/2026.html",
@@ -1517,9 +1517,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "8014fb9b4700db4987e97b9e912e9ff4b3d503998ce4767b198fdc37a77e39f8",
-      "new_fingerprint": "b7b4558443671233eb3054d3c5b2b954e93849cebb69a1f93b5b4dfd04f25742",
+      "new_fingerprint": "4c5e1b73d10e3f153c45612ca2db9acbfce0d85c9d26f22cb2ddb307de43421e",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.ramtrucks.com/bmo.ram_1500_dt.html",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
+      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",
@@ -1769,9 +1769,9 @@
       "model": "GLC",
       "kind": "model",
       "previous_fingerprint": "75294e60ae78126720f38c669bb28e024e33c7fddd0c4a1dcd1efe8c2955bcd2",
-      "new_fingerprint": "59b259ce3ad7914af4d12006e804ac9dc52156d111122628d78107223a7f5cb9",
+      "new_fingerprint": "9f32c39c6b3f5a6a2c290ea54db90fba99579251be957342b926ee6d48bb5fe7",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-11-19T13:49:40+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.bydglobal.com/en/car.html",
@@ -1790,9 +1790,9 @@
       "model": "CLE Coupe",
       "kind": "model",
       "previous_fingerprint": "0fd7062816f8a51b9fce59b95e8c49df930b34671ac0a4584318ba7a72300352",
-      "new_fingerprint": "061ab0d9defe5934e400da0de39dc858d771bfc1e7951cccb0e68fb1256470cf",
+      "new_fingerprint": "678834b5b2efe027042f1e9e7bca64a9ef1872040cd5b4fff5c8f438867398fc",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-03T04:13:41+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/g-class/suv",
@@ -1800,9 +1800,9 @@
       "model": "G-Class",
       "kind": "model",
       "previous_fingerprint": "f7f15619becf8ef78e63f7e1fbd04bd93e6e352672ca86089d2fb3d0d7bb490b",
-      "new_fingerprint": "0615435413e69cedcb81599fdc10cc2825ef0643ff16544005fc1b20bc91c81c",
+      "new_fingerprint": "fb75462035cb42859c4b30d50d869deab1e34f30ed0379d3774d3804ea8b66c5",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-12T20:01:19+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/build-and-price/2026/g90",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:01:19+00:00",
+  "generated": "2026-12-13T19:27:38+00:00",
   "count": 203,
   "changes": [
     {
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "e12cbcefe0a698c11b6193ac2d66d6b3c820df96e8ebc821d01ffa8652076be2",
+      "new_fingerprint": "5d728700bfcc8f52a89c3a6133d28f4635a74eab185a3d504e9156acc090f500",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-13T19:27:38+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "c1fb0086721bc122e3c554817bb87d5a06e71900e3964007e56215330cd6b39f",
+      "new_fingerprint": "2849b321e972b583f9dd7cbc17f91b63db52febb3dd83e500809c0c1060f0997",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-13T19:27:38+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
+      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-13T19:27:38+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",

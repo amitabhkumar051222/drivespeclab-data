@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:13:22+00:00",
+  "generated": "2026-12-18T10:45:49+00:00",
   "count": 203,
   "changes": [
     {
@@ -18,9 +18,9 @@
       "model": "Range Rover Evoque",
       "kind": "model",
       "previous_fingerprint": "38958f6ca19c882904133d75ec73c60daa80cab36f16a1f4f5571868ddc4536f",
-      "new_fingerprint": "b27e74d2a064af4a8a78dd8b7786888abeaf191b229045b3e7963b357bcee8b3",
+      "new_fingerprint": "cf3e90845de87c427cb656c6cb5c0255cf41b7085e2437a5604031fcc595acaf",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-07T16:08:38+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/armada.html",
@@ -28,9 +28,9 @@
       "model": "Armada",
       "kind": "model",
       "previous_fingerprint": "ae796f8b2f65e00a668c1ced82334da8d13ca5fc74982174c64560a535eddeb7",
-      "new_fingerprint": "ef87ada95426a62022eb1bbda5c5a162e836efcc8362415539b46455409472d4",
+      "new_fingerprint": "1b4b8808a0c415297ceaae2313489d0fb64a749ca1f83ccfdca5ec53b5e27f69",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-16T00:41:35+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.chevrolet.com/suvs/trax",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "e12cbcefe0a698c11b6193ac2d66d6b3c820df96e8ebc821d01ffa8652076be2",
+      "new_fingerprint": "58cc40c527be3e7e75363d7d8c6e06f52a98f8391a03f46b21794ee14c0da9e4",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-16T15:36:24+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "e5590c8c1f48e92ae10dcf16bd2700bc4870d6dbd0360fd351c0faebe0bc17c5",
+      "new_fingerprint": "ce0ddaf789261a1db8c83123f6a64639a774561a3632433047287378da43dd42",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -350,9 +350,9 @@
       "model": "Defender",
       "kind": "model",
       "previous_fingerprint": "9e2bb3b84f7191bb0a1251172ace94a1a3dbb5a8118fcea67b57ac30585f50a0",
-      "new_fingerprint": "891a929ae897d0b2f2f1262687d5963fcf523dc7fa6c903cc976352c9899aaa2",
+      "new_fingerprint": "d2f1540f13f56b4e1a5e97950cbbae7722f37679ed718d0c964d08dae5d1cef0",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-03T04:13:41+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.landroverusa.com/discovery/discovery/models-and-specifications.html",
@@ -360,9 +360,9 @@
       "model": "Discovery",
       "kind": "model",
       "previous_fingerprint": "f5d7eaee6d64e67c2f041ec2f3c95184a4c82e507da29427511ca7430abca36e",
-      "new_fingerprint": "43f4165156af482371bd90433010d36cf0f541dd84622c17d780025d61ae2797",
+      "new_fingerprint": "3cbf2bdda75d9d55b262ccb672769b122f59c016ccd391162de86482803b7da9",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-08T15:51:30+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.landroverusa.com/discovery/discovery-sport/models-and-specifications.html",
@@ -370,9 +370,9 @@
       "model": "Discovery Sport",
       "kind": "model",
       "previous_fingerprint": "1c5b357141017ab71128c957a064ae5ff44f4a023b5a664090c5c5b72b854cb6",
-      "new_fingerprint": "61c19c5f083e9b057232eb9f71aad0ce981080aba25155f3a1ac0a690e84c3fc",
+      "new_fingerprint": "3a1b7e309c41b307b1024282acf796d09dc084189f477c89b12b7158be1999ac",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-08T15:51:30+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.jeep.com/wrangler.html",
@@ -580,9 +580,9 @@
       "model": "GLA",
       "kind": "model",
       "previous_fingerprint": "b5aeaae93c1b9305acbb563c670c84a41da4c0a44ce8f3183ab02fe8c8f040b7",
-      "new_fingerprint": "8377e71b0ce88bd97b1afed965e20ea95f14007391675611a70edafeff6e1f77",
+      "new_fingerprint": "cea53116f50ace41cd2fd14dddd4f6ac432ce08c6ecef4daa50815d9928b0332",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/suv",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
+      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -630,9 +630,9 @@
       "model": "Mercedes-Maybach GLS",
       "kind": "model",
       "previous_fingerprint": "4de062f0d2dfe0db96d7fe6e196b8dd27a76cc3a47e6784564737437631269f0",
-      "new_fingerprint": "5d1839eae93c3c9f5a4a66f7ba65a1c54a9156668948bfe213290a7e72624598",
+      "new_fingerprint": "67effd515ca951efe9f00b1696da18068b7a1eceee03099317a1ae9a9452997d",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.jeep.com/vehicle-selector.html",
@@ -652,9 +652,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "dfcd94edec82ac54edd101d76ca0449855837381368dbe3e3911f7d8628f8aa8",
-      "new_fingerprint": "756a1f60de0d6fe5cee6ab70a21ebb28a7ce1968c10dd393b9eabdf18a2f18f3",
+      "new_fingerprint": "9518341e62e59af5be3137ae1eb66ed0044e135e1522bccad4c5d1bf7226dfdc",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-11-19T13:49:40+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.vw.com/en/models.html",
@@ -673,9 +673,9 @@
       "model": "Range Rover",
       "kind": "model",
       "previous_fingerprint": "49d64bc44cdc60c7239c31cbeea2c706a00386b9c2c2bc8a5ee67be9e8204e89",
-      "new_fingerprint": "7006e095e6beb4f6d2698f495bd84a1f5276816469e4b16c0e0648135a3dd0ce",
+      "new_fingerprint": "f5558ee1d12b2eb95a93c75b0aca6f10f2e83f34cbf10a36a84104416ebc3830",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-07T16:08:38+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-sport/models-and-specifications.html",
@@ -683,9 +683,9 @@
       "model": "Range Rover Sport",
       "kind": "model",
       "previous_fingerprint": "0a23a2bda145c0394b84bfda8000bd60fcd4129d7c7cdfce1915bab7e897ae04",
-      "new_fingerprint": "14bc093fa086e723a92839280376f1f0dbaabd1954273a3d9c9800e1b4bc52f4",
+      "new_fingerprint": "f8110f1ef209c7e18592074df2293c9501cd834284a45a56367a77d73daa6dba",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-08T15:51:30+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-velar/models-and-specifications.html",
@@ -693,9 +693,9 @@
       "model": "Range Rover Velar",
       "kind": "model",
       "previous_fingerprint": "c0c9c4a4300b4b42a716b79f77fd1ec78be3e3ec553cf66441757a2878783638",
-      "new_fingerprint": "0ffc978d30ac96dc1962af93f1b1e1cdc3ed90aa25f61b6652e45c6995e6e13d",
+      "new_fingerprint": "d7c2a1576acbf0be17c99b32d06a7b5b80d27d2970c10e382d2d5531dcec27d4",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-08T15:51:30+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.kia.com/us/en/niro",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
+      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -713,9 +713,9 @@
       "model": "Canyon",
       "kind": "model",
       "previous_fingerprint": "73a49c1dcfa2b4d669267c42a5fee0d1b65ba2f5a0bbbfccb9d2c2b3c8f6be59",
-      "new_fingerprint": "c2dbc6c18b8ecc4ab701c43aed9ee30ce5e39a3a7769e1f2d65626d15d9b1d2f",
+      "new_fingerprint": "7620202efbba1f88f85dd5a88d17a3d98c24cf280113dbd44c68d0e49e4ac9b0",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/sierra/1500",
@@ -753,9 +753,9 @@
       "model": "S-Class",
       "kind": "model",
       "previous_fingerprint": "153501aae648c32dca325b05743b14fd35b87e88fa39abff8b9518ab0f088056",
-      "new_fingerprint": "aca1ca524cdb28397ef9d32faf41d7332f994ff2098699d8237c8afe8a063530",
+      "new_fingerprint": "dc73f94ae09df6e047b0040c03b8a4fa06aab1d0c64a150b4dde866ecb159af2",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/sedan",
@@ -793,9 +793,9 @@
       "model": "SL Roadster",
       "kind": "model",
       "previous_fingerprint": "0a72ab0841afe04d302a22f4016e6c1c4bcdba6383a2e660c0bf5fddb9c8ba76",
-      "new_fingerprint": "eaad72085ab595ad06f46975e38781c3981807e93e5c2692042ea746ba3e98e9",
+      "new_fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
@@ -803,9 +803,9 @@
       "model": "Mercedes-Maybach EQS SUV",
       "kind": "model",
       "previous_fingerprint": "358f52c58bc5a1e268d2781f2335c2418bbe30452c1e856ce3e8cfc8783d50d2",
-      "new_fingerprint": "cfa31df3d5b9d030897d5142bb2217ddf1ee81eac2e04ab5736687a4bcd2fb05",
+      "new_fingerprint": "f9122a158e97c5a386bbee7f5c0a8a004d355f14924f66d4827df4cadd23bc01",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-16T15:36:24+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/outback/2026.html",
@@ -813,9 +813,9 @@
       "model": "Outback",
       "kind": "model",
       "previous_fingerprint": "c22060ab60d6803c129acca9d3eb994fe45cf9b1d9dec95420bbcc7ef98ba9d6",
-      "new_fingerprint": "f0777b7eb8902984335c7174e65ebee442a82af6321ccb7df63f760ed4e4b77f",
+      "new_fingerprint": "883091be1e54851b0f815f315e6df1fb67a513c3f393d6f263ad287d31a6f063",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/impreza/2026.html",
@@ -823,9 +823,9 @@
       "model": "Impreza",
       "kind": "model",
       "previous_fingerprint": "a2d976857855d72eccbb3a7d58ec45acc7e743fa5cdeb05a4cb466977bcf3fd4",
-      "new_fingerprint": "7f82b009f668025359a564f2df717ffe52430f9b83250a6a72deafeef59e13d0",
+      "new_fingerprint": "45ea42568b20f694a43214983bdc1d4bb6a85a5276ec5466eefa581675b1badd",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqs/sedan",
@@ -843,9 +843,9 @@
       "model": "WRX",
       "kind": "model",
       "previous_fingerprint": "2fc9dd0f75955e02e1a10bb8ef069f21436f2f86e7657916e7a9f684e208a56a",
-      "new_fingerprint": "c9da447164270d4fe40f37f13d6f684ef31a9f5b784a1fbcafcd62b91825bcbe",
+      "new_fingerprint": "743046dfea3d7a1495989fdece8b2419f008f1ccb0e445b6a7f036e64ce1ee64",
       "detected_at": "2026-10-27T10:00:32+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.toyota.com/4runner/",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "95fba82cde2378f94c6dad8063c79fb076ea9f8c1249fb233c935419d5aa28e7",
+      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "ba115ea4d47f5d5b8edb56dd87cde5519cf2625fb21e6bb81681abb77fc6c8bf",
+      "new_fingerprint": "2e5fcc5129853f8cd47e0bdb7c6217ca67df3a4e62841221e88c75e8cf8ababc",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -983,9 +983,9 @@
       "model": "G70",
       "kind": "model",
       "previous_fingerprint": "e60ad1409d3855de0317cf3fe055a6031238b05c59044d2192fa1d12944636f6",
-      "new_fingerprint": "24e134aba1c05025391303183dc66544a21e9f2dd32213b05c332986e8825885",
+      "new_fingerprint": "0f311e7b75cde8a6dc40327305ca8ad599d083a1b459902026f8f09597826db8",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-01T23:04:01+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/g80",
@@ -1053,9 +1053,9 @@
       "model": "Mazda3 Sedan",
       "kind": "model",
       "previous_fingerprint": "696398917913ff1d5efe3f9b6d5adcddd528f5e8d10093f41ec606657cb03c0b",
-      "new_fingerprint": "cc10273808904021e1b26eae3f1aa73c2505465d8b8e47357afad83f7771db57",
+      "new_fingerprint": "fe1ecc8db8e4200537e0207ef38c5fb7f43a33aed2c8486a89081474e67fb03b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mazda3-hatchback",
@@ -1063,9 +1063,9 @@
       "model": "Mazda3 Hatchback",
       "kind": "model",
       "previous_fingerprint": "32f25cc813428216dc89e391465fc91c47ca95b437d7c24e18c660154f68a626",
-      "new_fingerprint": "dcf066070de7056a9fd168269287403e87a955cb3d4e4c9e3750633ccae9a01a",
+      "new_fingerprint": "9d8cabff9a6ad83cfe278b259d41922e0feec5a30e947d0af710c404cb7028e8",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mx-5-miata",
@@ -1073,9 +1073,9 @@
       "model": "MX-5 Miata",
       "kind": "model",
       "previous_fingerprint": "06b3dacb9cf4d0d826b6af4118cb7652384e98eb093857c68789134f6cc9db41",
-      "new_fingerprint": "2039baa5a49402de4a8aff1d21eb1855527cc2dcb75645867397cd48c6c93bda",
+      "new_fingerprint": "658a82ae1e1296ab85b6638eb6f7e16b31efac28f5981d14d2bfb50f7bfe5155",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mx-5-miata-rf",
@@ -1083,9 +1083,9 @@
       "model": "MX-5 Miata RF",
       "kind": "model",
       "previous_fingerprint": "c96055e2dbfdb6e251e326063124b0bb682b79d61dc9ba8358b9b5d6453b8162",
-      "new_fingerprint": "c003b21ad8022f56fbc8847207fe6b5b76a707e45d5ae8bc3e6e54450296f12f",
+      "new_fingerprint": "630a7b153290d4710c7ee7fd6a26743ea9d30ba17006f9afcc1c2d103a9a73aa",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-30",
@@ -1093,9 +1093,9 @@
       "model": "CX-30",
       "kind": "model",
       "previous_fingerprint": "f705cb7946dfaecf743d09846d553e2ca06ba3bad4955549812d9219e6c23323",
-      "new_fingerprint": "e2c8f0636a1681f0f1acdfcabde6314fc7fdbd9f3f73704ec2e3f8a4a0cb1b1f",
+      "new_fingerprint": "ac57245cc5ccf2aa1b046eb5a0105d3e9d2b7688e0321f28d153a6e221b7eace",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-5",
@@ -1103,9 +1103,9 @@
       "model": "CX-5",
       "kind": "model",
       "previous_fingerprint": "3efe7832ea9c60e92b66ef7506448b42d8f51f58067379c0c9bced7b0707a22b",
-      "new_fingerprint": "abc63b3ae548de94ffa1da72338e7ed7ad3f395917a7add083da9e7e50c8e02e",
+      "new_fingerprint": "5be76923f78b6a849b3af4ea1bbd45f196c4b44ff99fbc927d1af83b14285564",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-50",
@@ -1113,9 +1113,9 @@
       "model": "CX-50",
       "kind": "model",
       "previous_fingerprint": "32dabaa1f0ad5a5411f0e14a7ec787f47facb8f56602e541b13a5fd87481e3f5",
-      "new_fingerprint": "023f44fcce64f8e9451e34d10f5a549b9ffb0540af6bcd91be820bc4387e0436",
+      "new_fingerprint": "e2306663c2474a62a96af33248fa6968f39dd5242fd00a6836ad51d456865775",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-50-hybrid",
@@ -1123,9 +1123,9 @@
       "model": "CX-50 Hybrid",
       "kind": "model",
       "previous_fingerprint": "11017684624832407a6491e6c0819df96294acaf8d04a3b11ae27ccd6284f64a",
-      "new_fingerprint": "7f1594e96b5b82c965baa6446710b493feea20b3de5a633fbfd10a1bcfa6b752",
+      "new_fingerprint": "342c57d83adae2a3298c173282e6d1cc5fb09f6bcf9f96b15b536f96e5ffea58",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-70",
@@ -1133,9 +1133,9 @@
       "model": "CX-70",
       "kind": "model",
       "previous_fingerprint": "752adc598e4d4b39bcd52396114f5b547fb410361f0328413bd2c9a51d30cc28",
-      "new_fingerprint": "47e081b1d8229584ac6601e98c508be871e8c1d9764f4f2c48e7fae82c604a2f",
+      "new_fingerprint": "c4f5c33fa1e65a7bd0921d9853c7372e0cf5712e47a9bc4e62256de8c93acb59",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-70-phev",
@@ -1153,9 +1153,9 @@
       "model": "CX-90",
       "kind": "model",
       "previous_fingerprint": "a296db41f2ab68e5b60031d3ec5a2d8e796022055926f886761bf3c16c1a0e7e",
-      "new_fingerprint": "ca7216afb73a858a1056d802ac00a3930a9f4c1b636448f394e67d187e732321",
+      "new_fingerprint": "c6427ec602b202695a3093cb91082af6edd0992ea4c5f6bd2958064af76541b7",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/cx-90-phev",
@@ -1163,9 +1163,9 @@
       "model": "CX-90 PHEV",
       "kind": "model",
       "previous_fingerprint": "18d309fd1f82173c86f630ebd45503db7a72e7a4c1db4622e50370ef6b3ecbd8",
-      "new_fingerprint": "2e814f7e1d16a0c0457532f648b7e2c9a03612320abd1f44ceea33bb83446f32",
+      "new_fingerprint": "42855835a818508ab7ffb4fb9498e56b1dbd287785adef7062243a3803308c80",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.hyundaiusa.com/us/en/vehicles/venue/compare-specs",
@@ -1393,9 +1393,9 @@
       "model": "Mercedes-Maybach S-Class",
       "kind": "model",
       "previous_fingerprint": "5efdeded6adec0f5d1317fa53c34b5001d3cb16de123b9861bc4dd203a8c031c",
-      "new_fingerprint": "11f3fb088eb18c67e9f0fd4ed229efaf38efe2dd605c28bc3e02de182a711002",
+      "new_fingerprint": "93f67c4b5299b06fb988fae8e1411e3ca6ac2abb823301f5e06da6f49b10d539",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.hyundaiusa.com/us/en/vehicles",
@@ -1436,9 +1436,9 @@
       "model": "Versa",
       "kind": "model",
       "previous_fingerprint": "aa757bc77af429ba8dce7a9c42fa868c29e665513a3b89171cee770983e3576a",
-      "new_fingerprint": "47f6bc5aaafbc2ee7db0bd0ba69c1ccca41cda10b56ec141452405183c57a711",
+      "new_fingerprint": "eba969a4e3eca1d31fe9fa0c842bd664741d781221ac523beba99d7d2f16c7ba",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-16T00:41:35+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/cle/cabriolet",
@@ -1466,9 +1466,9 @@
       "model": "Crosstrek",
       "kind": "model",
       "previous_fingerprint": "9ba9030ca9b17434a37feec182d34b248ebabcc0674de098aec8ab4e0241842e",
-      "new_fingerprint": "85fd7ebf2d0d0bdce8682446a0f2b901ecd494d9d9d23baaae5f68400000f663",
+      "new_fingerprint": "3a7ee49de029e1f3f428cdfa87c822069d6fd7da9f7e66638e2e0c09b34291b9",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/forester/2026.html",
@@ -1476,9 +1476,9 @@
       "model": "Forester",
       "kind": "model",
       "previous_fingerprint": "de6fc1cfb0c6f8646acf036b0f0189d4e0b5c5b6c13a298a4ec2d4e3bc0f3b1c",
-      "new_fingerprint": "576946d39dce51b4f849cbac2e8ccc13a7b035d4faf2e9e5da2d04576fff1ee7",
+      "new_fingerprint": "3e19e3210e5f50a8e0483965cadc621e900363f06f83f52d7159337782a1e857",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/brz/2027.html",
@@ -1486,9 +1486,9 @@
       "model": "BRZ",
       "kind": "model",
       "previous_fingerprint": "601e759aebf426483f011f43967131390774a0df7acb339ac80730e998a52ef2",
-      "new_fingerprint": "edf78eb0e89c53b63bb4016f12569df0b31073786f2c0f65eec8a56465383185",
+      "new_fingerprint": "1e664f6c30df3f9313031bd3b2a123b68e9087aa0c0106f6fa78ddc082827641",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/solterra/2026.html",
@@ -1496,9 +1496,9 @@
       "model": "Solterra",
       "kind": "model",
       "previous_fingerprint": "90fc83e351eb609e96901895ac7a893eb7124dbf4b785a50311e317cbd4d798a",
-      "new_fingerprint": "75bca13286006c5401b5d0ee3e1ebf5471f779225311aecfa8a375f1b30d4b1d",
+      "new_fingerprint": "e34daa61dc32b9b17b21f7561d965009e0d2e75e0ecb7bb4fd382f88069efc78",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/trailseeker/2026.html",
@@ -1506,9 +1506,9 @@
       "model": "Trailseeker",
       "kind": "model",
       "previous_fingerprint": "28f06457dadabc6a91ac256816efbb9148a87d77b664704eecf470c2e7c89482",
-      "new_fingerprint": "d097b44ab3bd2c5a201e8dd890cd4911cbbc06f8cbba021c98930ee5f778349d",
+      "new_fingerprint": "49bd72b660e41117a540599bb3d1b8795e0fb35d200030ea4b8c2f278619ad95",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles.html",
@@ -1517,9 +1517,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "8014fb9b4700db4987e97b9e912e9ff4b3d503998ce4767b198fdc37a77e39f8",
-      "new_fingerprint": "09d63e1bf48a06f0fa6e115562882877abea5fee1500949aa756b8d1913f57e0",
+      "new_fingerprint": "7772ebf8850bc327661246038564a63e8967956a254bff10c05b7595d2f737be",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-16T00:41:35+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.ramtrucks.com/bmo.ram_1500_dt.html",
@@ -1557,9 +1557,9 @@
       "model": "Ascent",
       "kind": "model",
       "previous_fingerprint": "44cbdb2336f59131128d48efbb1f45bfedda343a24716ccf437ab10bcaa4df2d",
-      "new_fingerprint": "6159c948cf77045887a5b0ad88f70fa5b2c4892cf68366561f3677f15b3c1595",
+      "new_fingerprint": "6298a5128f711f53e85024445e9bc50abf9380325637871ed21a9e1304635599",
       "detected_at": "2026-10-30T10:59:29+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.ramtrucks.com/vehicle-selector.html",
@@ -1628,9 +1628,9 @@
       "model": "GLB",
       "kind": "model",
       "previous_fingerprint": "6b7220c7b10c3e9b996bf6b9dcba244238aff5cb35e0e602851e8b8ce4bda54b",
-      "new_fingerprint": "86cf644471b0c2b9f85b4d7bf5b873ee672722dc651f21c23b65cc57413d57d0",
+      "new_fingerprint": "d905f781ac8105e18853b061cec3b92ce75504e28d8e89e1e16403cb2050cbb5",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-11T21:20:26+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/coupe",
@@ -1800,9 +1800,9 @@
       "model": "G-Class",
       "kind": "model",
       "previous_fingerprint": "f7f15619becf8ef78e63f7e1fbd04bd93e6e352672ca86089d2fb3d0d7bb490b",
-      "new_fingerprint": "fb75462035cb42859c4b30d50d869deab1e34f30ed0379d3774d3804ea8b66c5",
+      "new_fingerprint": "3fc1f1dcb3b509acdf2ab254d0da1eb5024f7405fcfa97e7a29215ce240b59fe",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/build-and-price/2026/g90",
@@ -1820,9 +1820,9 @@
       "model": "GV60 Magma",
       "kind": "model",
       "previous_fingerprint": "df12bc6cceb04e40ebaf9f93ffcc11405126eaf0c81bfe6b572aa78df437435e",
-      "new_fingerprint": "c9d75f9938fd571c26c7b1df6a21a78cd0ae3d4865d1f3ff84749bcea37700e9",
+      "new_fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
       "detected_at": "2026-11-04T12:28:25+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-18T10:45:49+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html",

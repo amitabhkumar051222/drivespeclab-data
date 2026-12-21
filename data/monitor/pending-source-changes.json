@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:22:21+00:00",
+  "generated": "2026-12-21T12:16:38+00:00",
   "count": 203,
   "changes": [
     {
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "1985a0d184b38cf4ccc45f57692a9e3f7670f88471001e5914e4cfade0605032",
+      "new_fingerprint": "d8bc9c58ddafbea95062e64232d357f1bb78902df5d71e3df8248ee116dd519e",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -580,9 +580,9 @@
       "model": "GLA",
       "kind": "model",
       "previous_fingerprint": "b5aeaae93c1b9305acbb563c670c84a41da4c0a44ce8f3183ab02fe8c8f040b7",
-      "new_fingerprint": "8377e71b0ce88bd97b1afed965e20ea95f14007391675611a70edafeff6e1f77",
+      "new_fingerprint": "cea53116f50ace41cd2fd14dddd4f6ac432ce08c6ecef4daa50815d9928b0332",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/suv",
@@ -600,9 +600,9 @@
       "model": "GLS",
       "kind": "model",
       "previous_fingerprint": "4e981f1220efb6f18b355a880ec6c42e34587e95ba16994f5fcf7422a284590a",
-      "new_fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
+      "new_fingerprint": "96274fae22b6991fcf602273b15efcb1c442fe342bf4b859020d900883012ceb",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
@@ -610,9 +610,9 @@
       "model": "EQB",
       "kind": "model",
       "previous_fingerprint": "e93135ad15847ed1410e37a89cad24dffd88cda5ffb94a0a7b6b96d6c9343789",
-      "new_fingerprint": "e7a50e5a251e014a92fb2d2e8d64b5efe75330439fd123d96a2c0f479ed99399",
+      "new_fingerprint": "47344ef323fcafcaf0d3270f8f95b50158889347676c0a8ef1c9e60ddf1ccc33",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
@@ -620,9 +620,9 @@
       "model": "EQS SUV",
       "kind": "model",
       "previous_fingerprint": "47d19403e3a2195622d8ac3a8c5079db8b1f55a79789e3ba343b0d999af35c0d",
-      "new_fingerprint": "85fe3b39858adeb03a16a20760cc30cff15d3b87b3492aad7f6ab8abc6643a0f",
+      "new_fingerprint": "4834ac9889e1c5ecef387074f0069aa75be0df6305bdb5f2429edfc582eee55c",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-10T20:06:22+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-gls/suv",
@@ -652,9 +652,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "dfcd94edec82ac54edd101d76ca0449855837381368dbe3e3911f7d8628f8aa8",
-      "new_fingerprint": "249d373c715e99df662eb7b844e1db0c970620af60d487c51e7f4688d27c7c04",
+      "new_fingerprint": "9518341e62e59af5be3137ae1eb66ed0044e135e1522bccad4c5d1bf7226dfdc",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.vw.com/en/models.html",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
+      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-18T10:45:49+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -753,9 +753,9 @@
       "model": "S-Class",
       "kind": "model",
       "previous_fingerprint": "153501aae648c32dca325b05743b14fd35b87e88fa39abff8b9518ab0f088056",
-      "new_fingerprint": "dc73f94ae09df6e047b0040c03b8a4fa06aab1d0c64a150b4dde866ecb159af2",
+      "new_fingerprint": "aca1ca524cdb28397ef9d32faf41d7332f994ff2098699d8237c8afe8a063530",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-18T10:45:49+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/sedan",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
+      "new_fingerprint": "9b9e493e442eae3cb20c5c2786eb9d88ba862084616107fd33e3c5953cdc7879",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-16T15:36:24+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -793,9 +793,9 @@
       "model": "SL Roadster",
       "kind": "model",
       "previous_fingerprint": "0a72ab0841afe04d302a22f4016e6c1c4bcdba6383a2e660c0bf5fddb9c8ba76",
-      "new_fingerprint": "eaad72085ab595ad06f46975e38781c3981807e93e5c2692042ea746ba3e98e9",
+      "new_fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
@@ -803,9 +803,9 @@
       "model": "Mercedes-Maybach EQS SUV",
       "kind": "model",
       "previous_fingerprint": "358f52c58bc5a1e268d2781f2335c2418bbe30452c1e856ce3e8cfc8783d50d2",
-      "new_fingerprint": "cfa31df3d5b9d030897d5142bb2217ddf1ee81eac2e04ab5736687a4bcd2fb05",
+      "new_fingerprint": "f9122a158e97c5a386bbee7f5c0a8a004d355f14924f66d4827df4cadd23bc01",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/outback/2026.html",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
+      "new_fingerprint": "95fba82cde2378f94c6dad8063c79fb076ea9f8c1249fb233c935419d5aa28e7",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-18T10:45:49+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "135ae0b791b69bb38b992a89770b1863c562293a1683b226fb07d256226d2246",
+      "new_fingerprint": "0f1b0bcf22a81d6d0bf68cf06901125b0015695c426a5786b55e448a3d8c8ae4",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -983,9 +983,9 @@
       "model": "G70",
       "kind": "model",
       "previous_fingerprint": "e60ad1409d3855de0317cf3fe055a6031238b05c59044d2192fa1d12944636f6",
-      "new_fingerprint": "24e134aba1c05025391303183dc66544a21e9f2dd32213b05c332986e8825885",
+      "new_fingerprint": "0f311e7b75cde8a6dc40327305ca8ad599d083a1b459902026f8f09597826db8",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/g80",
@@ -993,9 +993,9 @@
       "model": "G80",
       "kind": "model",
       "previous_fingerprint": "9a3a6bc252643e06ade72683d84abd3c47e2c6e891d5c3977bc640e2753b90d4",
-      "new_fingerprint": "8a2aaae2d643564f94058da4124daee7083353b91c1511fb1c31c3b4e88b3d2c",
+      "new_fingerprint": "e948ba2e62be7e6a22fedf53ec1cd2270a51ce8fd8a1758e3d5884fe348e9992",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-01T23:04:01+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv60",
@@ -1013,9 +1013,9 @@
       "model": "GV70",
       "kind": "model",
       "previous_fingerprint": "9cdd0cfd9cf4bc37a6d0e3c1a01464a82a79817a6b053617e7d59357a136075f",
-      "new_fingerprint": "72b9559bacf5e1491ca2e7aa0b41470a9037342036112f9a8d3becadba460b8a",
+      "new_fingerprint": "e7ca02c24b0a41ece29fe7e8ccd9883982ad63830277157dfd616dcf57c46ba5",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-17T11:13:22+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/electrified-gv70",
@@ -1023,9 +1023,9 @@
       "model": "Electrified GV70",
       "kind": "model",
       "previous_fingerprint": "051693f98beb8d7173e18ed909faa1acb4f5f34787c5eabaa2c23e57018578fd",
-      "new_fingerprint": "83e179aa2fa684744c7d1487cce18f8917d8ef54648d9f406c63c4603f993c8b",
+      "new_fingerprint": "2a64dc11f6f3b56037e965ddbccf4475b198331644e86433f4136b9165cad86b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv80",
@@ -1638,9 +1638,9 @@
       "model": "GLC Coupe",
       "kind": "model",
       "previous_fingerprint": "bb4e880294148075fd2f4ab387869675d1fe30772d2c32166169b46662dda31a",
-      "new_fingerprint": "88996f40013d94a2d5ef5da49edeecee011c3946fd08ac9246aea16f12f49ba9",
+      "new_fingerprint": "232ffcb7eb5dd80b979130880363a1953733d98139f68f2083901184a4d906ff",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-08T15:51:30+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/suv",
@@ -1648,9 +1648,9 @@
       "model": "EQE SUV",
       "kind": "model",
       "previous_fingerprint": "8cda3ded756bc18b5d68e845de74fdfbee1e396fc00b8c03c7adfa043944fcc3",
-      "new_fingerprint": "c4a51c5a04b7a9bf02567202c175955a8b8cff8d7f0b012777cd5ef776f1d810",
+      "new_fingerprint": "dcdc0ccfeea3f3e2011525d047d110ccc9f92ed4bb4bb2ad81d999235d1abe29",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2026-12-21T12:16:38+00:00"
     },
     {
       "url": "https://auto.mahindra.com/",

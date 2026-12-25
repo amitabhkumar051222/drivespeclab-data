@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:54:08+00:00",
+  "generated": "2026-12-25T11:45:14+00:00",
   "count": 203,
   "changes": [
     {
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "f2957655a1f02296620ae322caf0963ba1fc9be39bbe73e31be974ae91cf9c44",
+      "new_fingerprint": "bd3a0fc2b62d39148fa319c4701aea6e96da138431846c663baab88e7ac30c7b",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-25T11:45:14+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
+      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-23T11:47:02+00:00"
+      "last_changed_at": "2026-12-25T11:45:14+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -1820,9 +1820,9 @@
       "model": "GV60 Magma",
       "kind": "model",
       "previous_fingerprint": "df12bc6cceb04e40ebaf9f93ffcc11405126eaf0c81bfe6b572aa78df437435e",
-      "new_fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
+      "new_fingerprint": "c9d75f9938fd571c26c7b1df6a21a78cd0ae3d4865d1f3ff84749bcea37700e9",
       "detected_at": "2026-11-04T12:28:25+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-25T11:45:14+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html",

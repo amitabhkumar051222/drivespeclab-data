@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-24T10:52:04.610314+00:00",
+  "generated_at": "2026-12-25T11:00:45.736171+00:00",
   "policy": "Gallery URLs are checked over HTTP and must return an image content type. Production-ready requires the model-completeness audit to pass, at least six gallery URLs, and every checked gallery URL to be healthy. Temporary CDN/network failures are reported and never converted into valid assets.",
   "summary": {
     "models_scanned": 282,
     "models_with_gallery": 30,
     "gallery_urls_checked": 181,
-    "healthy_gallery_urls": 163,
-    "unhealthy_gallery_urls": 18,
-    "healthy_pct": 90.1,
+    "healthy_gallery_urls": 161,
+    "unhealthy_gallery_urls": 20,
+    "healthy_pct": 89.0,
     "current_models_audited_for_completeness": 278,
-    "production_ready_models": 27,
-    "production_ready_pct": 9.7
+    "production_ready_models": 26,
+    "production_ready_pct": 9.4
   },
   "production_ready_models": [
     {
       "brand": "Honda",
       "model": "CR-V"
-    },
-    {
-      "brand": "Honda",
-      "model": "Pilot"
     },
     {
       "brand": "Toyota",
@@ -167,11 +163,11 @@
       "brand": "Honda",
       "model": "Pilot",
       "gallery_urls": 6,
-      "healthy_urls": 6,
-      "all_gallery_urls_healthy": true,
+      "healthy_urls": 4,
+      "all_gallery_urls_healthy": false,
       "completeness_pass": true,
       "gallery_minimum_pass": true,
-      "production_ready": true
+      "production_ready": false
     },
     {
       "brand": "Toyota",
@@ -432,7 +428,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 336,
+      "elapsed_ms": 69,
       "error": null
     },
     {
@@ -442,7 +438,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 62,
+      "elapsed_ms": 70,
       "error": null
     },
     {
@@ -452,7 +448,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 54,
+      "elapsed_ms": 57,
       "error": null
     },
     {
@@ -462,7 +458,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 150,
+      "elapsed_ms": 78,
       "error": null
     },
     {
@@ -482,7 +478,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 87,
+      "elapsed_ms": 96,
       "error": null
     },
     {
@@ -492,7 +488,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 62,
+      "elapsed_ms": 63,
       "error": null
     },
     {
@@ -502,7 +498,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 2222,
+      "elapsed_ms": 80,
       "error": null
     },
     {
@@ -512,7 +508,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 145,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -522,28 +518,28 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 163,
+      "elapsed_ms": 87,
       "error": null
     },
     {
       "brand": "Honda",
       "model": "Pilot",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2023_Honda_Pilot_TrailSport,_rear_left,_05-08-2023.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 70,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 26,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Pilot",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/23_Honda_Pilot_TrailSport.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 84,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 24,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
@@ -552,7 +548,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 16,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     },
     {
@@ -562,7 +558,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -572,7 +568,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -582,7 +578,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 22,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     },
     {
@@ -592,7 +588,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 33,
       "error": "HTTP 429"
     },
     {
@@ -602,7 +598,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -612,7 +608,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -622,7 +618,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 28,
       "error": "HTTP 429"
     },
     {
@@ -632,7 +628,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 17,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -642,7 +638,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -652,7 +648,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 32,
       "error": "HTTP 429"
     },
     {
@@ -662,7 +658,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -672,7 +668,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -682,7 +678,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -692,7 +688,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -702,7 +698,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -712,7 +708,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 16,
+      "elapsed_ms": 28,
       "error": "HTTP 429"
     },
     {
@@ -722,7 +718,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     },
     {
@@ -732,7 +728,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 330,
+      "elapsed_ms": 699,
       "error": null
     },
     {
@@ -742,7 +738,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 814,
+      "elapsed_ms": 365,
       "error": null
     },
     {
@@ -752,7 +748,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 358,
+      "elapsed_ms": 368,
       "error": null
     },
     {
@@ -762,7 +758,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 613,
+      "elapsed_ms": 727,
       "error": null
     },
     {
@@ -772,7 +768,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 623,
+      "elapsed_ms": 347,
       "error": null
     },
     {
@@ -782,7 +778,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 877,
+      "elapsed_ms": 407,
       "error": null
     },
     {
@@ -792,7 +788,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 337,
+      "elapsed_ms": 330,
       "error": null
     },
     {
@@ -802,7 +798,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 389,
+      "elapsed_ms": 354,
       "error": null
     },
     {
@@ -812,7 +808,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 664,
+      "elapsed_ms": 428,
       "error": null
     },
     {
@@ -822,7 +818,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 342,
+      "elapsed_ms": 789,
       "error": null
     },
     {
@@ -832,7 +828,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 314,
+      "elapsed_ms": 687,
       "error": null
     },
     {
@@ -842,7 +838,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 356,
+      "elapsed_ms": 319,
       "error": null
     },
     {
@@ -852,7 +848,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 897,
+      "elapsed_ms": 379,
       "error": null
     },
     {
@@ -862,7 +858,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 375,
+      "elapsed_ms": 560,
       "error": null
     },
     {
@@ -872,7 +868,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 743,
+      "elapsed_ms": 366,
       "error": null
     },
     {
@@ -882,7 +878,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 804,
+      "elapsed_ms": 384,
       "error": null
     },
     {
@@ -892,7 +888,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 287,
+      "elapsed_ms": 691,
       "error": null
     },
     {
@@ -902,7 +898,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 570,
+      "elapsed_ms": 315,
       "error": null
     },
     {
@@ -912,7 +908,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 672,
+      "elapsed_ms": 333,
       "error": null
     },
     {
@@ -922,7 +918,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 312,
+      "elapsed_ms": 317,
       "error": null
     },
     {
@@ -932,7 +928,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 311,
+      "elapsed_ms": 356,
       "error": null
     },
     {
@@ -942,7 +938,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 243,
+      "elapsed_ms": 396,
       "error": null
     },
     {
@@ -952,7 +948,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 565,
+      "elapsed_ms": 658,
       "error": null
     },
     {
@@ -962,7 +958,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 324,
+      "elapsed_ms": 708,
       "error": null
     },
     {
@@ -972,7 +968,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 360,
+      "elapsed_ms": 325,
       "error": null
     },
     {
@@ -982,7 +978,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 277,
+      "elapsed_ms": 336,
       "error": null
     },
     {
@@ -992,7 +988,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 499,
+      "elapsed_ms": 527,
       "error": null
     },
     {
@@ -1002,7 +998,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 313,
+      "elapsed_ms": 335,
       "error": null
     },
     {
@@ -1012,7 +1008,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 558,
+      "elapsed_ms": 532,
       "error": null
     },
     {
@@ -1022,7 +1018,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 533,
+      "elapsed_ms": 292,
       "error": null
     },
     {
@@ -1032,7 +1028,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 521,
+      "elapsed_ms": 260,
       "error": null
     },
     {
@@ -1042,7 +1038,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 274,
+      "elapsed_ms": 707,
       "error": null
     },
     {
@@ -1052,7 +1048,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 302,
+      "elapsed_ms": 595,
       "error": null
     },
     {
@@ -1062,7 +1058,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 345,
+      "elapsed_ms": 245,
       "error": null
     },
     {
@@ -1072,7 +1068,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 242,
+      "elapsed_ms": 547,
       "error": null
     },
     {
@@ -1082,7 +1078,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 646,
+      "elapsed_ms": 287,
       "error": null
     },
     {
@@ -1092,7 +1088,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 555,
+      "elapsed_ms": 338,
       "error": null
     },
     {
@@ -1102,7 +1098,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 317,
+      "elapsed_ms": 290,
       "error": null
     },
     {
@@ -1112,7 +1108,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 795,
+      "elapsed_ms": 329,
       "error": null
     },
     {
@@ -1122,7 +1118,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 388,
+      "elapsed_ms": 798,
       "error": null
     },
     {
@@ -1132,7 +1128,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 302,
+      "elapsed_ms": 704,
       "error": null
     },
     {
@@ -1142,7 +1138,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 242,
+      "elapsed_ms": 659,
       "error": null
     },
     {
@@ -1152,7 +1148,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 406,
+      "elapsed_ms": 346,
       "error": null
     },
     {
@@ -1162,7 +1158,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 503,
+      "elapsed_ms": 326,
       "error": null
     },
     {
@@ -1172,7 +1168,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 243,
+      "elapsed_ms": 634,
       "error": null
     },
     {
@@ -1182,7 +1178,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 654,
+      "elapsed_ms": 397,
       "error": null
     },
     {
@@ -1192,7 +1188,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 257,
+      "elapsed_ms": 630,
       "error": null
     },
     {
@@ -1202,7 +1198,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 304,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1212,7 +1208,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 602,
+      "elapsed_ms": 307,
       "error": null
     },
     {
@@ -1222,7 +1218,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 681,
+      "elapsed_ms": 581,
       "error": null
     },
     {
@@ -1232,7 +1228,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 433,
+      "elapsed_ms": 617,
       "error": null
     },
     {
@@ -1242,7 +1238,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 253,
+      "elapsed_ms": 275,
       "error": null
     },
     {
@@ -1252,7 +1248,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 701,
+      "elapsed_ms": 831,
       "error": null
     },
     {
@@ -1262,7 +1258,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 381,
+      "elapsed_ms": 612,
       "error": null
     },
     {
@@ -1272,7 +1268,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 313,
+      "elapsed_ms": 685,
       "error": null
     },
     {
@@ -1282,7 +1278,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 316,
+      "elapsed_ms": 324,
       "error": null
     },
     {
@@ -1292,7 +1288,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 1043,
+      "elapsed_ms": 344,
       "error": null
     },
     {
@@ -1302,7 +1298,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 530,
+      "elapsed_ms": 375,
       "error": null
     },
     {
@@ -1312,7 +1308,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 496,
+      "elapsed_ms": 336,
       "error": null
     },
     {
@@ -1322,7 +1318,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 244,
+      "elapsed_ms": 552,
       "error": null
     },
     {
@@ -1332,7 +1328,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 254,
+      "elapsed_ms": 526,
       "error": null
     },
     {
@@ -1342,7 +1338,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 274,
+      "elapsed_ms": 570,
       "error": null
     },
     {
@@ -1352,7 +1348,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 313,
+      "elapsed_ms": 603,
       "error": null
     },
     {
@@ -1362,7 +1358,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 244,
+      "elapsed_ms": 249,
       "error": null
     },
     {
@@ -1372,7 +1368,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 251,
+      "elapsed_ms": 582,
       "error": null
     },
     {
@@ -1382,7 +1378,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 320,
+      "elapsed_ms": 271,
       "error": null
     },
     {
@@ -1392,7 +1388,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 569,
+      "elapsed_ms": 150,
       "error": null
     },
     {
@@ -1402,7 +1398,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 1064,
+      "elapsed_ms": 319,
       "error": null
     },
     {
@@ -1412,7 +1408,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 275,
+      "elapsed_ms": 297,
       "error": null
     },
     {
@@ -1422,7 +1418,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 314,
+      "elapsed_ms": 355,
       "error": null
     },
     {
@@ -1432,7 +1428,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 319,
+      "elapsed_ms": 274,
       "error": null
     },
     {
@@ -1442,7 +1438,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 238,
+      "elapsed_ms": 576,
       "error": null
     },
     {
@@ -1452,7 +1448,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 289,
+      "elapsed_ms": 406,
       "error": null
     },
     {
@@ -1462,7 +1458,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 289,
+      "elapsed_ms": 301,
       "error": null
     },
     {
@@ -1472,7 +1468,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 311,
+      "elapsed_ms": 330,
       "error": null
     },
     {
@@ -1482,7 +1478,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 649,
+      "elapsed_ms": 612,
       "error": null
     },
     {
@@ -1492,7 +1488,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 310,
+      "elapsed_ms": 701,
       "error": null
     },
     {
@@ -1502,7 +1498,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 333,
       "error": null
     },
     {
@@ -1512,7 +1508,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 600,
+      "elapsed_ms": 593,
       "error": null
     },
     {
@@ -1522,7 +1518,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 352,
+      "elapsed_ms": 344,
       "error": null
     },
     {
@@ -1532,7 +1528,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 307,
+      "elapsed_ms": 641,
       "error": null
     },
     {
@@ -1552,7 +1548,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 241,
+      "elapsed_ms": 297,
       "error": null
     },
     {
@@ -1562,7 +1558,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 239,
+      "elapsed_ms": 316,
       "error": null
     },
     {
@@ -1572,7 +1568,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 293,
+      "elapsed_ms": 642,
       "error": null
     },
     {
@@ -1582,7 +1578,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 279,
+      "elapsed_ms": 298,
       "error": null
     },
     {
@@ -1592,7 +1588,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 257,
+      "elapsed_ms": 590,
       "error": null
     },
     {
@@ -1602,7 +1598,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 598,
+      "elapsed_ms": 310,
       "error": null
     },
     {
@@ -1612,7 +1608,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 496,
+      "elapsed_ms": 263,
       "error": null
     },
     {
@@ -1622,7 +1618,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 498,
+      "elapsed_ms": 318,
       "error": null
     },
     {
@@ -1632,7 +1628,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 710,
+      "elapsed_ms": 709,
       "error": null
     },
     {
@@ -1642,7 +1638,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 314,
+      "elapsed_ms": 317,
       "error": null
     },
     {
@@ -1652,7 +1648,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 270,
+      "elapsed_ms": 629,
       "error": null
     },
     {
@@ -1662,7 +1658,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 307,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -1672,7 +1668,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 260,
+      "elapsed_ms": 309,
       "error": null
     },
     {
@@ -1682,7 +1678,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 235,
+      "elapsed_ms": 250,
       "error": null
     },
     {
@@ -1692,7 +1688,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 116,
+      "elapsed_ms": 130,
       "error": null
     },
     {
@@ -1702,7 +1698,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 288,
+      "elapsed_ms": 309,
       "error": null
     },
     {
@@ -1712,7 +1708,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 295,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -1722,7 +1718,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 315,
+      "elapsed_ms": 324,
       "error": null
     },
     {
@@ -1732,7 +1728,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 289,
+      "elapsed_ms": 301,
       "error": null
     },
     {
@@ -1742,7 +1738,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 236,
+      "elapsed_ms": 274,
       "error": null
     },
     {
@@ -1752,7 +1748,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 280,
+      "elapsed_ms": 629,
       "error": null
     },
     {
@@ -1762,7 +1758,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 280,
+      "elapsed_ms": 259,
       "error": null
     },
     {
@@ -1772,7 +1768,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 293,
+      "elapsed_ms": 292,
       "error": null
     },
     {
@@ -1782,7 +1778,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 273,
+      "elapsed_ms": 251,
       "error": null
     },
     {
@@ -1792,7 +1788,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 545,
+      "elapsed_ms": 263,
       "error": null
     },
     {
@@ -1802,7 +1798,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 121,
+      "elapsed_ms": 515,
       "error": null
     },
     {
@@ -1812,7 +1808,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 256,
+      "elapsed_ms": 302,
       "error": null
     },
     {
@@ -1822,7 +1818,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 239,
+      "elapsed_ms": 254,
       "error": null
     },
     {
@@ -1832,7 +1828,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 306,
+      "elapsed_ms": 292,
       "error": null
     },
     {
@@ -1842,7 +1838,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 295,
+      "elapsed_ms": 569,
       "error": null
     },
     {
@@ -1852,7 +1848,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 287,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1862,7 +1858,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 508,
+      "elapsed_ms": 116,
       "error": null
     },
     {
@@ -1872,7 +1868,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 276,
+      "elapsed_ms": 300,
       "error": null
     },
     {
@@ -1882,7 +1878,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 114,
+      "elapsed_ms": 642,
       "error": null
     },
     {
@@ -1892,7 +1888,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 773,
+      "elapsed_ms": 287,
       "error": null
     },
     {
@@ -1902,7 +1898,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 288,
+      "elapsed_ms": 883,
       "error": null
     },
     {
@@ -1912,7 +1908,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 239,
+      "elapsed_ms": 676,
       "error": null
     },
     {
@@ -1922,7 +1918,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 300,
+      "elapsed_ms": 384,
       "error": null
     },
     {
@@ -1932,7 +1928,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 815,
+      "elapsed_ms": 534,
       "error": null
     },
     {
@@ -1942,7 +1938,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 277,
+      "elapsed_ms": 298,
       "error": null
     },
     {
@@ -1952,7 +1948,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 243,
+      "elapsed_ms": 250,
       "error": null
     },
     {
@@ -1962,7 +1958,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 715,
+      "elapsed_ms": 314,
       "error": null
     },
     {
@@ -1972,7 +1968,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 568,
+      "elapsed_ms": 519,
       "error": null
     },
     {
@@ -1982,7 +1978,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 235,
+      "elapsed_ms": 327,
       "error": null
     },
     {
@@ -1992,7 +1988,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 308,
+      "elapsed_ms": 786,
       "error": null
     },
     {
@@ -2002,7 +1998,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 274,
+      "elapsed_ms": 338,
       "error": null
     },
     {
@@ -2012,7 +2008,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 253,
       "error": null
     },
     {
@@ -2022,7 +2018,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 562,
+      "elapsed_ms": 265,
       "error": null
     },
     {
@@ -2032,7 +2028,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 538,
+      "elapsed_ms": 302,
       "error": null
     },
     {
@@ -2042,7 +2038,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 323,
+      "elapsed_ms": 319,
       "error": null
     },
     {
@@ -2052,7 +2048,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 555,
+      "elapsed_ms": 307,
       "error": null
     },
     {
@@ -2062,7 +2058,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 720,
+      "elapsed_ms": 327,
       "error": null
     },
     {
@@ -2072,7 +2068,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 671,
+      "elapsed_ms": 680,
       "error": null
     },
     {
@@ -2082,7 +2078,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 239,
+      "elapsed_ms": 800,
       "error": null
     },
     {
@@ -2092,7 +2088,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 272,
+      "elapsed_ms": 305,
       "error": null
     },
     {
@@ -2102,7 +2098,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 275,
+      "elapsed_ms": 802,
       "error": null
     },
     {
@@ -2112,7 +2108,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 257,
+      "elapsed_ms": 290,
       "error": null
     },
     {
@@ -2122,7 +2118,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 302,
+      "elapsed_ms": 568,
       "error": null
     },
     {
@@ -2132,7 +2128,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 309,
+      "elapsed_ms": 291,
       "error": null
     },
     {
@@ -2142,7 +2138,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 316,
+      "elapsed_ms": 729,
       "error": null
     },
     {
@@ -2152,7 +2148,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 699,
+      "elapsed_ms": 337,
       "error": null
     },
     {
@@ -2162,7 +2158,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 304,
+      "elapsed_ms": 339,
       "error": null
     },
     {
@@ -2172,7 +2168,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 270,
+      "elapsed_ms": 423,
       "error": null
     },
     {
@@ -2182,7 +2178,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 241,
+      "elapsed_ms": 220,
       "error": null
     },
     {
@@ -2192,7 +2188,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 275,
+      "elapsed_ms": 314,
       "error": null
     },
     {
@@ -2202,7 +2198,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 274,
+      "elapsed_ms": 302,
       "error": null
     },
     {
@@ -2212,7 +2208,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 259,
+      "elapsed_ms": 665,
       "error": null
     },
     {
@@ -2222,7 +2218,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 568,
+      "elapsed_ms": 604,
       "error": null
     },
     {
@@ -2232,11 +2228,31 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 688,
+      "elapsed_ms": 398,
       "error": null
     }
   ],
   "unhealthy": [
+    {
+      "brand": "Honda",
+      "model": "Pilot",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2023_Honda_Pilot_TrailSport,_rear_left,_05-08-2023.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 26,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Pilot",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/23_Honda_Pilot_TrailSport.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 24,
+      "error": "HTTP 429"
+    },
     {
       "brand": "Honda",
       "model": "Passport",
@@ -2244,7 +2260,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 16,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     },
     {
@@ -2254,7 +2270,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -2264,7 +2280,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -2274,7 +2290,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 22,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     },
     {
@@ -2284,7 +2300,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 33,
       "error": "HTTP 429"
     },
     {
@@ -2294,7 +2310,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -2304,7 +2320,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -2314,7 +2330,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 28,
       "error": "HTTP 429"
     },
     {
@@ -2324,7 +2340,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 17,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -2334,7 +2350,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -2344,7 +2360,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 32,
       "error": "HTTP 429"
     },
     {
@@ -2354,7 +2370,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -2364,7 +2380,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -2374,7 +2390,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 23,
       "error": "HTTP 429"
     },
     {
@@ -2384,7 +2400,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 14,
+      "elapsed_ms": 24,
       "error": "HTTP 429"
     },
     {
@@ -2394,7 +2410,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 13,
+      "elapsed_ms": 25,
       "error": "HTTP 429"
     },
     {
@@ -2404,7 +2420,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 16,
+      "elapsed_ms": 28,
       "error": "HTTP 429"
     },
     {
@@ -2414,7 +2430,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 15,
+      "elapsed_ms": 26,
       "error": "HTTP 429"
     }
   ]

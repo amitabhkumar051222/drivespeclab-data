@@ -1,18 +1,17 @@
 # DriveSpecLab Gallery Health & Production Readiness
 
-Generated: 2026-12-24T10:52:04.610314+00:00
+Generated: 2026-12-25T11:00:45.736171+00:00
 
 - Models scanned: **282**
 - Models with galleries: **30**
 - Gallery URLs checked: **181**
-- Healthy image URLs: **163 (90.1%)**
-- Unhealthy image URLs: **18**
-- Production-ready models: **27 / 278 (9.7%)**
+- Healthy image URLs: **161 (89.0%)**
+- Unhealthy image URLs: **20**
+- Production-ready models: **26 / 278 (9.4%)**
 
 ## Production-ready models
 
 - Honda CR-V
-- Honda Pilot
 - Toyota 4Runner
 - Toyota C-HR
 - Toyota Camry
@@ -41,6 +40,8 @@ Generated: 2026-12-24T10:52:04.610314+00:00
 
 ## Unhealthy URLs
 
+- Honda Pilot: HTTP 429 — https://upload.wikimedia.org/wikipedia/commons/9/98/2023_Honda_Pilot_TrailSport,_rear_left,_05-08-2023.jpg
+- Honda Pilot: HTTP 429 — https://upload.wikimedia.org/wikipedia/commons/5/52/23_Honda_Pilot_TrailSport.jpg
 - Honda Passport: HTTP 429 — https://upload.wikimedia.org/wikipedia/commons/a/aa/%2726_Honda_Passport_TrailSport.jpg
 - Honda Passport: HTTP 429 — https://upload.wikimedia.org/wikipedia/commons/5/54/2025_Honda_Passport_TrailSport,_front_4.11.25.jpg
 - Honda Passport: HTTP 429 — https://upload.wikimedia.org/wikipedia/commons/e/e1/2025_Honda_Passport_TrailSport,_front_4.26.25.jpg

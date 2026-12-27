@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:14:33+00:00",
+  "generated": "2026-12-27T11:24:28+00:00",
   "count": 203,
   "changes": [
     {
@@ -8,9 +8,9 @@
       "model": "",
       "kind": "brand",
       "previous_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "new_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "new_fingerprint": "c4640445294a2a66400bf94a5c56f7b3967e2d197b6d052e773d15e077ed4a57",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-evoque/models-and-specifications.html",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "9098ce257fa49a314be9beb79570609eaec68888db329e277f93066eb137fef2",
+      "new_fingerprint": "e74d8ae0fbb2b10b58f08f47884db17f94a6da4804206d5410b3397133f92219",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "a547dcb66180dd7c3662078eb792bf413d2a6fefb1db4a0b402aaec3c7b23bac",
+      "new_fingerprint": "c264a32ed178502d57a959686b6d163c42ba3712e1a87e46a0fcbd2327c62ea6",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -380,9 +380,9 @@
       "model": "Wrangler",
       "kind": "model",
       "previous_fingerprint": "2c9db9baa09f3eac49abb6472204a8b35ca21964c278c2f8ea839914ae66ee0d",
-      "new_fingerprint": "cbbf89c12ca1634a81073aa6e310f3b400cf229122cd79d7e0391fe98c4a2b9e",
+      "new_fingerprint": "f450d5d1702e3bcd22d3c35fdc34cfae0a919e06f5c4e4395d970c98e6a7186d",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.jeep.com/wrangler-4xe.html",
@@ -390,9 +390,9 @@
       "model": "Wrangler 4xe",
       "kind": "model",
       "previous_fingerprint": "2c9db9baa09f3eac49abb6472204a8b35ca21964c278c2f8ea839914ae66ee0d",
-      "new_fingerprint": "cbbf89c12ca1634a81073aa6e310f3b400cf229122cd79d7e0391fe98c4a2b9e",
+      "new_fingerprint": "f450d5d1702e3bcd22d3c35fdc34cfae0a919e06f5c4e4395d970c98e6a7186d",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.jeep.com/grand-cherokee.html",
@@ -400,9 +400,9 @@
       "model": "Grand Cherokee",
       "kind": "model",
       "previous_fingerprint": "04701be0fed399f57e1b8fb5536963619c1bd745f87594e86b8be12b4adc0de6",
-      "new_fingerprint": "c51de5f0078908ec12fe8b230e1cb60b8ca79072ec8df78bdf1ea040df2f70b3",
+      "new_fingerprint": "e76fd7091d9b3b10861c5fcb6c38f0b35da6c0d6e9670bc5510e46c8afde4fd9",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.jeep.com/compass.html",
@@ -410,9 +410,9 @@
       "model": "Compass",
       "kind": "model",
       "previous_fingerprint": "2932d6c1d688b5ed3ddc87851fa0055e8a7368e03fa1dfdfcc4a4fecfa30c25b",
-      "new_fingerprint": "5b52fa97ce5e530eb1bd38a0903cd3273f877a72de2c7dcc12f6b4ae55499d3d",
+      "new_fingerprint": "46838f91827457cdf98eb4208d64be2a06c5d04d16e14805cd7b85a39123ad77",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.jeep.com/cherokee.html",
@@ -460,9 +460,9 @@
       "model": "Recon",
       "kind": "model",
       "previous_fingerprint": "5d59da3a722b8c76c1f51a7cfeb4dc0580b04255abf5e0a0bb11124f92fc0910",
-      "new_fingerprint": "feaf0f30ee0ec7d063b1f4c41db3466799ccdca1850a80c911e517ecbdc03677",
+      "new_fingerprint": "8bb2c8c65058244d0454e9c74d9b0da783fa715af561e757b2f126dc4bff1045",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/tiguan.app",
@@ -610,9 +610,9 @@
       "model": "EQB",
       "kind": "model",
       "previous_fingerprint": "e93135ad15847ed1410e37a89cad24dffd88cda5ffb94a0a7b6b96d6c9343789",
-      "new_fingerprint": "47344ef323fcafcaf0d3270f8f95b50158889347676c0a8ef1c9e60ddf1ccc33",
+      "new_fingerprint": "e7a50e5a251e014a92fb2d2e8d64b5efe75330439fd123d96a2c0f479ed99399",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqs/suv",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "9b9e493e442eae3cb20c5c2786eb9d88ba862084616107fd33e3c5953cdc7879",
+      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -803,9 +803,9 @@
       "model": "Mercedes-Maybach EQS SUV",
       "kind": "model",
       "previous_fingerprint": "358f52c58bc5a1e268d2781f2335c2418bbe30452c1e856ce3e8cfc8783d50d2",
-      "new_fingerprint": "cfa31df3d5b9d030897d5142bb2217ddf1ee81eac2e04ab5736687a4bcd2fb05",
+      "new_fingerprint": "f9122a158e97c5a386bbee7f5c0a8a004d355f14924f66d4827df4cadd23bc01",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/outback/2026.html",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "187e15e5c3901adb5d332c0f1f798662476888e94e9d21f58f7e5a0575c72672",
+      "new_fingerprint": "95fba82cde2378f94c6dad8063c79fb076ea9f8c1249fb233c935419d5aa28e7",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "2e5fcc5129853f8cd47e0bdb7c6217ca67df3a4e62841221e88c75e8cf8ababc",
+      "new_fingerprint": "ba115ea4d47f5d5b8edb56dd87cde5519cf2625fb21e6bb81681abb77fc6c8bf",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -993,9 +993,9 @@
       "model": "G80",
       "kind": "model",
       "previous_fingerprint": "9a3a6bc252643e06ade72683d84abd3c47e2c6e891d5c3977bc640e2753b90d4",
-      "new_fingerprint": "e948ba2e62be7e6a22fedf53ec1cd2270a51ce8fd8a1758e3d5884fe348e9992",
+      "new_fingerprint": "8a2aaae2d643564f94058da4124daee7083353b91c1511fb1c31c3b4e88b3d2c",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv60",
@@ -1043,9 +1043,9 @@
       "model": "GV80 Coupe",
       "kind": "model",
       "previous_fingerprint": "96067f151fa402720775d2c8db9edac799ffd91fff997f912e6098aff29fe2c2",
-      "new_fingerprint": "f6244ebc1b4baaa4ee98241f40461806c0828b748cd83b1165bbab9f6de3cd7b",
+      "new_fingerprint": "5c12db7ae8aea1019ba42007eefb6039c135901881639a67f7dcaa3f29f43192",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-23T11:47:02+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mazda3-sedan",
@@ -1628,9 +1628,9 @@
       "model": "GLB",
       "kind": "model",
       "previous_fingerprint": "6b7220c7b10c3e9b996bf6b9dcba244238aff5cb35e0e602851e8b8ce4bda54b",
-      "new_fingerprint": "df15477adae461cc6442d6c42298ed5d794388c796b7a84867a54bcda47806b3",
+      "new_fingerprint": "7befb9cf461ead7aaf66532165256322c9c2bf5ac8b357a7376a1c9be6ea2264",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/coupe",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
+      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-12T20:01:19+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",
@@ -1769,9 +1769,9 @@
       "model": "GLC",
       "kind": "model",
       "previous_fingerprint": "75294e60ae78126720f38c669bb28e024e33c7fddd0c4a1dcd1efe8c2955bcd2",
-      "new_fingerprint": "9f32c39c6b3f5a6a2c290ea54db90fba99579251be957342b926ee6d48bb5fe7",
+      "new_fingerprint": "59b259ce3ad7914af4d12006e804ac9dc52156d111122628d78107223a7f5cb9",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.bydglobal.com/en/car.html",
@@ -1790,9 +1790,9 @@
       "model": "CLE Coupe",
       "kind": "model",
       "previous_fingerprint": "0fd7062816f8a51b9fce59b95e8c49df930b34671ac0a4584318ba7a72300352",
-      "new_fingerprint": "678834b5b2efe027042f1e9e7bca64a9ef1872040cd5b4fff5c8f438867398fc",
+      "new_fingerprint": "061ab0d9defe5934e400da0de39dc858d771bfc1e7951cccb0e68fb1256470cf",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-27T11:24:28+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/g-class/suv",

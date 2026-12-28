@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:24:28+00:00",
+  "generated": "2026-12-28T13:38:25+00:00",
   "count": 203,
   "changes": [
     {
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "e74d8ae0fbb2b10b58f08f47884db17f94a6da4804206d5410b3397133f92219",
+      "new_fingerprint": "e1e2041fd3880761abab1a8a943b465012e3158a9393d1264b672577a21dfb70",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "c264a32ed178502d57a959686b6d163c42ba3712e1a87e46a0fcbd2327c62ea6",
+      "new_fingerprint": "91a897251e0bc9370f78495255eda907771c47db30569a30c93a6d7c1b4b278d",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
+      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -600,9 +600,9 @@
       "model": "GLS",
       "kind": "model",
       "previous_fingerprint": "4e981f1220efb6f18b355a880ec6c42e34587e95ba16994f5fcf7422a284590a",
-      "new_fingerprint": "96274fae22b6991fcf602273b15efcb1c442fe342bf4b859020d900883012ceb",
+      "new_fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
@@ -652,9 +652,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "dfcd94edec82ac54edd101d76ca0449855837381368dbe3e3911f7d8628f8aa8",
-      "new_fingerprint": "cd40575b74192fcf0f864bfe4d35434c9af6492150e0983e2659259c85a4658f",
+      "new_fingerprint": "3e3b1e88912efc3e8d7fd21c50aabe2f4d9e57b4cb4239e9c0968357e3129547",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.vw.com/en/models.html",
@@ -793,9 +793,9 @@
       "model": "SL Roadster",
       "kind": "model",
       "previous_fingerprint": "0a72ab0841afe04d302a22f4016e6c1c4bcdba6383a2e660c0bf5fddb9c8ba76",
-      "new_fingerprint": "eaad72085ab595ad06f46975e38781c3981807e93e5c2692042ea746ba3e98e9",
+      "new_fingerprint": "bb69184c890726f93936b606513efa8861746f4bd5764632d755f253f41e775d",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/maybach-eqs/suv",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "95fba82cde2378f94c6dad8063c79fb076ea9f8c1249fb233c935419d5aa28e7",
+      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -1043,9 +1043,9 @@
       "model": "GV80 Coupe",
       "kind": "model",
       "previous_fingerprint": "96067f151fa402720775d2c8db9edac799ffd91fff997f912e6098aff29fe2c2",
-      "new_fingerprint": "5c12db7ae8aea1019ba42007eefb6039c135901881639a67f7dcaa3f29f43192",
+      "new_fingerprint": "f6244ebc1b4baaa4ee98241f40461806c0828b748cd83b1165bbab9f6de3cd7b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mazda3-sedan",
@@ -1446,9 +1446,9 @@
       "model": "CLE Cabriolet",
       "kind": "model",
       "previous_fingerprint": "d13d67c7438154cc0ef342ebfa45caee63650b646236043314616065c9823b53",
-      "new_fingerprint": "220456e0859ffddcf0c6d8643e243a6821ba70d8f5557adf67a866a928581762",
+      "new_fingerprint": "9c7c3cc97737e8bb04bd679d558d64bd58a9c6193c23106c80c19d9654644da8",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/coupe",
@@ -1456,9 +1456,9 @@
       "model": "GLE Coupe",
       "kind": "model",
       "previous_fingerprint": "f1869621313b394164071873efb36ef38734d5206380d4f405b7e2ff38b1d621",
-      "new_fingerprint": "28e628d58d592c3cec1f6cf2787a96cb8fd2521501b4893ce8c587cec7d0b4e0",
+      "new_fingerprint": "7c949647aa741b02150b58038722fa6f09771a3c8c2305451ebd4b7b5c5ad075",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/crosstrek/2026.html",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
+      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-28T13:38:25+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",

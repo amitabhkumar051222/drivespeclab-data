@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T13:38:25+00:00",
-  "count": 203,
+  "generated": "2026-12-29T12:59:53+00:00",
+  "count": 205,
   "changes": [
     {
       "url": "https://en.byd.com/",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "e1e2041fd3880761abab1a8a943b465012e3158a9393d1264b672577a21dfb70",
+      "new_fingerprint": "e74d8ae0fbb2b10b58f08f47884db17f94a6da4804206d5410b3397133f92219",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "91a897251e0bc9370f78495255eda907771c47db30569a30c93a6d7c1b4b278d",
+      "new_fingerprint": "dfdb702c56a5df1fc413379e12a463c2e4691250dc7afbe852e70f0a32446677",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -580,9 +580,9 @@
       "model": "GLA",
       "kind": "model",
       "previous_fingerprint": "b5aeaae93c1b9305acbb563c670c84a41da4c0a44ce8f3183ab02fe8c8f040b7",
-      "new_fingerprint": "cea53116f50ace41cd2fd14dddd4f6ac432ce08c6ecef4daa50815d9928b0332",
+      "new_fingerprint": "8377e71b0ce88bd97b1afed965e20ea95f14007391675611a70edafeff6e1f77",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/suv",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
+      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -652,9 +652,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "dfcd94edec82ac54edd101d76ca0449855837381368dbe3e3911f7d8628f8aa8",
-      "new_fingerprint": "3e3b1e88912efc3e8d7fd21c50aabe2f4d9e57b4cb4239e9c0968357e3129547",
+      "new_fingerprint": "d010f85eb2ce5fcad5a5c1a4c580a82055fd4c27d95030a80c0ee7b77263c085",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.vw.com/en/models.html",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
+      "new_fingerprint": "9b9e493e442eae3cb20c5c2786eb9d88ba862084616107fd33e3c5953cdc7879",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -993,9 +993,9 @@
       "model": "G80",
       "kind": "model",
       "previous_fingerprint": "9a3a6bc252643e06ade72683d84abd3c47e2c6e891d5c3977bc640e2753b90d4",
-      "new_fingerprint": "8a2aaae2d643564f94058da4124daee7083353b91c1511fb1c31c3b4e88b3d2c",
+      "new_fingerprint": "e948ba2e62be7e6a22fedf53ec1cd2270a51ce8fd8a1758e3d5884fe348e9992",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv60",
@@ -1023,9 +1023,9 @@
       "model": "Electrified GV70",
       "kind": "model",
       "previous_fingerprint": "051693f98beb8d7173e18ed909faa1acb4f5f34787c5eabaa2c23e57018578fd",
-      "new_fingerprint": "2a64dc11f6f3b56037e965ddbccf4475b198331644e86433f4136b9165cad86b",
+      "new_fingerprint": "83e179aa2fa684744c7d1487cce18f8917d8ef54648d9f406c63c4603f993c8b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-21T12:16:38+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv80",
@@ -1446,9 +1446,9 @@
       "model": "CLE Cabriolet",
       "kind": "model",
       "previous_fingerprint": "d13d67c7438154cc0ef342ebfa45caee63650b646236043314616065c9823b53",
-      "new_fingerprint": "9c7c3cc97737e8bb04bd679d558d64bd58a9c6193c23106c80c19d9654644da8",
+      "new_fingerprint": "220456e0859ffddcf0c6d8643e243a6821ba70d8f5557adf67a866a928581762",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/coupe",
@@ -1456,9 +1456,9 @@
       "model": "GLE Coupe",
       "kind": "model",
       "previous_fingerprint": "f1869621313b394164071873efb36ef38734d5206380d4f405b7e2ff38b1d621",
-      "new_fingerprint": "7c949647aa741b02150b58038722fa6f09771a3c8c2305451ebd4b7b5c5ad075",
+      "new_fingerprint": "28e628d58d592c3cec1f6cf2787a96cb8fd2521501b4893ce8c587cec7d0b4e0",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/crosstrek/2026.html",
@@ -1648,9 +1648,9 @@
       "model": "EQE SUV",
       "kind": "model",
       "previous_fingerprint": "8cda3ded756bc18b5d68e845de74fdfbee1e396fc00b8c03c7adfa043944fcc3",
-      "new_fingerprint": "c4a51c5a04b7a9bf02567202c175955a8b8cff8d7f0b012777cd5ef776f1d810",
+      "new_fingerprint": "dcdc0ccfeea3f3e2011525d047d110ccc9f92ed4bb4bb2ad81d999235d1abe29",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://auto.mahindra.com/",
@@ -1659,9 +1659,9 @@
       "kind": "global-model",
       "market": "India",
       "previous_fingerprint": "eecff8db2100592a09e434dfc1ca8e5a756e8d4e7f42920fc8398bf25434f51b",
-      "new_fingerprint": "4fe47a84d2b8d379f9833aefa2338668dc00a07fdbad6e56a1a4510d11c591c1",
+      "new_fingerprint": "2834dd38bd47fe547b59b9e1109346fff5f20571194bd211997bb13ed7f67445",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-11-06T12:24:54+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/atlas.app",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
+      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",
@@ -2046,6 +2046,28 @@
       "new_fingerprint": "999c3c4b787a60cc368673f51a6c2a82b947c17cdd332332e6897598b11bfcef",
       "detected_at": "2026-12-09T18:20:28+00:00",
       "last_changed_at": "2026-12-09T18:20:28+00:00"
+    },
+    {
+      "url": "https://auto.mahindra.com/suv",
+      "brand": "Mahindra",
+      "model": "",
+      "kind": "brand-registry",
+      "market": "India",
+      "previous_fingerprint": "68266043c39ee7851081bb05fea61c7f82b7a149ab608cdb3e36d879f67c24be",
+      "new_fingerprint": "420bed29de5ebd338216e0aba1d8b5474a4a5631b127ffda4ab1fd64cf91731e",
+      "detected_at": "2026-12-29T12:59:53+00:00",
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
+    },
+    {
+      "url": "https://auto.mahindra.com/press-release/mahindra-leadership-team.html",
+      "brand": "Mahindra",
+      "model": "XEV 9S",
+      "kind": "global-model",
+      "market": "India",
+      "previous_fingerprint": "2a5b99c5a9b0636605d0f9e884bbf8f9c89d98b6ac0fbf7e09acd48b9ea1b79f",
+      "new_fingerprint": "ed0de4894809c5e00022276747a8b3bbf53af6e1c498ec1c3e604311159eec72",
+      "detected_at": "2026-12-29T12:59:53+00:00",
+      "last_changed_at": "2026-12-29T12:59:53+00:00"
     }
   ]
 }

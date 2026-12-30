@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:59:53+00:00",
+  "generated": "2026-12-30T12:12:16+00:00",
   "count": 205,
   "changes": [
     {
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "e74d8ae0fbb2b10b58f08f47884db17f94a6da4804206d5410b3397133f92219",
+      "new_fingerprint": "6f32765042115437f4b11e17e33c3b22695b8ef777e831c3f2dc5ff0ee1fb614",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "dfdb702c56a5df1fc413379e12a463c2e4691250dc7afbe852e70f0a32446677",
+      "new_fingerprint": "df9a8f049ca163e996ea509d3e7ed0001f245484bbdb931db044aa76cd7f3d37",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
+      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -600,9 +600,9 @@
       "model": "GLS",
       "kind": "model",
       "previous_fingerprint": "4e981f1220efb6f18b355a880ec6c42e34587e95ba16994f5fcf7422a284590a",
-      "new_fingerprint": "6b6a0033215014ae81021f2345c6657d223cd72fb0c82c2e92f4cb766c7f7b13",
+      "new_fingerprint": "96274fae22b6991fcf602273b15efcb1c442fe342bf4b859020d900883012ceb",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqb/suv",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
+      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -773,9 +773,9 @@
       "model": "C-Class",
       "kind": "model",
       "previous_fingerprint": "60e120bb749f951650d5acff40464c0785f6d8b49d069c4df469bed2921e8b2a",
-      "new_fingerprint": "9b9e493e442eae3cb20c5c2786eb9d88ba862084616107fd33e3c5953cdc7879",
+      "new_fingerprint": "06bab7649c7e243bd301e417f69b84d5a42681ce05b7c11b996cd6df9ad109f1",
       "detected_at": "2026-10-24T09:04:33+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/amg-gt/coupe",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "12fee1547e77a6168a1c7984a35f7d51b50162ac5a9653f8b32d0e67cceafe6d",
+      "new_fingerprint": "187e15e5c3901adb5d332c0f1f798662476888e94e9d21f58f7e5a0575c72672",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "ba115ea4d47f5d5b8edb56dd87cde5519cf2625fb21e6bb81681abb77fc6c8bf",
+      "new_fingerprint": "2e5fcc5129853f8cd47e0bdb7c6217ca67df3a4e62841221e88c75e8cf8ababc",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -1023,9 +1023,9 @@
       "model": "Electrified GV70",
       "kind": "model",
       "previous_fingerprint": "051693f98beb8d7173e18ed909faa1acb4f5f34787c5eabaa2c23e57018578fd",
-      "new_fingerprint": "83e179aa2fa684744c7d1487cce18f8917d8ef54648d9f406c63c4603f993c8b",
+      "new_fingerprint": "2a64dc11f6f3b56037e965ddbccf4475b198331644e86433f4136b9165cad86b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv80",
@@ -1043,9 +1043,9 @@
       "model": "GV80 Coupe",
       "kind": "model",
       "previous_fingerprint": "96067f151fa402720775d2c8db9edac799ffd91fff997f912e6098aff29fe2c2",
-      "new_fingerprint": "f6244ebc1b4baaa4ee98241f40461806c0828b748cd83b1165bbab9f6de3cd7b",
+      "new_fingerprint": "5c12db7ae8aea1019ba42007eefb6039c135901881639a67f7dcaa3f29f43192",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-28T13:38:25+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mazda3-sedan",
@@ -1618,9 +1618,9 @@
       "model": "E-Class",
       "kind": "model",
       "previous_fingerprint": "0cceaa108f71814e33896bb4cf62217930b3a564d6997f75cf80069170993ea4",
-      "new_fingerprint": "9479aa73794a9115a73617c6412de4f938858bad9af9719ecd522b4715971706",
+      "new_fingerprint": "04e6c75ecd2cb3f4eee55ae52744d5d55a183a6e17cc3fa264cd0462949925f5",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glb/suv",
@@ -1648,9 +1648,9 @@
       "model": "EQE SUV",
       "kind": "model",
       "previous_fingerprint": "8cda3ded756bc18b5d68e845de74fdfbee1e396fc00b8c03c7adfa043944fcc3",
-      "new_fingerprint": "dcdc0ccfeea3f3e2011525d047d110ccc9f92ed4bb4bb2ad81d999235d1abe29",
+      "new_fingerprint": "c4a51c5a04b7a9bf02567202c175955a8b8cff8d7f0b012777cd5ef776f1d810",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://auto.mahindra.com/",
@@ -1659,9 +1659,9 @@
       "kind": "global-model",
       "market": "India",
       "previous_fingerprint": "eecff8db2100592a09e434dfc1ca8e5a756e8d4e7f42920fc8398bf25434f51b",
-      "new_fingerprint": "2834dd38bd47fe547b59b9e1109346fff5f20571194bd211997bb13ed7f67445",
+      "new_fingerprint": "d0c6bde851cd3ed5a2eb6166a6556de05e48c92f2908968fd7bdfb3c19649204",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/atlas.app",
@@ -1820,9 +1820,9 @@
       "model": "GV60 Magma",
       "kind": "model",
       "previous_fingerprint": "df12bc6cceb04e40ebaf9f93ffcc11405126eaf0c81bfe6b572aa78df437435e",
-      "new_fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
+      "new_fingerprint": "c9d75f9938fd571c26c7b1df6a21a78cd0ae3d4865d1f3ff84749bcea37700e9",
       "detected_at": "2026-11-04T12:28:25+00:00",
-      "last_changed_at": "2026-12-26T11:14:33+00:00"
+      "last_changed_at": "2026-12-30T12:12:16+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:12:16+00:00",
+  "generated": "2026-12-31T12:40:30+00:00",
   "count": 205,
   "changes": [
     {
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "6f32765042115437f4b11e17e33c3b22695b8ef777e831c3f2dc5ff0ee1fb614",
+      "new_fingerprint": "8b23c158e91b762e4538019ee5e5f3877a3c9cca7f1d122a937b259114363f93",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "df9a8f049ca163e996ea509d3e7ed0001f245484bbdb931db044aa76cd7f3d37",
+      "new_fingerprint": "334cc09117d1eeb47cc07fbdd7ada9119d5d75ec1b4aa40a0416327ef3c634a6",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -420,9 +420,9 @@
       "model": "Cherokee",
       "kind": "model",
       "previous_fingerprint": "3fb3948ef52a252d159d272cbc78691bd96bea357533921e31094cb80d0bc06d",
-      "new_fingerprint": "e9f5df826fe540637e87ff4bfba8f7ac044ba4b990aac4c93eab36abfb5e06cf",
+      "new_fingerprint": "f26ae0b20f806ab93b3ba33c3c1cabc145dfa56ac18fb6d5a74cd43d229a04e0",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.jeep.com/wagoneer.html",
@@ -440,9 +440,9 @@
       "model": "Grand Wagoneer",
       "kind": "model",
       "previous_fingerprint": "16c4c62795b0ebf3713842319e94d3c54e37a057d3e7cc87887d5a9c3581cdf3",
-      "new_fingerprint": "46b1c09afd63ffb48a221c5b8476f731a1c468df4eb26926bce01cecaf6cf45e",
+      "new_fingerprint": "bd52f18b6e0675f7ca39fe5fac97f5a97d2c15d15375270946211a9b1d1e6fee",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.jeep.com/wagoneer-s.html",
@@ -983,9 +983,9 @@
       "model": "G70",
       "kind": "model",
       "previous_fingerprint": "e60ad1409d3855de0317cf3fe055a6031238b05c59044d2192fa1d12944636f6",
-      "new_fingerprint": "24e134aba1c05025391303183dc66544a21e9f2dd32213b05c332986e8825885",
+      "new_fingerprint": "0f311e7b75cde8a6dc40327305ca8ad599d083a1b459902026f8f09597826db8",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/g80",
@@ -993,9 +993,9 @@
       "model": "G80",
       "kind": "model",
       "previous_fingerprint": "9a3a6bc252643e06ade72683d84abd3c47e2c6e891d5c3977bc640e2753b90d4",
-      "new_fingerprint": "e948ba2e62be7e6a22fedf53ec1cd2270a51ce8fd8a1758e3d5884fe348e9992",
+      "new_fingerprint": "8a2aaae2d643564f94058da4124daee7083353b91c1511fb1c31c3b4e88b3d2c",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/gv60",
@@ -1043,9 +1043,9 @@
       "model": "GV80 Coupe",
       "kind": "model",
       "previous_fingerprint": "96067f151fa402720775d2c8db9edac799ffd91fff997f912e6098aff29fe2c2",
-      "new_fingerprint": "5c12db7ae8aea1019ba42007eefb6039c135901881639a67f7dcaa3f29f43192",
+      "new_fingerprint": "f6244ebc1b4baaa4ee98241f40461806c0828b748cd83b1165bbab9f6de3cd7b",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.mazdausa.com/vehicles/mazda3-sedan",
@@ -1820,9 +1820,9 @@
       "model": "GV60 Magma",
       "kind": "model",
       "previous_fingerprint": "df12bc6cceb04e40ebaf9f93ffcc11405126eaf0c81bfe6b572aa78df437435e",
-      "new_fingerprint": "c9d75f9938fd571c26c7b1df6a21a78cd0ae3d4865d1f3ff84749bcea37700e9",
+      "new_fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
       "detected_at": "2026-11-04T12:28:25+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2026-12-31T12:40:30+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html",

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T12:40:30+00:00",
-  "count": 205,
+  "generated": "2027-01-01T13:08:13+00:00",
+  "count": 206,
   "changes": [
     {
       "url": "https://en.byd.com/",
@@ -8,9 +8,9 @@
       "model": "",
       "kind": "brand",
       "previous_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "new_fingerprint": "c4640445294a2a66400bf94a5c56f7b3967e2d197b6d052e773d15e077ed4a57",
+      "new_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-27T11:24:28+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover-evoque/models-and-specifications.html",
@@ -178,9 +178,9 @@
       "model": "Corvette",
       "kind": "model",
       "previous_fingerprint": "d298203ca375c0591020d528cea8b6447da3cd1ccc282a78d07f9b01540c923e",
-      "new_fingerprint": "92a7cdf9a7602b06d28219a64a96d969ff894922b440c2f589f906f68cdd9933",
+      "new_fingerprint": "87c83e3da23134b24ff1acf65e324861e19f6acb2b415009bda98ce8c513d9d7",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-09T18:20:28+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.jeep.com/gladiator.html",
@@ -188,9 +188,9 @@
       "model": "Gladiator",
       "kind": "model",
       "previous_fingerprint": "2ee14a4575267bf15bc3d69178c95219f56f22fa0ad419c010e31a88fe4df89e",
-      "new_fingerprint": "8b23c158e91b762e4538019ee5e5f3877a3c9cca7f1d122a937b259114363f93",
+      "new_fingerprint": "254283d99b8d5b43927fa9c8410d7197de095ce298949df328a42bd66ec6d45b",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-31T12:40:30+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.subaru.com/vehicles/index.html",
@@ -198,9 +198,9 @@
       "model": "Legacy",
       "kind": "model",
       "previous_fingerprint": "8171f345fb909b62c54c74d771c911b3f394a8a97d6670fcb38d9776497241c3",
-      "new_fingerprint": "334cc09117d1eeb47cc07fbdd7ada9119d5d75ec1b4aa40a0416327ef3c634a6",
+      "new_fingerprint": "1985a0d184b38cf4ccc45f57692a9e3f7670f88471001e5914e4cfade0605032",
       "detected_at": "2026-10-21T09:34:25+00:00",
-      "last_changed_at": "2026-12-31T12:40:30+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.toyota.com/vehicles/bz/2027",
@@ -470,9 +470,9 @@
       "model": "Tiguan",
       "kind": "model",
       "previous_fingerprint": "379f2ccbea6a81ef040be93d3a34ace7371ebed2637f8f4442892a5bc9e87fb4",
-      "new_fingerprint": "998057f2dc1189f02070348e9c7a98a06fff1d7e256f11381d107b1b81bc8a9f",
+      "new_fingerprint": "beead8a4d5572eb6508416490300aa68a82933f970d20b19c242b0c119155bbb",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/rogue/specs-trims.html",
@@ -580,9 +580,9 @@
       "model": "GLA",
       "kind": "model",
       "previous_fingerprint": "b5aeaae93c1b9305acbb563c670c84a41da4c0a44ce8f3183ab02fe8c8f040b7",
-      "new_fingerprint": "8377e71b0ce88bd97b1afed965e20ea95f14007391675611a70edafeff6e1f77",
+      "new_fingerprint": "cea53116f50ace41cd2fd14dddd4f6ac432ce08c6ecef4daa50815d9928b0332",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gle/suv",
@@ -590,9 +590,9 @@
       "model": "GLE SUV",
       "kind": "model",
       "previous_fingerprint": "fad28bbf89a5c3f9b451ab1f9aff40321f473d2c2c3367fd09a3404c025192ef",
-      "new_fingerprint": "28224ab6d53482660e75938d35f5b398cbe8a9cd2aff935e7c8205915cd82f0c",
+      "new_fingerprint": "ffb07651fa9b9ebba1d087dd3fc0093bb2e6f08deea92a764239a61b876246df",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/gls/suv",
@@ -630,9 +630,9 @@
       "model": "Mercedes-Maybach GLS",
       "kind": "model",
       "previous_fingerprint": "4de062f0d2dfe0db96d7fe6e196b8dd27a76cc3a47e6784564737437631269f0",
-      "new_fingerprint": "5d1839eae93c3c9f5a4a66f7ba65a1c54a9156668948bfe213290a7e72624598",
+      "new_fingerprint": "67effd515ca951efe9f00b1696da18068b7a1eceee03099317a1ae9a9452997d",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-20T10:22:21+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.jeep.com/vehicle-selector.html",
@@ -663,9 +663,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "20006c7eb5b2ae5f50e7382d5e2bdba4a8955b2321c8daac7952d03df8eacead",
-      "new_fingerprint": "c042bd887234efb4b84b3af8d277f9460f4e7585558a2ca78fa32fc56fecdf2b",
+      "new_fingerprint": "9a7a249f159dcf7ad72b2b8f0727b4f0eade9f6f5c67a98df2b4aa59953c966a",
       "detected_at": "2026-10-22T09:35:17+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.rangerover.com/en-us/range-rover/models-and-specifications.html",
@@ -703,9 +703,9 @@
       "model": "Niro",
       "kind": "model",
       "previous_fingerprint": "c8c8ec72983e9ae0af12d3d209732d5c0ae67aeea2256290217509654f3c6c92",
-      "new_fingerprint": "5521179036aee4f6783acc97b9a8acd8fb3b3d3e1ea1d71b813707a879a028c1",
+      "new_fingerprint": "033d7976c6a395f4fe19b388496e1b955d11c845c1ddebef3403e1b6fc960f6d",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.gmc.com/trucks/canyon",
@@ -753,9 +753,9 @@
       "model": "S-Class",
       "kind": "model",
       "previous_fingerprint": "153501aae648c32dca325b05743b14fd35b87e88fa39abff8b9518ab0f088056",
-      "new_fingerprint": "dc73f94ae09df6e047b0040c03b8a4fa06aab1d0c64a150b4dde866ecb159af2",
+      "new_fingerprint": "aca1ca524cdb28397ef9d32faf41d7332f994ff2098699d8237c8afe8a063530",
       "detected_at": "2026-10-23T09:31:34+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/eqe/sedan",
@@ -853,9 +853,9 @@
       "model": "4Runner",
       "kind": "model",
       "previous_fingerprint": "4d789325f6783b7dd63f7896a6c0378064f9d161c928860e76988a358e6a79e5",
-      "new_fingerprint": "187e15e5c3901adb5d332c0f1f798662476888e94e9d21f58f7e5a0575c72672",
+      "new_fingerprint": "95fba82cde2378f94c6dad8063c79fb076ea9f8c1249fb233c935419d5aa28e7",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.toyota.com/corollacross/",
@@ -953,9 +953,9 @@
       "model": "Tacoma",
       "kind": "model",
       "previous_fingerprint": "78c1dd705eaee45ec7ef43655c94325eac16ef47a2442401b3a816765632117b",
-      "new_fingerprint": "2e5fcc5129853f8cd47e0bdb7c6217ca67df3a4e62841221e88c75e8cf8ababc",
+      "new_fingerprint": "ba115ea4d47f5d5b8edb56dd87cde5519cf2625fb21e6bb81681abb77fc6c8bf",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.toyota.com/crownsignia/",
@@ -1393,9 +1393,9 @@
       "model": "Mercedes-Maybach S-Class",
       "kind": "model",
       "previous_fingerprint": "5efdeded6adec0f5d1317fa53c34b5001d3cb16de123b9861bc4dd203a8c031c",
-      "new_fingerprint": "93f67c4b5299b06fb988fae8e1411e3ca6ac2abb823301f5e06da6f49b10d539",
+      "new_fingerprint": "11f3fb088eb18c67e9f0fd4ed229efaf38efe2dd605c28bc3e02de182a711002",
       "detected_at": "2026-10-28T10:46:54+00:00",
-      "last_changed_at": "2026-12-18T10:45:49+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.hyundaiusa.com/us/en/vehicles",
@@ -1517,9 +1517,9 @@
       "kind": "brand-registry",
       "market": "U.S. retail",
       "previous_fingerprint": "8014fb9b4700db4987e97b9e912e9ff4b3d503998ce4767b198fdc37a77e39f8",
-      "new_fingerprint": "1de2f6528dd5107ba027a93cf76d950b4a0d3306793c64bacc9ceaf21a036791",
+      "new_fingerprint": "11d29ae0b33320553827d083f69af6a86f6bd579a5919a1addb437ff137465cf",
       "detected_at": "2026-10-29T11:03:34+00:00",
-      "last_changed_at": "2026-12-24T11:54:08+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.ramtrucks.com/bmo.ram_1500_dt.html",
@@ -1618,9 +1618,9 @@
       "model": "E-Class",
       "kind": "model",
       "previous_fingerprint": "0cceaa108f71814e33896bb4cf62217930b3a564d6997f75cf80069170993ea4",
-      "new_fingerprint": "04e6c75ecd2cb3f4eee55ae52744d5d55a183a6e17cc3fa264cd0462949925f5",
+      "new_fingerprint": "9479aa73794a9115a73617c6412de4f938858bad9af9719ecd522b4715971706",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glb/suv",
@@ -1648,9 +1648,9 @@
       "model": "EQE SUV",
       "kind": "model",
       "previous_fingerprint": "8cda3ded756bc18b5d68e845de74fdfbee1e396fc00b8c03c7adfa043944fcc3",
-      "new_fingerprint": "c4a51c5a04b7a9bf02567202c175955a8b8cff8d7f0b012777cd5ef776f1d810",
+      "new_fingerprint": "dcdc0ccfeea3f3e2011525d047d110ccc9f92ed4bb4bb2ad81d999235d1abe29",
       "detected_at": "2026-10-31T10:33:54+00:00",
-      "last_changed_at": "2026-12-30T12:12:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://auto.mahindra.com/",
@@ -1669,9 +1669,9 @@
       "model": "Atlas",
       "kind": "model",
       "previous_fingerprint": "eb62693c41585eb8e2a2918d68a6dff3b921af4f8a51fc411e397e468c642d98",
-      "new_fingerprint": "6311e463c8003cf36781bccf95fac5f6563c1ddd4c448c6dd3cdec35a458fd98",
+      "new_fingerprint": "fd85706901daf2d1c81d31fd561530d5b4c24abe491c0bea5da28bf5aa1ff652",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/atlas-cross-sport.app",
@@ -1679,9 +1679,9 @@
       "model": "Atlas Cross Sport",
       "kind": "model",
       "previous_fingerprint": "cf40f9b15484f5070cddbdd51ff0503e1c279e2e34e3b9ef8574c0020ca9e3f3",
-      "new_fingerprint": "afe4134d504f67fa03079c518d232b2053aa1dfbb6c65c69344cb3c964639050",
+      "new_fingerprint": "c13d9e0b3c66bdd0d0d44adf9f76c68fa00e11a3f203ad00b00905c2aab6b4d9",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/taos.app",
@@ -1689,9 +1689,9 @@
       "model": "Taos",
       "kind": "model",
       "previous_fingerprint": "b16f5b6c0619e8c0a869fde0b11835d0b84dd5322d41eb2c52cc6cd9fc796662",
-      "new_fingerprint": "31611aa8029b30135e93728c7c1a2d62239fa77507edfb98f65d61319110015f",
+      "new_fingerprint": "061c0b30c8f6619c6379dca8de99e514d89fd09c996cbc830bb80c4ef6e973bb",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/id-4.app",
@@ -1699,9 +1699,9 @@
       "model": "ID.4",
       "kind": "model",
       "previous_fingerprint": "3d6b983419efedb4195d445a2fd47ea5c89f3e39acfe22206f0e5c7b93acc58b",
-      "new_fingerprint": "42bcc35d8e51d565e9a0918462d2ffb1be6fc1446baf79aa96845a8ff5e3706c",
+      "new_fingerprint": "6dbf7e169b1ba18e185884f987363a082160f7a51ffd38e022956397cb6e0f51",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/jetta.app",
@@ -1709,9 +1709,9 @@
       "model": "Jetta",
       "kind": "model",
       "previous_fingerprint": "e04654d82082cde457b509239688852ed7b9f14a32e7ba62adb5e54eedea08f4",
-      "new_fingerprint": "96cf3df7da14612b06b39a3f2b84f7184ebd09386e46611d8ba5a347e7dac18f",
+      "new_fingerprint": "187b363538d0221a19b39f9d340d21402d114491c017f70e021a881614cff3b1",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/jetta-gli.app",
@@ -1719,9 +1719,9 @@
       "model": "Jetta GLI",
       "kind": "model",
       "previous_fingerprint": "c5b922ba31dc8c79c05c4d845e8a18ecdc5ca47c05c6be8b9a5883d08c22ba8c",
-      "new_fingerprint": "592c4bda5605a5e9193d3668d69e17af39fc2aa12a34cb9dbadb2da890b76a3a",
+      "new_fingerprint": "aeb17a83654b557197c94bd037a837fc5d91d3773e41f1d97eed940164e81499",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/golf-r.app",
@@ -1729,9 +1729,9 @@
       "model": "Golf R",
       "kind": "model",
       "previous_fingerprint": "cf6039c7fc95b5b9b4afb1690a768b13345cbca34934d7b3354079ec66afdefb",
-      "new_fingerprint": "a46b5bcc60279201181e7bd965dec6106171c2c0a478b508809a24e5acf0d758",
+      "new_fingerprint": "13f4678687a619592e91518527d62b570ff80995393cd0597690354518dd8962",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/golf-gti.app",
@@ -1739,9 +1739,9 @@
       "model": "Golf GTI",
       "kind": "model",
       "previous_fingerprint": "aaa2adaf9653aa2b1cae53b77e78059d08b951044a628f3813632038abd6d11d",
-      "new_fingerprint": "fc92015a79248ba44e064aa80b6f7f77fff7e0f363acce1c0609c7b86d56cdae",
+      "new_fingerprint": "deda5dc21ade98ac9c867593d7adc0397993a11b93d373ac2381692d2051b11b",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.vw.com/en/builder.html/__app/id-buzz.app",
@@ -1749,9 +1749,9 @@
       "model": "ID. Buzz",
       "kind": "model",
       "previous_fingerprint": "30c41cae982553fbf9cd5d2a2747d654d32f1e26172a80b071ee550d5cdea37c",
-      "new_fingerprint": "3f62be93445743667278e82b1ae7917e3021b80722ee035b969613f6f9e7acf6",
+      "new_fingerprint": "852b7639daf38f55fa43c176762ab3db1aace9c592d97918f6ee851ffc1e1ea3",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-19T10:15:59+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/cla/sedan",
@@ -1759,9 +1759,9 @@
       "model": "CLA",
       "kind": "model",
       "previous_fingerprint": "ef46e977ebd5c49d1f4a6d6a156bc3f9d84d68d3ba478b16de9278c29ef8162a",
-      "new_fingerprint": "f4349419a22ad940e142a9aea6ffdde38a66ffbca794d217846a48d6d33aca32",
+      "new_fingerprint": "b13028e4c17e96b0e8fe3bd6e85a03533128626df26bc03c248e417b541eda1e",
       "detected_at": "2026-11-02T12:49:00+00:00",
-      "last_changed_at": "2026-12-29T12:59:53+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.mbusa.com/en/vehicles/class/glc/suv",
@@ -1800,9 +1800,9 @@
       "model": "G-Class",
       "kind": "model",
       "previous_fingerprint": "f7f15619becf8ef78e63f7e1fbd04bd93e6e352672ca86089d2fb3d0d7bb490b",
-      "new_fingerprint": "3fc1f1dcb3b509acdf2ab254d0da1eb5024f7405fcfa97e7a29215ce240b59fe",
+      "new_fingerprint": "dd6e5f607496e535935e56ee3bb63ea390f0d7981e182468a6fe95173f4b192f",
       "detected_at": "2026-11-03T12:17:25+00:00",
-      "last_changed_at": "2026-12-18T10:45:49+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.genesis.com/us/en/build-and-price/2026/g90",
@@ -1820,9 +1820,9 @@
       "model": "GV60 Magma",
       "kind": "model",
       "previous_fingerprint": "df12bc6cceb04e40ebaf9f93ffcc11405126eaf0c81bfe6b572aa78df437435e",
-      "new_fingerprint": "e15833fd9b36a58bfbb23985386535e9669b456bb0846a7b06dfd6c09c0a6437",
+      "new_fingerprint": "c9d75f9938fd571c26c7b1df6a21a78cd0ae3d4865d1f3ff84749bcea37700e9",
       "detected_at": "2026-11-04T12:28:25+00:00",
-      "last_changed_at": "2026-12-31T12:40:30+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.nissanusa.com/vehicles/crossovers-suvs/pathfinder/specs-trims.html",
@@ -1901,9 +1901,9 @@
       "model": "IS",
       "kind": "model",
       "previous_fingerprint": "8c18426dc17f86e03a486270cfa75150e0dc25379a01e9fc7f527c9601109dd3",
-      "new_fingerprint": "cca0439c8033da757477f675227a49856292ebd9af37f5e80874664d5871ef8f",
+      "new_fingerprint": "02dfc534ce0ece2b162a1f2e68deb27c564e5d9dd801e47dc09603204c5855f9",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/tangible-elegance-the-2026-lexus-lc-500/",
@@ -1911,9 +1911,9 @@
       "model": "LC",
       "kind": "model",
       "previous_fingerprint": "865ab75cbb2f722a4a637416a28046d4b5819f694bb0ed8abaab7ad7e692315c",
-      "new_fingerprint": "95cc29027fc54336546d4fb7e55ebd6baa08a4868409a0e0043cd1af05680fca",
+      "new_fingerprint": "cef3c19d5e2745ec3a2bff829dd8b24efd931b5df68df1e87c7f599b42514bcb",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-ls-a-homage-to-the-original/",
@@ -1921,9 +1921,9 @@
       "model": "LS",
       "kind": "model",
       "previous_fingerprint": "4109711bc72eab113034aab01cfb9323788f38428b8a90a53c7cc2ca65c4b778",
-      "new_fingerprint": "92dc1f7f6b4b22f9e655a7c45f4ecf685ff89847a3c62452df22ec5274a79c2f",
+      "new_fingerprint": "2131a720d22c3464d1ec63d779a3a72237d2bb8f5140d40c249b78dea6c4e2d8",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-ux-300h-a-powerful-hybrid-hatchback/",
@@ -1931,9 +1931,9 @@
       "model": "UX",
       "kind": "model",
       "previous_fingerprint": "be18eb3603a1d980d3b21e03de4ec6f92bf8cec1ff1e9e39a79e9162dfbe607b",
-      "new_fingerprint": "8000c2d6b66f9570e8150f94d7c35d3f17a508a4233572ad9e30d6ee0a02f130",
+      "new_fingerprint": "266dceacca2b89ed1ec552c924884ff5d61e1acb9129df40991dfcfb31f8622b",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-nx-adds-grades-and-drivetrain/",
@@ -1941,9 +1941,9 @@
       "model": "NX",
       "kind": "model",
       "previous_fingerprint": "9d2f9d73b26797730b2e9880fa985cddbaee7c0a9cdc4229ed1495fe6504f302",
-      "new_fingerprint": "e5dd5520ca85371d8ef096486ece5e20843380ae71199b5050b36259f74b95df",
+      "new_fingerprint": "3ae4e9810d8050317308cbc4f52d2c7c3ff5b09ad1160a5f1ad994e5bd0f7f1b",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-rx-extending-the-range/",
@@ -1951,9 +1951,9 @@
       "model": "RX",
       "kind": "model",
       "previous_fingerprint": "b73db460859ae9459917a463ff6c8ec108647dfe598972190b2f5e266b2e406a",
-      "new_fingerprint": "7a5ebb77f36bc57ab46ca02cba4fb2b1a090e350644d816ef5af656efc646c69",
+      "new_fingerprint": "3a41c906ca49f3ff60ea553eb01f033bdd3e9f9a41595032ad10208ba4a92786",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-rz-adds-more-power-and-performance-2/",
@@ -1961,9 +1961,9 @@
       "model": "RZ",
       "kind": "model",
       "previous_fingerprint": "6d57e66ba8fed08bdbd2aa9bb6bfb7df9dd3857a246de3f1fe93811f34f8837a",
-      "new_fingerprint": "0738f3da54b60554b5fb4bd639b6eb13f43d789077de18e2cd66957f3de604bd",
+      "new_fingerprint": "34e8af2357b7ae5bca6333f910f6c5bd672bfd33feb4721fe6aa759236f858e4",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/style-utility-and-comfort-the-2026-lexus-tx/",
@@ -1971,9 +1971,9 @@
       "model": "TX",
       "kind": "model",
       "previous_fingerprint": "c136006e5522230196c550d20215f9a39099e41f3bf4343c376949077df5dd47",
-      "new_fingerprint": "096ff519fa926748c7cfe7a4c68610915be6df06888391827907839f55363e17",
+      "new_fingerprint": "6b1d6d71de8c323bc09ea63378180876db035b3f30f5db4748576727fe33eb17",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/2026-lexus-gx/",
@@ -1981,9 +1981,9 @@
       "model": "GX",
       "kind": "model",
       "previous_fingerprint": "17ad1c11d3b6e94f3a321793a17d681fcd0452e7f2a090da70b7e2adfc00e19c",
-      "new_fingerprint": "a7a88fa697993f4eb38b87484a32358d57c7b750ae29f3fdab7a7f4aaa17a4c3",
+      "new_fingerprint": "5f56ce2b5e6c05bb1e96baa6539081324366fe8b3ca83ddf08b67cf6861d3e36",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/lexus-flagship-suv-returns-for-2026-with-an-f-sport-appearance-package/",
@@ -1991,9 +1991,9 @@
       "model": "LX",
       "kind": "model",
       "previous_fingerprint": "1afd3e4a3efeec4cf9cf6e8971d75bee031eec66099e585c78119a6980d19f3b",
-      "new_fingerprint": "575deaf7a1346dffe6edc331cc58a39e869857035fda213457cb7734ba683962",
+      "new_fingerprint": "0c0e01fc6001cc382ae6b0ad810a4af46ad2fa2c4d13d53432abfe5da477ee5d",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://pressroom.lexus.com/whats-new-for-2026/",
@@ -2001,9 +2001,9 @@
       "model": "RC",
       "kind": "model",
       "previous_fingerprint": "a7bc21c1bdc98f42f3dcd124b23f762d81f1ec275ef3c682795706fb82e7781d",
-      "new_fingerprint": "7483471e7ba66d5331114213a0e5d5c5e9e53c6fec2557ff9adb8316c485572f",
+      "new_fingerprint": "cc7fd3fc6d9029211085a83e8078f72666765ecc3acf5f1bbc6759212a42affb",
       "detected_at": "2026-11-21T12:57:50+00:00",
-      "last_changed_at": "2026-12-04T05:31:05+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://ev.tatamotors.com/product-compare.html",
@@ -2033,9 +2033,9 @@
       "model": "",
       "kind": "brand",
       "previous_fingerprint": "4cf2dc5a05c76fd4dbd645de70ead9f53b0d01d73821c198590105e3d0cde535",
-      "new_fingerprint": "77b8e681e86e00e83ee2dfd8ec89f8361d36a1ba6cc0ae08a28e6d99b33c8408",
+      "new_fingerprint": "3374d1ef69191c270c2b916dda1b687e1370ca5c2a58b1fbae2301fb4c3d486a",
       "detected_at": "2026-12-03T04:13:41+00:00",
-      "last_changed_at": "2026-12-22T12:01:16+00:00"
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     },
     {
       "url": "https://www.lexus.com/models/ES",
@@ -2068,6 +2068,16 @@
       "new_fingerprint": "ed0de4894809c5e00022276747a8b3bbf53af6e1c498ec1c3e604311159eec72",
       "detected_at": "2026-12-29T12:59:53+00:00",
       "last_changed_at": "2026-12-29T12:59:53+00:00"
+    },
+    {
+      "url": "https://www.tatamotors.com/passenger-vehicles/",
+      "brand": "Tata Motors",
+      "model": "",
+      "kind": "brand",
+      "previous_fingerprint": "50b5a0f90e73b0c1e2329c0cbecd1c61d95214e9f01bb54455e519469a989e96",
+      "new_fingerprint": "b7f17a4dceea4dd23435cfade081020847ce44b4ae457600672b1859873ff501",
+      "detected_at": "2027-01-01T13:08:13+00:00",
+      "last_changed_at": "2027-01-01T13:08:13+00:00"
     }
   ]
 }

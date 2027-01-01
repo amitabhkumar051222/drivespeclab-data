@@ -1,6 +1,6 @@
 {
-  "generated": "2026-10-21T09:44:46+00:00",
-  "count": 2,
+  "generated": "2027-01-01T10:55:09+00:00",
+  "count": 1,
   "cars": [
     {
       "id": "spec-audi-nuvolari",
@@ -47,60 +47,6 @@
         "detail_fields": 0
       },
       "search_text": "audi nuvolari 2027 new model new model electrified / see official details see official details limited-production u.s. launch planned for 2027; pricing not yet announced new audi model; specifications per launch configurator"
-    },
-    {
-      "id": "spec-mercedes-benz-mercedes-maybach-s-class",
-      "brand": "Mercedes-Benz",
-      "model": "Mercedes-Maybach S-Class",
-      "year": "2027",
-      "market": "US",
-      "status": "Current U.S. retail model",
-      "upcoming": true,
-      "body": "Ultra-luxury sedan",
-      "body_group": "Sedan",
-      "powertrain": "Turbo gas / electrified",
-      "fuel_types": [
-        "Gas"
-      ],
-      "drivetrain": "AWD",
-      "seating": "4–5",
-      "starting_price": null,
-      "starting_price_text": "Price coming soon",
-      "display_name": "Mercedes-Benz Mercedes-Maybach S-Class",
-      "transmission": "",
-      "trim_count": 2,
-      "trims": [
-        {
-          "name": "Mercedes-Maybach S 580 4MATIC",
-          "msrp": null,
-          "powertrain": "",
-          "drivetrain": "AWD"
-        },
-        {
-          "name": "Mercedes-Maybach S 680 4MATIC",
-          "msrp": null,
-          "powertrain": "",
-          "drivetrain": "AWD"
-        }
-      ],
-      "key_detail": "Maybach flagship sedan",
-      "image": "",
-      "gallery": [],
-      "gallery_count": 0,
-      "source": "https://www.mbusa.com/en/vehicles/class/maybach-s-class/sedan",
-      "verified_on": "2026-09-13",
-      "specs": {},
-      "details": {},
-      "url": "/search/label/Mercedes-Benz#usmodel=Mercedes-Maybach%20S-Class",
-      "route_type": "database-hash",
-      "data_quality": {
-        "official_source": true,
-        "verified_date": true,
-        "trims": true,
-        "gallery_6": false,
-        "detail_fields": 0
-      },
-      "search_text": "mercedes-benz mercedes-maybach s-class 2027 ultra-luxury sedan sedan turbo gas / electrified awd current u.s. retail model maybach flagship sedan"
     }
   ]
 }

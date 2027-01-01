@@ -1,9 +1,9 @@
 {
-  "generated": "2026-10-21T09:44:46+00:00",
+  "generated": "2027-01-01T10:55:09+00:00",
   "architecture": "database-first",
   "route_type": "database-hash",
   "count": 279,
-  "upcoming_count": 2,
+  "upcoming_count": 1,
   "facets": {
     "brands": [
       "Audi",
@@ -13998,7 +13998,7 @@
       "year": "2027",
       "market": "US",
       "status": "Current U.S. retail model",
-      "upcoming": true,
+      "upcoming": false,
       "body": "Ultra-luxury sedan",
       "body_group": "Sedan",
       "powertrain": "Turbo gas / electrified",

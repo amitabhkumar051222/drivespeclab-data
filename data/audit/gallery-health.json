@@ -1,29 +1,21 @@
 {
-  "generated_at": "2027-01-01T11:45:37.229948+00:00",
+  "generated_at": "2027-01-02T10:45:37.909046+00:00",
   "policy": "Gallery URLs are checked over HTTP and must return an image content type. Production-ready requires the model-completeness audit to pass, at least six gallery URLs, and every checked gallery URL to be healthy. Temporary CDN/network failures are reported and never converted into valid assets.",
   "summary": {
     "models_scanned": 282,
     "models_with_gallery": 30,
     "gallery_urls_checked": 181,
-    "healthy_gallery_urls": 174,
-    "unhealthy_gallery_urls": 7,
-    "healthy_pct": 96.1,
+    "healthy_gallery_urls": 162,
+    "unhealthy_gallery_urls": 19,
+    "healthy_pct": 89.5,
     "current_models_audited_for_completeness": 278,
-    "production_ready_models": 28,
-    "production_ready_pct": 10.1
+    "production_ready_models": 26,
+    "production_ready_pct": 9.4
   },
   "production_ready_models": [
     {
       "brand": "Honda",
       "model": "CR-V"
-    },
-    {
-      "brand": "Honda",
-      "model": "Passport"
-    },
-    {
-      "brand": "Honda",
-      "model": "Pilot"
     },
     {
       "brand": "Toyota",
@@ -151,7 +143,7 @@
       "brand": "Honda",
       "model": "Civic Sedan",
       "gallery_urls": 6,
-      "healthy_urls": 5,
+      "healthy_urls": 1,
       "all_gallery_urls_healthy": false,
       "completeness_pass": true,
       "gallery_minimum_pass": true,
@@ -161,21 +153,21 @@
       "brand": "Honda",
       "model": "Passport",
       "gallery_urls": 6,
-      "healthy_urls": 6,
-      "all_gallery_urls_healthy": true,
+      "healthy_urls": 0,
+      "all_gallery_urls_healthy": false,
       "completeness_pass": true,
       "gallery_minimum_pass": true,
-      "production_ready": true
+      "production_ready": false
     },
     {
       "brand": "Honda",
       "model": "Pilot",
       "gallery_urls": 6,
-      "healthy_urls": 6,
-      "all_gallery_urls_healthy": true,
+      "healthy_urls": 4,
+      "all_gallery_urls_healthy": false,
       "completeness_pass": true,
       "gallery_minimum_pass": true,
-      "production_ready": true
+      "production_ready": false
     },
     {
       "brand": "Toyota",
@@ -436,7 +428,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 138,
+      "elapsed_ms": 213,
       "error": null
     },
     {
@@ -446,7 +438,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 130,
+      "elapsed_ms": 96,
       "error": null
     },
     {
@@ -456,7 +448,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 150,
+      "elapsed_ms": 117,
       "error": null
     },
     {
@@ -466,7 +458,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 140,
+      "elapsed_ms": 70,
       "error": null
     },
     {
@@ -476,7 +468,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 105,
+      "elapsed_ms": 111,
       "error": null
     },
     {
@@ -486,7 +478,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 134,
+      "elapsed_ms": 81,
       "error": null
     },
     {
@@ -496,7 +488,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 112,
+      "elapsed_ms": 101,
       "error": null
     },
     {
@@ -506,7 +498,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 10096,
+      "elapsed_ms": 81,
       "error": null
     },
     {
@@ -516,7 +508,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 140,
+      "elapsed_ms": 109,
       "error": null
     },
     {
@@ -526,118 +518,118 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 121,
+      "elapsed_ms": 139,
       "error": null
     },
     {
       "brand": "Honda",
       "model": "Pilot",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2023_Honda_Pilot_TrailSport,_rear_left,_05-08-2023.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 115,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 55,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Pilot",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/23_Honda_Pilot_TrailSport.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 122,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%2726_Honda_Passport_TrailSport.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 10222,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2025_Honda_Passport_TrailSport,_front_4.11.25.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 129,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2025_Honda_Passport_TrailSport,_front_4.26.25.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 95,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 53,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/2025_Honda_Passport_TrailSport,_rear_4.18.25.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 142,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2026_Honda_Passport_Trailsport_Touring_in_Radiant_Red_Metallic_II,_front_right,_2025-06-11.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 166,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 64,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Passport",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/26_Honda_Passport_TrailSport.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 132,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 53,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Civic Sedan",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/2022_Honda_Civic_e-HEV_RS.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 142,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 55,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Civic Sedan",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2024_Honda_Civic_e-HEV_EL+.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 103,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
       "model": "Civic Sedan",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2024_Honda_Civic_e-HEV_RS.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 114,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
@@ -646,18 +638,18 @@
       "ok": true,
       "status": 206,
       "content_type": "image/jpeg",
-      "elapsed_ms": 114,
+      "elapsed_ms": 54,
       "error": null
     },
     {
       "brand": "Honda",
       "model": "Civic Sedan",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2025_Honda_Civic_Hybrid_Sport_Touring_(facelift),_rear_4.18.25.jpg",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/jpeg",
-      "elapsed_ms": 117,
-      "error": null
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
     },
     {
       "brand": "Honda",
@@ -666,7 +658,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 72,
+      "elapsed_ms": 56,
       "error": "HTTP 429"
     },
     {
@@ -676,7 +668,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 76,
+      "elapsed_ms": 61,
       "error": "HTTP 429"
     },
     {
@@ -686,7 +678,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 79,
+      "elapsed_ms": 55,
       "error": "HTTP 429"
     },
     {
@@ -696,7 +688,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 75,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -706,7 +698,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 72,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -716,7 +708,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 75,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -726,7 +718,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 81,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -736,7 +728,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 621,
+      "elapsed_ms": 388,
       "error": null
     },
     {
@@ -746,7 +738,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 798,
+      "elapsed_ms": 810,
       "error": null
     },
     {
@@ -756,7 +748,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 885,
+      "elapsed_ms": 795,
       "error": null
     },
     {
@@ -766,7 +758,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 710,
+      "elapsed_ms": 319,
       "error": null
     },
     {
@@ -776,7 +768,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 368,
+      "elapsed_ms": 307,
       "error": null
     },
     {
@@ -786,7 +778,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 408,
+      "elapsed_ms": 171,
       "error": null
     },
     {
@@ -796,7 +788,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 315,
+      "elapsed_ms": 734,
       "error": null
     },
     {
@@ -806,7 +798,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 371,
+      "elapsed_ms": 274,
       "error": null
     },
     {
@@ -816,7 +808,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 789,
+      "elapsed_ms": 338,
       "error": null
     },
     {
@@ -826,7 +818,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 327,
+      "elapsed_ms": 244,
       "error": null
     },
     {
@@ -836,7 +828,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 314,
+      "elapsed_ms": 599,
       "error": null
     },
     {
@@ -846,7 +838,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 329,
+      "elapsed_ms": 592,
       "error": null
     },
     {
@@ -856,7 +848,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 349,
+      "elapsed_ms": 270,
       "error": null
     },
     {
@@ -866,7 +858,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 323,
+      "elapsed_ms": 556,
       "error": null
     },
     {
@@ -876,7 +868,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 384,
+      "elapsed_ms": 238,
       "error": null
     },
     {
@@ -886,7 +878,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 338,
+      "elapsed_ms": 262,
       "error": null
     },
     {
@@ -896,7 +888,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 535,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -906,7 +898,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 306,
+      "elapsed_ms": 699,
       "error": null
     },
     {
@@ -916,7 +908,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 329,
+      "elapsed_ms": 560,
       "error": null
     },
     {
@@ -926,7 +918,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 284,
+      "elapsed_ms": 332,
       "error": null
     },
     {
@@ -936,7 +928,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 347,
+      "elapsed_ms": 285,
       "error": null
     },
     {
@@ -946,7 +938,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 303,
+      "elapsed_ms": 250,
       "error": null
     },
     {
@@ -956,7 +948,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 304,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -966,7 +958,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 365,
+      "elapsed_ms": 321,
       "error": null
     },
     {
@@ -976,7 +968,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 306,
+      "elapsed_ms": 310,
       "error": null
     },
     {
@@ -986,7 +978,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 324,
+      "elapsed_ms": 275,
       "error": null
     },
     {
@@ -996,7 +988,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 633,
+      "elapsed_ms": 307,
       "error": null
     },
     {
@@ -1006,7 +998,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 620,
+      "elapsed_ms": 617,
       "error": null
     },
     {
@@ -1016,7 +1008,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 338,
+      "elapsed_ms": 280,
       "error": null
     },
     {
@@ -1026,7 +1018,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 352,
+      "elapsed_ms": 364,
       "error": null
     },
     {
@@ -1036,7 +1028,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 564,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -1046,7 +1038,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 559,
       "error": null
     },
     {
@@ -1056,7 +1048,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 335,
+      "elapsed_ms": 556,
       "error": null
     },
     {
@@ -1066,7 +1058,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 323,
+      "elapsed_ms": 584,
       "error": null
     },
     {
@@ -1076,7 +1068,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 704,
+      "elapsed_ms": 523,
       "error": null
     },
     {
@@ -1086,7 +1078,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 206,
+      "elapsed_ms": 677,
       "error": null
     },
     {
@@ -1096,7 +1088,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 309,
+      "elapsed_ms": 223,
       "error": null
     },
     {
@@ -1106,7 +1098,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 354,
+      "elapsed_ms": 253,
       "error": null
     },
     {
@@ -1116,7 +1108,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 761,
+      "elapsed_ms": 238,
       "error": null
     },
     {
@@ -1126,7 +1118,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 751,
       "error": null
     },
     {
@@ -1136,7 +1128,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 660,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -1146,7 +1138,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 337,
+      "elapsed_ms": 731,
       "error": null
     },
     {
@@ -1156,7 +1148,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 276,
+      "elapsed_ms": 304,
       "error": null
     },
     {
@@ -1166,7 +1158,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 532,
+      "elapsed_ms": 262,
       "error": null
     },
     {
@@ -1176,7 +1168,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 687,
+      "elapsed_ms": 283,
       "error": null
     },
     {
@@ -1186,7 +1178,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 625,
+      "elapsed_ms": 282,
       "error": null
     },
     {
@@ -1196,7 +1188,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 336,
+      "elapsed_ms": 573,
       "error": null
     },
     {
@@ -1206,7 +1198,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 627,
+      "elapsed_ms": 270,
       "error": null
     },
     {
@@ -1216,7 +1208,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 390,
+      "elapsed_ms": 602,
       "error": null
     },
     {
@@ -1226,7 +1218,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 264,
+      "elapsed_ms": 565,
       "error": null
     },
     {
@@ -1236,7 +1228,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 352,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -1246,7 +1238,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 339,
+      "elapsed_ms": 258,
       "error": null
     },
     {
@@ -1256,7 +1248,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 326,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1266,7 +1258,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 453,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1276,7 +1268,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 623,
+      "elapsed_ms": 547,
       "error": null
     },
     {
@@ -1286,7 +1278,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 347,
+      "elapsed_ms": 226,
       "error": null
     },
     {
@@ -1296,7 +1288,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 323,
+      "elapsed_ms": 148,
       "error": null
     },
     {
@@ -1306,7 +1298,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 312,
+      "elapsed_ms": 499,
       "error": null
     },
     {
@@ -1316,7 +1308,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 317,
+      "elapsed_ms": 543,
       "error": null
     },
     {
@@ -1326,7 +1318,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 287,
+      "elapsed_ms": 475,
       "error": null
     },
     {
@@ -1336,7 +1328,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 576,
+      "elapsed_ms": 239,
       "error": null
     },
     {
@@ -1346,7 +1338,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 388,
+      "elapsed_ms": 263,
       "error": null
     },
     {
@@ -1356,7 +1348,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 266,
+      "elapsed_ms": 305,
       "error": null
     },
     {
@@ -1366,7 +1358,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 309,
+      "elapsed_ms": 666,
       "error": null
     },
     {
@@ -1376,7 +1368,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 539,
+      "elapsed_ms": 161,
       "error": null
     },
     {
@@ -1386,7 +1378,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 661,
+      "elapsed_ms": 479,
       "error": null
     },
     {
@@ -1396,7 +1388,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 301,
+      "elapsed_ms": 600,
       "error": null
     },
     {
@@ -1406,7 +1398,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 345,
+      "elapsed_ms": 294,
       "error": null
     },
     {
@@ -1416,7 +1408,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 634,
+      "elapsed_ms": 215,
       "error": null
     },
     {
@@ -1426,7 +1418,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 762,
+      "elapsed_ms": 646,
       "error": null
     },
     {
@@ -1436,7 +1428,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 278,
       "error": null
     },
     {
@@ -1446,7 +1438,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 485,
+      "elapsed_ms": 542,
       "error": null
     },
     {
@@ -1456,7 +1448,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 322,
+      "elapsed_ms": 343,
       "error": null
     },
     {
@@ -1466,7 +1458,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 349,
+      "elapsed_ms": 299,
       "error": null
     },
     {
@@ -1476,7 +1468,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 1223,
+      "elapsed_ms": 677,
       "error": null
     },
     {
@@ -1486,7 +1478,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 341,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1496,7 +1488,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 305,
+      "elapsed_ms": 279,
       "error": null
     },
     {
@@ -1506,7 +1498,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 279,
+      "elapsed_ms": 588,
       "error": null
     },
     {
@@ -1516,7 +1508,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 393,
+      "elapsed_ms": 560,
       "error": null
     },
     {
@@ -1526,7 +1518,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 333,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1536,7 +1528,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 303,
+      "elapsed_ms": 624,
       "error": null
     },
     {
@@ -1546,7 +1538,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 336,
+      "elapsed_ms": 708,
       "error": null
     },
     {
@@ -1556,7 +1548,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 323,
+      "elapsed_ms": 637,
       "error": null
     },
     {
@@ -1566,7 +1558,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 313,
+      "elapsed_ms": 265,
       "error": null
     },
     {
@@ -1576,7 +1568,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 1847,
+      "elapsed_ms": 281,
       "error": null
     },
     {
@@ -1586,7 +1578,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 894,
+      "elapsed_ms": 265,
       "error": null
     },
     {
@@ -1596,7 +1588,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 362,
+      "elapsed_ms": 264,
       "error": null
     },
     {
@@ -1606,7 +1598,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 345,
+      "elapsed_ms": 578,
       "error": null
     },
     {
@@ -1616,7 +1608,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 704,
+      "elapsed_ms": 233,
       "error": null
     },
     {
@@ -1626,7 +1618,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 558,
+      "elapsed_ms": 221,
       "error": null
     },
     {
@@ -1636,7 +1628,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 566,
+      "elapsed_ms": 238,
       "error": null
     },
     {
@@ -1646,7 +1638,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 303,
+      "elapsed_ms": 288,
       "error": null
     },
     {
@@ -1656,7 +1648,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 639,
+      "elapsed_ms": 391,
       "error": null
     },
     {
@@ -1666,7 +1658,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 326,
+      "elapsed_ms": 262,
       "error": null
     },
     {
@@ -1676,7 +1668,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 333,
+      "elapsed_ms": 802,
       "error": null
     },
     {
@@ -1686,7 +1678,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 663,
+      "elapsed_ms": 382,
       "error": null
     },
     {
@@ -1696,7 +1688,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 277,
+      "elapsed_ms": 276,
       "error": null
     },
     {
@@ -1706,7 +1698,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 837,
+      "elapsed_ms": 316,
       "error": null
     },
     {
@@ -1716,7 +1708,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 338,
+      "elapsed_ms": 433,
       "error": null
     },
     {
@@ -1726,7 +1718,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 358,
+      "elapsed_ms": 725,
       "error": null
     },
     {
@@ -1736,7 +1728,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 325,
+      "elapsed_ms": 413,
       "error": null
     },
     {
@@ -1746,7 +1738,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 549,
+      "elapsed_ms": 287,
       "error": null
     },
     {
@@ -1756,7 +1748,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 634,
+      "elapsed_ms": 322,
       "error": null
     },
     {
@@ -1766,7 +1758,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 270,
+      "elapsed_ms": 290,
       "error": null
     },
     {
@@ -1776,7 +1768,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 286,
+      "elapsed_ms": 216,
       "error": null
     },
     {
@@ -1786,7 +1778,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 253,
+      "elapsed_ms": 483,
       "error": null
     },
     {
@@ -1796,7 +1788,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 570,
+      "elapsed_ms": 267,
       "error": null
     },
     {
@@ -1806,7 +1798,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 293,
+      "elapsed_ms": 225,
       "error": null
     },
     {
@@ -1816,7 +1808,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 366,
+      "elapsed_ms": 591,
       "error": null
     },
     {
@@ -1826,7 +1818,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 295,
+      "elapsed_ms": 506,
       "error": null
     },
     {
@@ -1836,7 +1828,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 288,
+      "elapsed_ms": 278,
       "error": null
     },
     {
@@ -1846,7 +1838,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 181,
+      "elapsed_ms": 301,
       "error": null
     },
     {
@@ -1856,7 +1848,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 299,
+      "elapsed_ms": 327,
       "error": null
     },
     {
@@ -1866,7 +1858,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 570,
+      "elapsed_ms": 249,
       "error": null
     },
     {
@@ -1876,7 +1868,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 361,
+      "elapsed_ms": 517,
       "error": null
     },
     {
@@ -1886,7 +1878,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 314,
+      "elapsed_ms": 285,
       "error": null
     },
     {
@@ -1896,7 +1888,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 257,
+      "elapsed_ms": 683,
       "error": null
     },
     {
@@ -1906,7 +1898,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 780,
+      "elapsed_ms": 787,
       "error": null
     },
     {
@@ -1916,7 +1908,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 287,
+      "elapsed_ms": 304,
       "error": null
     },
     {
@@ -1926,7 +1918,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 719,
+      "elapsed_ms": 523,
       "error": null
     },
     {
@@ -1936,7 +1928,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 295,
+      "elapsed_ms": 259,
       "error": null
     },
     {
@@ -1946,7 +1938,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 143,
+      "elapsed_ms": 301,
       "error": null
     },
     {
@@ -1956,7 +1948,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 7427,
+      "elapsed_ms": 254,
       "error": null
     },
     {
@@ -1966,7 +1958,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 779,
+      "elapsed_ms": 225,
       "error": null
     },
     {
@@ -1976,7 +1968,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 546,
+      "elapsed_ms": 598,
       "error": null
     },
     {
@@ -1986,7 +1978,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 186,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -1996,7 +1988,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 309,
+      "elapsed_ms": 294,
       "error": null
     },
     {
@@ -2006,7 +1998,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 363,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -2016,7 +2008,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 594,
+      "elapsed_ms": 536,
       "error": null
     },
     {
@@ -2026,7 +2018,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 591,
+      "elapsed_ms": 208,
       "error": null
     },
     {
@@ -2036,7 +2028,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 311,
+      "elapsed_ms": 533,
       "error": null
     },
     {
@@ -2046,7 +2038,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 364,
+      "elapsed_ms": 217,
       "error": null
     },
     {
@@ -2056,7 +2048,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 661,
+      "elapsed_ms": 329,
       "error": null
     },
     {
@@ -2066,7 +2058,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 426,
+      "elapsed_ms": 566,
       "error": null
     },
     {
@@ -2076,7 +2068,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 270,
+      "elapsed_ms": 226,
       "error": null
     },
     {
@@ -2086,7 +2078,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 304,
+      "elapsed_ms": 278,
       "error": null
     },
     {
@@ -2096,7 +2088,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 574,
+      "elapsed_ms": 255,
       "error": null
     },
     {
@@ -2106,7 +2098,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 367,
+      "elapsed_ms": 227,
       "error": null
     },
     {
@@ -2116,7 +2108,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 348,
+      "elapsed_ms": 209,
       "error": null
     },
     {
@@ -2126,7 +2118,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 332,
+      "elapsed_ms": 266,
       "error": null
     },
     {
@@ -2136,7 +2128,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 328,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -2146,7 +2138,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 676,
+      "elapsed_ms": 218,
       "error": null
     },
     {
@@ -2156,7 +2148,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 591,
+      "elapsed_ms": 268,
       "error": null
     },
     {
@@ -2166,7 +2158,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 315,
+      "elapsed_ms": 549,
       "error": null
     },
     {
@@ -2176,7 +2168,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 285,
+      "elapsed_ms": 289,
       "error": null
     },
     {
@@ -2186,7 +2178,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 280,
+      "elapsed_ms": 261,
       "error": null
     },
     {
@@ -2196,7 +2188,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 357,
+      "elapsed_ms": 727,
       "error": null
     },
     {
@@ -2206,7 +2198,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 315,
+      "elapsed_ms": 276,
       "error": null
     },
     {
@@ -2216,7 +2208,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 270,
+      "elapsed_ms": 520,
       "error": null
     },
     {
@@ -2226,7 +2218,7 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 606,
+      "elapsed_ms": 319,
       "error": null
     },
     {
@@ -2236,11 +2228,131 @@
       "ok": true,
       "status": 206,
       "content_type": "image/avif",
-      "elapsed_ms": 339,
+      "elapsed_ms": 197,
       "error": null
     }
   ],
   "unhealthy": [
+    {
+      "brand": "Honda",
+      "model": "Pilot",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2023_Honda_Pilot_TrailSport,_rear_left,_05-08-2023.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 55,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Pilot",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/23_Honda_Pilot_TrailSport.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%2726_Honda_Passport_TrailSport.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2025_Honda_Passport_TrailSport,_front_4.11.25.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2025_Honda_Passport_TrailSport,_front_4.26.25.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 53,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/2025_Honda_Passport_TrailSport,_rear_4.18.25.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2026_Honda_Passport_Trailsport_Touring_in_Radiant_Red_Metallic_II,_front_right,_2025-06-11.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 64,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Passport",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/26_Honda_Passport_TrailSport.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 53,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic Sedan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/2022_Honda_Civic_e-HEV_RS.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 55,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic Sedan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2024_Honda_Civic_e-HEV_EL+.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic Sedan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2024_Honda_Civic_e-HEV_RS.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic Sedan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2025_Honda_Civic_Hybrid_Sport_Touring_(facelift),_rear_4.18.25.jpg",
+      "ok": false,
+      "status": 429,
+      "content_type": "text/html",
+      "elapsed_ms": 54,
+      "error": "HTTP 429"
+    },
     {
       "brand": "Honda",
       "model": "Civic Sedan",
@@ -2248,7 +2360,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 72,
+      "elapsed_ms": 56,
       "error": "HTTP 429"
     },
     {
@@ -2258,7 +2370,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 76,
+      "elapsed_ms": 61,
       "error": "HTTP 429"
     },
     {
@@ -2268,7 +2380,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 79,
+      "elapsed_ms": 55,
       "error": "HTTP 429"
     },
     {
@@ -2278,7 +2390,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 75,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -2288,7 +2400,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 72,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -2298,7 +2410,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 75,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     },
     {
@@ -2308,7 +2420,7 @@
       "ok": false,
       "status": 429,
       "content_type": "text/html",
-      "elapsed_ms": 81,
+      "elapsed_ms": 54,
       "error": "HTTP 429"
     }
   ]
